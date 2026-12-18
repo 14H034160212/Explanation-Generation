@@ -1,0 +1,82 @@
+[
+ [
+  "fixed",
+  "LLaMA-2",
+  "Cardiff",
+  "rl_eval_results/fixed_llama2_cardiff_eval.json",
+  "LLaMA2-SFT",
+  "LLaMA2-DPO (H_A)"
+ ],
+ [
+  "fixed",
+  "LLaMA-2",
+  "Sydney",
+  "rl_eval_results/fixed_llama2_sydney_eval.json",
+  "LLaMA2-SFT",
+  "LLaMA2-DPO (H_A)"
+ ],
+ [
+  "fixed",
+  "LLaMA-2",
+  "Law",
+  "rl_eval_results/fixed_llama2_law_eval.json",
+  "LLaMA2-SFT",
+  "LLaMA2-DPO (H_A)"
+ ],
+ [
+  "fixed",
+  "LLaMA-2",
+  "MedY1",
+  "rl_eval_results/fixed_llama2_medy1_eval.json",
+  "LLaMA2-SFT",
+  "LLaMA2-DPO (H_A)"
+ ],
+ [
+  "fixed",
+  "LLaMA-2",
+  "MedY2",
+  "rl_eval_results/fixed_llama2_medy2_eval.json",
+  "LLaMA2-SFT",
+  "LLaMA2-DPO (H_A)"
+ ],
+ [
+  "fixed",
+  "Qwen3",
+  "Cardiff",
+  "rl_eval_results/fixed_qwen3_cardiff_eval.json",
+  "Qwen3-8B-SFT",
+  "Qwen3-8B-DPO"
+ ],
+ [
+  "fixed",
+  "Qwen3",
+  "Sydney",
+  "rl_eval_results/fixed_qwen3_sydney_eval.json",
+  "Qwen3-8B-SFT",
+  "Qwen3-8B-DPO"
+ ],
+ [
+  "fixed",
+  "Qwen3",
+  "Law",
+  "rl_eval_results/fixed_qwen3_law_eval.json",
+  "Qwen3-8B-SFT",
+  "Qwen3-8B-DPO"
+ ],
+ [
+  "fixed",
+  "Qwen3",
+  "MedY1",
+  "rl_eval_results/fixed_qwen3_medy1_eval.json",
+  "Qwen3-8B-SFT",
+  "Qwen3-8B-DPO"
+ ],
+ [
+  "fixed",
+  "Qwen3",
+  "MedY2",
+  "rl_eval_results/fixed_qwen3_medy2_eval.json",
+  "Qwen3-8B-SFT",
+  "Qwen3-8B-DPO"
+ ]
+]

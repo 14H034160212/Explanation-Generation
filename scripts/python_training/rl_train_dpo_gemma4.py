@@ -13,7 +13,7 @@ Gemma-4 adaptations vs rl_train_dpo_qwen3.py:
     merged back via merge_and_unload() before the DPO LoRA is applied.
 
 Usage:
-    CUDA_VISIBLE_DEVICES=1 conda run -n gemma4-rl python3 rl_train_dpo_gemma4.py \\
+    CUDA_VISIBLE_DEVICES=4 conda run -n gemma4-rl python3 rl_train_dpo_gemma4.py \\
         --model_name_or_path google/gemma-4-E4B-it \\
         --sft_adapter_path ./rl_sft_gemma4_e4b_cardiff_generator \\
         --preference_data_path ./rl_preference_data_gemma4_cardiff/preference_pairs.json \\

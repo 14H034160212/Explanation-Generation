@@ -1,5 +1,9 @@
 # ILearner-LLM + RLearner-LLM: Explanation Generation for PeerWise
 
+> **ICLR 2027 version.** Code and evaluation files for the accepted paper are described in [README_ICLR2027.md](README_ICLR2027.md).
+> The RLearner-LLM results below and in `README_RL.md` come from an earlier version. Its LLaMA-2 and Qwen3 evaluation applied
+> the DPO adapter without the SFT adapter it was trained on, so please use the numbers in the ICLR 2027 paper instead.
+
 This repository contains two progressive lines of work for automatically generating and evaluating educational explanations for PeerWise exam questions:
 
 1. **ILearner-LLM** (original paper) — Instruction-tuned LLM pipeline with iterative Generator–Verifier refinement.
