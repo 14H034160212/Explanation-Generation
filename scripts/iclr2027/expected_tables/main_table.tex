@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{SFT$\to$RLearner-LLM on the five test sets (100 questions each). Both numbers of a pair come from one evaluation run. \emph{NLI}: training scorer (DeBERTa-v3-small). \emph{Held-out}: DeBERTa-v3-large, used nowhere in training. \emph{Masked}: held-out NLI after every key term of the correct option is replaced by \texttt{[MASK]} in the explanation (\S\ref{sec:masking}). \textbf{Bold}: the change is an increase whose 95\% bootstrap CI excludes zero. Single-course intervals resample the SFT and DPO rows independently; the pooled \emph{All five} rows use a paired bootstrap over the 500 questions. \emph{Copies}: \% of explanations containing the correct-option text verbatim.}
+\label{tab:main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+Model & Test set & NLI & 95\% CI of $\Delta$ & Held-out NLI & Masked held-out NLI & Words & Copies (\%) \\
+\midrule
+LLaMA-2-13B & Cardiff Bio. & \textbf{.033$\to$.196} & [+0.10, +0.23] & \textbf{.182$\to$.372} & \textbf{.134$\to$.223} & 230$\to$164 & 61$\to$55 \\
+LLaMA-2-13B & Sydney Bio. & \textbf{.043$\to$.104} & [+0.00, +0.12] & .136$\to$.214 & \textbf{.092$\to$.171} & 295$\to$214 & 42$\to$36 \\
+LLaMA-2-13B & Auckland Law & \textbf{.253$\to$.415} & [+0.06, +0.27] & \textbf{.411$\to$.533} & \textbf{.259$\to$.368} & 176$\to$181 & 37$\to$38 \\
+LLaMA-2-13B & UK Med Y1 & \textbf{.084$\to$.262} & [+0.09, +0.26] & \textbf{.287$\to$.477} & \textbf{.136$\to$.289} & 230$\to$156 & 57$\to$59 \\
+LLaMA-2-13B & UK Med Y2 & \textbf{.067$\to$.182} & [+0.04, +0.19] & \textbf{.218$\to$.376} & \textbf{.112$\to$.225} & 245$\to$159 & 47$\to$44 \\
+LLaMA-2-13B & \emph{All five} & \textbf{.096$\to$.232} & [+0.10, +0.17] & \textbf{.247$\to$.395} & \textbf{.146$\to$.255} & 235$\to$175 & 49$\to$46 \\
+\midrule
+Qwen3-8B & Cardiff Bio. & \textbf{.203$\to$.413} & [+0.10, +0.32] & \textbf{.261$\to$.475} & .063$\to$.080 & 57$\to$23 & 60$\to$55 \\
+Qwen3-8B & Sydney Bio. & .188$\to$.269 & [-0.02, +0.19] & .359$\to$.423 & .088$\to$.079 & 64$\to$40 & 43$\to$38 \\
+Qwen3-8B & Auckland Law & .303$\to$.309 & [-0.11, +0.12] & .291$\to$.301 & .075$\to$.098 & 32$\to$36 & 46$\to$42 \\
+Qwen3-8B & UK Med Y1 & .234$\to$.175 & [-0.15, +0.04] & .314$\to$.304 & .070$\to$.084 & 59$\to$54 & 65$\to$53 \\
+Qwen3-8B & UK Med Y2 & .171$\to$.201 & [-0.07, +0.13] & .214$\to$.246 & .072$\to$.061 & 79$\to$70 & 50$\to$51 \\
+Qwen3-8B & \emph{All five} & \textbf{.220$\to$.273} & [+0.02, +0.09] & \textbf{.288$\to$.350} & .073$\to$.080 & 58$\to$44 & 53$\to$48 \\
+\midrule
+Gemma~4 E4B & Cardiff Bio. & \textbf{.212$\to$.350} & [+0.03, +0.25] & \textbf{.239$\to$.400} & .060$\to$.105 & 61$\to$45 & 57$\to$53 \\
+Gemma~4 E4B & Sydney Bio. & .247$\to$.231 & [-0.12, +0.09] & .414$\to$.355 & .081$\to$.110 & 61$\to$49 & 44$\to$38 \\
+Gemma~4 E4B & Auckland Law & .391$\to$.438 & [-0.08, +0.17] & .349$\to$.454 & .057$\to$.083 & 29$\to$28 & 46$\to$48 \\
+Gemma~4 E4B & UK Med Y1 & .296$\to$.391 & [-0.02, +0.21] & \textbf{.266$\to$.502} & \textbf{.042$\to$.106} & 55$\to$40 & 66$\to$51 \\
+Gemma~4 E4B & UK Med Y2 & \textbf{.160$\to$.389} & [+0.12, +0.33] & \textbf{.264$\to$.412} & .069$\to$.083 & 67$\to$54 & 49$\to$47 \\
+Gemma~4 E4B & \emph{All five} & \textbf{.261$\to$.360} & [+0.06, +0.14] & \textbf{.307$\to$.424} & \textbf{.062$\to$.097} & 55$\to$43 & 52$\to$47 \\
+\bottomrule
+\end{tabular}}
+\end{table}

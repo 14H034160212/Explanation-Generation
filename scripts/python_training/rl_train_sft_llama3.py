@@ -26,7 +26,7 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/llama3/llama3/Meta-Llama-3-8B")
+    model_name_or_path: str = field(default="meta-llama/Meta-Llama-3-8B")
     cache_dir: Optional[str] = field(default="cache")
 
 

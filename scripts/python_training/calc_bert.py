@@ -4,7 +4,7 @@ import numpy as np
 import torch
 
 def main():
-    path = "/data/qbao775/Explanation-Generation/rl_eval_results/med_y1_high_bleu.json"
+    path = "./rl_eval_results/med_y1_high_bleu.json"
     with open(path, "r") as f:
         data = json.load(f)
     

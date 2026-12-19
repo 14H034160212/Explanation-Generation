@@ -12,9 +12,9 @@ Dataset format expected (from rl_build_preference_data.py):
    "rejected": "<bad explanation>"}
 
 Usage (4x A100 80GB, GPUs 4-7):
-    CUDA_VISIBLE_DEVICES=4,5,6,7 torchrun --nproc_per_node=4 --master_port 29501 \\
+    CUDA_VISIBLE_DEVICES=3,4 torchrun --nproc_per_node=4 --master_port 29501 \\
         rl_train_dpo.py \\
-        --model_name_or_path /data/shared/llama2/llama-2-13b-hf \\
+        --model_name_or_path meta-llama/Llama-2-13b-hf \\
         --sft_adapter_path ./rl_sft_llama2_13b_generator \\
         --preference_data_path ./rl_preference_data/preference_pairs.json \\
         --output_dir ./rl_dpo_llama2_13b_generator \\
@@ -50,7 +50,7 @@ logger = logging.getLogger(__name__)
 @dataclass
 class ModelArguments:
     model_name_or_path: str = field(
-        default="/data/shared/llama2/llama-2-13b-hf",
+        default="meta-llama/Llama-2-13b-hf",
         metadata={"help": "Base model path. Must match the model used for SFT."},
     )
     sft_adapter_path: Optional[str] = field(

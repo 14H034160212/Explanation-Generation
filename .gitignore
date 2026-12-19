@@ -60,3 +60,10 @@ logs_screenshot.txt
 nvidia_smi_screenshot.txt
 final_questions*.txt
 examples_output.txt
+
+# Data on request, working pools and generated tables
+/preference_data
+/rl_preference_data_*
+/outputs/
+/logs/
+.*_DONE

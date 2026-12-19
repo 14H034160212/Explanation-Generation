@@ -8,7 +8,7 @@ import os
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model_path", type=str, default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--model_path", type=str, default="Qwen/Qwen3-8B")
     parser.add_argument("--adapter_path", type=str, default="models/rl_sft_qwen3_8b_generator")
     parser.add_argument("--test_data", type=str, required=True)
     parser.add_argument("--output_path", type=str, required=True)

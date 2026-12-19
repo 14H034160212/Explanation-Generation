@@ -3,8 +3,8 @@ RLearner-LLM Step 3 (Qwen3-8B): DPO Training with LoRA
 TRL 0.28 + Transformers 5.2 (qwen3-rl conda env)
 
 Usage (single GPU 7):
-    CUDA_VISIBLE_DEVICES=7 conda run -n qwen3-rl python3 rl_train_dpo_qwen3.py \\
-        --model_name_or_path /data/shared/qwen3/Qwen3-8B \\
+    CUDA_VISIBLE_DEVICES=4 conda run -n qwen3-rl python3 rl_train_dpo_qwen3.py \\
+        --model_name_or_path Qwen/Qwen3-8B \\
         --sft_adapter_path ./rl_sft_qwen3_8b_generator \\
         --preference_data_path ./rl_preference_data_qwen3/preference_pairs.json \\
         --output_dir ./rl_dpo_qwen3_8b_generator \\
@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/qwen3/Qwen3-8B")
+    model_name_or_path: str = field(default="Qwen/Qwen3-8B")
     sft_adapter_path: Optional[str] = field(default="./rl_sft_qwen3_8b_generator")
     cache_dir: Optional[str] = field(default="cache")
 

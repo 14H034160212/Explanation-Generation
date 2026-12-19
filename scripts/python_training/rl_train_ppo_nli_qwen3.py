@@ -10,7 +10,7 @@ to combine offline DPO alignment with online NLI-guided RL.
 
 Usage (single GPU):
     CUDA_VISIBLE_DEVICES=6 conda run -n qwen3-rl python3 rl_train_ppo_nli_qwen3.py \
-        --model_name_or_path /data/shared/qwen3/Qwen3-8B \
+        --model_name_or_path Qwen/Qwen3-8B \
         --sft_adapter_path ./rl_dpo_qwen3_nli_generator \
         --output_dir ./rl_ppo_nli_qwen3_generator \
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \
@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/qwen3/Qwen3-8B")
+    model_name_or_path: str = field(default="Qwen/Qwen3-8B")
     sft_adapter_path: Optional[str] = field(
         default="./rl_sft_qwen3_8b_generator",
         metadata={"help": "SFT or DPO-NLI LoRA adapter to initialise the Actor."},

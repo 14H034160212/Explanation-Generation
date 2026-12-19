@@ -18,7 +18,7 @@ Usage:
     CUDA_VISIBLE_DEVICES=7 conda run -n qwen3-rl python3 \\
         scripts/python_training/rl_evaluate_qwen3_dpo_thinking.py \\
         --test_data_path preference_data/Paul_new_data/Cardiff/Cardiff_vicuna_13b_finetuned_random_100.json \\
-        --base_model_path /data/shared/qwen3/Qwen3-8B \\
+        --base_model_path Qwen/Qwen3-8B \\
         --sft_lora_path models/rl_sft_qwen3_8b_generator \\
         --dpo_lora_path models/rl_dpo_multiplicative_acr_qwen3_8b_generator \\
         --output_path rl_eval_results/qwen3_dpo_thinking_cardiff_eval.json \\
@@ -325,7 +325,7 @@ def main():
         description="Evaluate Qwen3-8B SFT and/or DPO models with thinking mode enabled."
     )
     parser.add_argument("--test_data_path", required=True)
-    parser.add_argument("--base_model_path", default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--base_model_path", default="Qwen/Qwen3-8B")
     parser.add_argument("--sft_lora_path", default="models/rl_sft_qwen3_8b_generator",
                         help="SFT LoRA adapter path. Set to '' to skip SFT evaluation.")
     parser.add_argument("--dpo_lora_path", default="",

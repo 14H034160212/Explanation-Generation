@@ -1,0 +1,25 @@
+{
+ "judgenli_lm_rule": "15 words",
+ "nli": {
+  "pairs": 193,
+  "chosen_nli": 0.5814770082388209,
+  "chosen_masked_nli": 0.2588767049616381,
+  "chosen_words": 116.63730569948187,
+  "chosen_judge_wins": 1.9870466321243523,
+  "rejected_nli": 0.029292214210105215,
+  "rejected_masked_nli": 0.020121708630418,
+  "rejected_words": 142.13471502590673,
+  "rejected_judge_wins": 2.0803108808290154
+ },
+ "judgenli_lm": {
+  "pairs": 203,
+  "chosen_nli": 0.2594496956800975,
+  "chosen_masked_nli": 0.1279613606938672,
+  "chosen_words": 147.69950738916256,
+  "chosen_judge_wins": 2.8817733990147785,
+  "rejected_nli": 0.07687463703675837,
+  "rejected_masked_nli": 0.045096345143222076,
+  "rejected_words": 147.80295566502463,
+  "rejected_judge_wins": 1.3374384236453203
+ }
+}

@@ -295,7 +295,7 @@ def main():
     parser.add_argument("--sft_lora_path", type=str, default="./rl_sft_llama3_8b_generator")
     parser.add_argument("--dpo_lora_path", type=str, default="./rl_dpo_llama3_8b_generator")
     parser.add_argument("--kto_lora_path", type=str, default="")
-    parser.add_argument("--verifier_path", type=str, default="/data/qbao775/Explanation-Generation/rl_sft_qwen3_8b_verifier")
+    parser.add_argument("--verifier_path", type=str, default="./rl_sft_qwen3_8b_verifier")
     parser.add_argument("--output_path", type=str, default="./rl_eval_results/llama3_eval.json")
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--verifier_device", default="cuda:0")

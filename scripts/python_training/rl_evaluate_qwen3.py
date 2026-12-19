@@ -7,9 +7,9 @@ Uses Qwen3 chat template (enable_thinking=False).
 Metrics: BLEU, BERTScore(Stu), BERTScore(Ans), ACR, NLI, Verifier, Inference time.
 
 Usage:
-    CUDA_VISIBLE_DEVICES=7 conda run -n qwen3-rl python3 rl_evaluate_qwen3.py \\
+    CUDA_VISIBLE_DEVICES=4 conda run -n qwen3-rl python3 rl_evaluate_qwen3.py \\
         --test_data_path ./Paul_new_data/Cardiff/cardiff_eval_nli.json \\
-        --base_model_path /data/shared/qwen3/Qwen3-8B \\
+        --base_model_path Qwen/Qwen3-8B \\
         --sft_lora_path ./rl_sft_qwen3_8b_generator \\
         --dpo_lora_path ./rl_dpo_qwen3_8b_generator \\
         --verifier_path ./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \\
@@ -302,7 +302,7 @@ def evaluate_model(model_name: str, gen_model, gen_tok, ver_model, ver_tok,
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--test_data_path", required=True)
-    parser.add_argument("--base_model_path", default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--base_model_path", default="Qwen/Qwen3-8B")
     parser.add_argument("--sft_lora_path", default="./rl_sft_qwen3_8b_generator")
     parser.add_argument("--dpo_lora_path", default=None)
     parser.add_argument("--verifier_path",

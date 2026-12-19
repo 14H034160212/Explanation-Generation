@@ -18,7 +18,7 @@ KEY DIFFERENCE from the original multiplicative-ACR script:
 Usage:
     CUDA_VISIBLE_DEVICES=4 conda run -n llm-tuning python3 \
         scripts/python_training/rl_build_preference_data_pareto.py \
-        --generator_path /data/shared/llama2/llama-2-13b-hf \
+        --generator_path meta-llama/Llama-2-13b-hf \
         --lora_adapter_path ./rl_sft_llama2_13b_generator \
         --verifier_path ./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \

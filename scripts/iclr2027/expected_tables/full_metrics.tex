@@ -1,0 +1,44 @@
+\begin{table}[h]
+\centering
+\caption{All metrics for the cells of Table~\ref{tab:main}, SFT and RLearner-LLM from the same evaluation run (file names in Table~\ref{tab:provenance}). $n$ is the number of non-empty generations out of 100. LLaMA-2 and Qwen3 rows are the corrected re-evaluation (Appendix~\ref{sec:evalfix}); the original verifier is no longer available, so their verifier score is not reported.}
+\label{tab:full_metrics}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllccccccc}
+\toprule
+Model & Test set & Policy & BLEU & BERT(Stu) & BERT(Ans) & ACR & NLI & Ver & $n$ \\
+\midrule
+LLaMA-2-13B & Cardiff Bio. & SFT & 0.0180 & 0.8047 & 0.7786 & 0.8256 & 0.0334 & -- & 100 \\
+ &  & RLearner & 0.0186 & 0.7958 & 0.7719 & 0.7692 & 0.1957 & -- & 100 \\
+LLaMA-2-13B & Sydney Bio. & SFT & 0.0242 & 0.8233 & 0.7866 & 0.7386 & 0.0432 & -- & 100 \\
+ &  & RLearner & 0.0325 & 0.8117 & 0.7781 & 0.6491 & 0.1036 & -- & 100 \\
+LLaMA-2-13B & Auckland Law & SFT & 0.0295 & 0.7969 & 0.7648 & 0.4808 & 0.2529 & -- & 100 \\
+ &  & RLearner & 0.0363 & 0.7970 & 0.7639 & 0.5077 & 0.4151 & -- & 100 \\
+LLaMA-2-13B & UK Med Y1 & SFT & 0.0147 & 0.8069 & 0.7802 & 0.7718 & 0.0839 & -- & 100 \\
+ &  & RLearner & 0.0186 & 0.7958 & 0.7734 & 0.7676 & 0.2625 & -- & 100 \\
+LLaMA-2-13B & UK Med Y2 & SFT & 0.0154 & 0.8108 & 0.7818 & 0.7662 & 0.0672 & -- & 100 \\
+ &  & RLearner & 0.0210 & 0.7983 & 0.7746 & 0.7012 & 0.1822 & -- & 100 \\
+\midrule
+Qwen3-8B & Cardiff Bio. & SFT & 0.0288 & 0.8569 & 0.8349 & 0.7596 & 0.2027 & -- & 100 \\
+ &  & RLearner & 0.0219 & 0.8506 & 0.8461 & 0.6639 & 0.4129 & -- & 100 \\
+Qwen3-8B & Sydney Bio. & SFT & 0.0741 & 0.8760 & 0.8351 & 0.6336 & 0.1876 & -- & 100 \\
+ &  & RLearner & 0.0721 & 0.8736 & 0.8482 & 0.5821 & 0.2690 & -- & 100 \\
+Qwen3-8B & Auckland Law & SFT & 0.1303 & 0.8762 & 0.8451 & 0.5019 & 0.3031 & -- & 100 \\
+ &  & RLearner & 0.1117 & 0.8697 & 0.8406 & 0.5071 & 0.3091 & -- & 100 \\
+Qwen3-8B & UK Med Y1 & SFT & 0.0373 & 0.8607 & 0.8350 & 0.7442 & 0.2339 & -- & 100 \\
+ &  & RLearner & 0.0313 & 0.8587 & 0.8277 & 0.6452 & 0.1755 & -- & 100 \\
+Qwen3-8B & UK Med Y2 & SFT & 0.0316 & 0.8490 & 0.8220 & 0.6668 & 0.1709 & -- & 100 \\
+ &  & RLearner & 0.0318 & 0.8491 & 0.8245 & 0.6586 & 0.2010 & -- & 100 \\
+\midrule
+Gemma~4 E4B & Cardiff Bio. & SFT & 0.0453 & 0.8591 & 0.8452 & 0.7461 & 0.2117 & 3.12 & 100 \\
+ &  & RLearner & 0.0303 & 0.8461 & 0.8426 & 0.6497 & 0.3505 & 3.10 & 100 \\
+Gemma~4 E4B & Sydney Bio. & SFT & 0.0844 & 0.8794 & 0.8452 & 0.6209 & 0.2469 & 3.04 & 100 \\
+ &  & RLearner & 0.0893 & 0.8803 & 0.8472 & 0.5421 & 0.2309 & 3.01 & 100 \\
+Gemma~4 E4B & Auckland Law & SFT & 0.1353 & 0.8798 & 0.8611 & 0.5172 & 0.3911 & 2.64 & 100 \\
+ &  & RLearner & 0.1315 & 0.8757 & 0.8654 & 0.5563 & 0.4377 & 2.63 & 100 \\
+Gemma~4 E4B & UK Med Y1 & SFT & 0.0428 & 0.8622 & 0.8447 & 0.7556 & 0.2962 & 3.14 & 100 \\
+ &  & RLearner & 0.0280 & 0.8487 & 0.8469 & 0.6531 & 0.3910 & 3.11 & 100 \\
+Gemma~4 E4B & UK Med Y2 & SFT & 0.0476 & 0.8525 & 0.8372 & 0.6786 & 0.1604 & 3.09 & 100 \\
+ &  & RLearner & 0.0325 & 0.8453 & 0.8397 & 0.6655 & 0.3892 & 3.07 & 100 \\
+\bottomrule
+\end{tabular}}
+\end{table}

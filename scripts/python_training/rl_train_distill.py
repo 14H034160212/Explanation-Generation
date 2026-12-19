@@ -11,7 +11,7 @@ import argparse
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model_name", type=str, default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--model_name", type=str, default="Qwen/Qwen3-8B")
     parser.add_argument("--dataset_path", type=str, required=True)
     parser.add_argument("--output_dir", type=str, required=True)
     parser.add_argument("--epochs", type=int, default=3)

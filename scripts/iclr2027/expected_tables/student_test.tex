@@ -1,0 +1,42 @@
+\begin{table}[h]
+\centering
+\caption{Student test (\S\ref{sec:student}), 500 test questions. \textbf{Top:} mean probability the student assigns to the correct letter, and accuracy (\%; gain over no explanation in brackets). \textbf{Bottom:} paired differences in that probability (points) with 95\% bootstrap intervals.}
+\label{tab:student}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Student Qwen2.5-1.5B} & \multicolumn{2}{c}{Student Qwen2.5-3B} \\
+Explanation shown & $p$(correct) & Accuracy & $p$(correct) & Accuracy \\
+\midrule
+No explanation & 0.548 & 56.6 & 0.614 & 61.0 \\
+Student-written reference & 0.581 & 61.0 (+4.4) & 0.681 & 69.4 (+8.4) \\
+Gemma~4 SFT & 0.586 & 62.2 (+5.6) & 0.671 & 67.8 (+6.8) \\
+Gemma~4 NLI-DPO & 0.601 & 63.2 (+6.6) & 0.675 & 68.4 (+7.4) \\
+Gemma~4 judge+NLI, length-matched (SimPO) & 0.580 & 60.8 (+4.2) & 0.669 & 67.2 (+6.2) \\
+Gemma~4 judge, length-matched (SimPO) & 0.588 & 61.6 (+5.0) & 0.664 & 67.6 (+6.6) \\
+LLaMA-2 SFT & 0.573 & 60.4 (+3.8) & 0.664 & 66.2 (+5.2) \\
+LLaMA-2 DPO ($H_A$) & 0.568 & 60.8 (+4.2) & 0.657 & 66.8 (+5.8) \\
+LLaMA-2 judge+NLI, length-matched (SimPO) & 0.585 & 61.2 (+4.6) & 0.660 & 67.2 (+6.2) \\
+Qwen3 SFT & 0.589 & 61.0 (+4.4) & 0.672 & 67.4 (+6.4) \\
+Qwen3 DPO & 0.579 & 60.6 (+4.0) & 0.682 & 69.2 (+8.2) \\
+Qwen3 judge+NLI, length-matched (SimPO) & 0.592 & 62.2 (+5.6) & 0.683 & 69.4 (+8.4) \\
+\bottomrule
+\end{tabular}}
+
+\vspace{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+Comparison & 1.5B: $\Delta p$ (points) & 3B: $\Delta p$ (points) \\
+\midrule
+Gemma~4 NLI-DPO $-$ Gemma~4 SFT & +1.5 [-0.2, +3.2] & +0.4 [-1.8, +2.5] \\
+Gemma~4 judge+NLI, length-matched (SimPO) $-$ Gemma~4 SFT & -0.6 [-2.2, +1.0] & -0.2 [-2.0, +1.7] \\
+Gemma~4 judge, length-matched (SimPO) $-$ Gemma~4 SFT & +0.2 [-1.1, +1.4] & -0.7 [-2.3, +0.7] \\
+Gemma~4 judge+NLI, length-matched (SimPO) $-$ Gemma~4 NLI-DPO & -2.1 [-4.0, -0.3] & -0.5 [-2.8, +1.7] \\
+LLaMA-2 DPO ($H_A$) $-$ LLaMA-2 SFT & -0.6 [-2.2, +1.0] & -0.7 [-2.9, +1.5] \\
+LLaMA-2 judge+NLI, length-matched (SimPO) $-$ LLaMA-2 SFT & +1.2 [-0.3, +2.7] & -0.4 [-2.4, +1.5] \\
+Qwen3 DPO $-$ Qwen3 SFT & -1.0 [-2.5, +0.5] & +1.0 [-1.1, +3.1] \\
+Qwen3 judge+NLI, length-matched (SimPO) $-$ Qwen3 SFT & +0.3 [-0.7, +1.5] & +1.1 [-0.4, +2.7] \\
+\bottomrule
+\end{tabular}}
+\end{table}

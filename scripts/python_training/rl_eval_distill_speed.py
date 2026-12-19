@@ -8,7 +8,7 @@ from peft import PeftModel
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--base_model_path", type=str, default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--base_model_path", type=str, default="Qwen/Qwen3-8B")
     parser.add_argument("--lora_path", type=str, required=True, help="Path to the distilled LoRA")
     parser.add_argument("--test_data_path", type=str, required=True)
     parser.add_argument("--output_path", type=str, required=True)

@@ -8,7 +8,7 @@ PLE-equipped) on PeerWise explanation data using LoRA (PEFT). Small-scale
 starter configuration: Cardiff Biology domain only (~5.5K training examples).
 
 Usage (single GPU, 1x A100 80GB):
-    CUDA_VISIBLE_DEVICES=0 conda run -n qwen3-rl python3 rl_train_sft_gemma4.py \\
+    CUDA_VISIBLE_DEVICES=3 conda run -n qwen3-rl python3 rl_train_sft_gemma4.py \\
         --model_name_or_path google/gemma-4-E4B-it \\
         --data_path ./preference_data/Paul_new_data/Cardiff_all_generator_train_avg_3_lenexp_10.json \\
         --output_dir ./rl_sft_gemma4_e4b_cardiff_generator \\

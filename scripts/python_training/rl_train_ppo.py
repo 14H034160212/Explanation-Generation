@@ -17,7 +17,7 @@ When to prefer PPO over DPO:
 
 Usage (single GPU, CUDA_VISIBLE_DEVICES=4):
     CUDA_VISIBLE_DEVICES=4,7 python rl_train_ppo.py \
-        --model_name_or_path /data/shared/llama2/llama-2-13b-hf \
+        --model_name_or_path meta-llama/Llama-2-13b-hf \
         --sft_adapter_path ./rl_sft_llama2_13b_generator \
         --verifier_path ./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \
@@ -65,7 +65,7 @@ VERIFIER_INSTRUCTION = (
 @dataclass
 class ModelArguments:
     model_name_or_path: str = field(
-        default="/data/shared/llama2/llama-2-13b-hf",
+        default="meta-llama/Llama-2-13b-hf",
         metadata={"help": "Actor base model (HF ID or local path)."},
     )
     sft_adapter_path: Optional[str] = field(

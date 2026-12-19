@@ -40,7 +40,7 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 @dataclass
 class ScriptArguments:
-    base_model_path: str = field(default="/data/shared/qwen3/Qwen3-8B")
+    base_model_path: str = field(default="Qwen/Qwen3-8B")
     init_adapter_path: Optional[str] = field(
         default="./rl_dpo_multiplicative_qwen3_8b_generator",
         metadata={"help": "DPO or SFT LoRA adapter to initialise the policy. "

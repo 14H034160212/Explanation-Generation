@@ -39,13 +39,13 @@ try:
 except Exception as e:
     print(f"nltk Import Error: {e}")
 
-data_path = "/data/qbao775/Explanation-Generation/preference_data/Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/UK_medical_year1_all_generator_train_avg_3_lenexp_10_update.json"
+data_path = "./preference_data/Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/UK_medical_year1_all_generator_train_avg_3_lenexp_10_update.json"
 if os.path.exists(data_path):
     print(f"Data Path Exists: {data_path}")
 else:
     print(f"!! DATA PATH MISSING !!: {data_path}")
 
-base_model = "/data/qbao775/Explanation-Generation/vicuna-13b"
+base_model = "./vicuna-13b"
 if os.path.exists(base_model):
     print(f"Base Model Exists: {base_model}")
 else:

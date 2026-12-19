@@ -1,0 +1,4 @@
+# Tables, figure and check_reproduction.py (CPU). Tested with Python 3.9.
+numpy>=1.25
+scipy>=1.11
+matplotlib>=3.9

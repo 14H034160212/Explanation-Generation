@@ -2,12 +2,12 @@
 Best-of-N Reranking for ARC-Challenge (Qwen3-8B)
 Usage:
     CUDA_VISIBLE_DEVICES=4 conda run -n qwen3-rl python3 rl_rerank_arc.py \
-        --test_data_path /data/qbao775/Explanation-Generation/preference_data/Generalization/arc_challenge_random_100.json \
-        --base_model_path /data/shared/qwen3/Qwen3-8B \
-        --sft_lora_path /data/qbao775/Explanation-Generation/models/rl_sft_qwen3_8b_generator \
-        --dpo_lora_path /data/qbao775/Explanation-Generation/models/phase6/sciq_hybrid_dpo_qwen3 \
-        --verifier_path /data/qbao775/Explanation-Generation/models/qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \
-        --output_path /data/qbao775/Explanation-Generation/rl_eval_results/arc_rerank_n16_hybrid_dpo.json \
+        --test_data_path ./preference_data/Generalization/arc_challenge_random_100.json \
+        --base_model_path Qwen/Qwen3-8B \
+        --sft_lora_path ./models/rl_sft_qwen3_8b_generator \
+        --dpo_lora_path ./models/phase6/sciq_hybrid_dpo_qwen3 \
+        --verifier_path ./models/qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \
+        --output_path ./rl_eval_results/arc_rerank_n16_hybrid_dpo.json \
         --n_samples 16 --weight_nli 0.7 --weight_ver 0.3
 """
 

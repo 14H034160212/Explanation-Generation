@@ -6,8 +6,8 @@ Fine-tunes Qwen3-8B on PeerWise explanation data using LoRA (PEFT).
 Uses Qwen3 chat template with enable_thinking=False (no <think> blocks).
 
 Usage (single GPU 7, 81GB free):
-    CUDA_VISIBLE_DEVICES=7 conda run -n qwen3-rl python3 rl_train_sft_qwen3.py \\
-        --model_name_or_path /data/shared/qwen3/Qwen3-8B \\
+    CUDA_VISIBLE_DEVICES=4 conda run -n qwen3-rl python3 rl_train_sft_qwen3.py \\
+        --model_name_or_path Qwen/Qwen3-8B \\
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \\
         --output_dir ./rl_sft_qwen3_8b_generator \\
         --num_train_epochs 3 \\
@@ -18,7 +18,7 @@ Usage (single GPU 7, 81GB free):
         --report_to none > rl_sft_qwen3_training.log 2>&1
 
 Usage (2 GPUs, e.g. GPU 6+7):
-    CUDA_VISIBLE_DEVICES=6,7 torchrun --nproc_per_node=2 --master_port 29501 \\
+    CUDA_VISIBLE_DEVICES=3,4 torchrun --nproc_per_node=2 --master_port 29501 \\
         rl_train_sft_qwen3.py [same args]
 """
 
@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/qwen3/Qwen3-8B")
+    model_name_or_path: str = field(default="Qwen/Qwen3-8B")
     cache_dir: Optional[str] = field(default="cache")
 
 

@@ -4,7 +4,7 @@ import os
 def run_dpo(beta, output_dir):
     cmd = [
         "conda", "run", "-n", "qwen3-rl", "python", "scripts/python_training/rl_train_dpo_qwen3.py",
-        "--model_name_or_path", "/data/shared/qwen3/Qwen3-8B",
+        "--model_name_or_path", "Qwen/Qwen3-8B",
         "--sft_adapter_path", "models/rl_sft_qwen3_8b_generator",
         "--preference_data_path", "./rl_preference_data_verifier_qwen3/preference_pairs.json",
         "--output_dir", output_dir,

@@ -3,7 +3,7 @@ import os
 from huggingface_hub import snapshot_download
 
 model_id = "Qwen/Qwen3-8B"
-local_dir = "/data/shared/qwen3/Qwen3-8B"
+local_dir = "Qwen/Qwen3-8B"
 
 os.makedirs(local_dir, exist_ok=True)
 print(f"[INFO] Downloading {model_id} -> {local_dir}")

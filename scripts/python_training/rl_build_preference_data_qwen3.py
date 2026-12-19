@@ -8,7 +8,7 @@ Uses Qwen3 chat template with enable_thinking=False.
 
 Usage:
     CUDA_VISIBLE_DEVICES=6,7 conda run -n qwen3-rl python3 rl_build_preference_data_qwen3.py \\
-        --generator_path /data/shared/qwen3/Qwen3-8B \\
+        --generator_path Qwen/Qwen3-8B \\
         --lora_adapter_path ./rl_sft_qwen3_8b_generator \\
         --verifier_path ./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \\
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \\
@@ -150,7 +150,7 @@ def get_verifier_score(
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--generator_path", default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--generator_path", default="Qwen/Qwen3-8B")
     parser.add_argument("--lora_adapter_path", default="./rl_sft_qwen3_8b_generator")
     parser.add_argument("--verifier_path", default="./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2")
     parser.add_argument("--data_path", default="./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json")

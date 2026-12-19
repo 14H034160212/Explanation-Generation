@@ -2,7 +2,7 @@ import json
 import os
 import numpy as np
 
-results_dir = "/data/qbao775/Explanation-Generation/rl_eval_results/"
+results_dir = "./rl_eval_results/"
 files = [
     "law_high_bleu.json",
     "law_hyper_bleu.json",

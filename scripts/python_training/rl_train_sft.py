@@ -6,9 +6,9 @@ Fine-tunes LLaMA-2-13B on PeerWise explanation data using LoRA (PEFT).
 Uses standard Alpaca prompt format consistent with the legacy ILearner pipeline.
 
 Usage (4x A100 80GB, GPUs 4-7):
-    CUDA_VISIBLE_DEVICES=4,5,6,7 torchrun --nproc_per_node=4 --master_port 29500 \\
+    CUDA_VISIBLE_DEVICES=3,4 torchrun --nproc_per_node=4 --master_port 29500 \\
         rl_train_sft.py \\
-        --model_name_or_path /data/shared/llama2/llama-2-13b-hf \\
+        --model_name_or_path meta-llama/Llama-2-13b-hf \\
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \\
         --output_dir ./rl_sft_llama2_13b_generator \\
         --num_train_epochs 3 \\
@@ -50,7 +50,7 @@ ALPACA_TEMPLATE = (
 @dataclass
 class ModelArguments:
     model_name_or_path: str = field(
-        default="/data/shared/llama2/llama-2-13b-hf",
+        default="meta-llama/Llama-2-13b-hf",
         metadata={"help": "Local path or HuggingFace model ID. Default: LLaMA-2-13B-HF."},
     )
     cache_dir: Optional[str] = field(default="cache")

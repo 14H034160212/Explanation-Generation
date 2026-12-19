@@ -1,0 +1,20 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.60\linewidth,height=0.33\linewidth,
+  xlabel={$\Delta$ held-out NLI (DPO $-$ SFT)}, ylabel={$\Delta$ held-out NLI, answer masked},
+  xmin=-0.1,xmax=0.32,ymin=-0.08,ymax=0.18, grid=major, grid style={gray!20},
+  legend pos=outer north east, legend style={font=\scriptsize}, tick label style={font=\scriptsize}, label style={font=\small}]
+\addplot[black!50,dashed,forget plot] coordinates {(-0.1,0) (0.32,0)};
+\addplot[black!50,dashed,forget plot] coordinates {(0,-0.08) (0,0.18)};
+\addplot[only marks,mark=*,mark size=2.4pt,color=blue] coordinates {(0.190,0.089) (0.078,0.079) (0.122,0.109) (0.191,0.153) (0.159,0.113)};
+\addlegendentry{LLaMA-2-13B}
+\addplot[only marks,mark=square*,mark size=2.4pt,color=red] coordinates {(0.214,0.017) (0.064,-0.008) (0.010,0.023) (-0.010,0.014) (0.033,-0.011)};
+\addlegendentry{Qwen3-8B}
+\addplot[only marks,mark=triangle*,mark size=2.4pt,color=green!50!black] coordinates {(0.161,0.045) (-0.060,0.029) (0.105,0.026) (0.235,0.064) (0.148,0.014)};
+\addlegendentry{Gemma~4 E4B}
+\end{axis}
+\end{tikzpicture}
+\caption{Where the entailment gain comes from. Each point is one (model, test set) cell of Table~\ref{tab:main}. $x$: change in held-out NLI after DPO. $y$: the same change after the correct answer's key terms are masked in the explanation. LLaMA-2 (blue) and Gemma~4 (green) cells stay above zero on $y$ in all ten cases, while outputs get shorter and copy the answer no more often (Table~\ref{tab:main}): the gain is not restatement. Qwen3 cells (red) sit near zero on $y$.}
+\label{fig:masking}
+\end{figure}

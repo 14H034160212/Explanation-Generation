@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
-BASE        = "/data/qbao775/Explanation-Generation"
+BASE        = "."
 EVAL_DIR    = f"{BASE}/rl_eval_results"
 WATCHER_LOG = f"{BASE}/gpu4_watcher.log"
 JOB_LOG     = f"{BASE}/gpu4_watcher_jobs.log"
@@ -28,8 +28,8 @@ JOB_LOG     = f"{BASE}/gpu4_watcher_jobs.log"
 PY_L = "/data/qbao775/miniconda3/envs/llm-tuning/bin/python3"
 PY_Q = "/data/qbao775/miniconda3/envs/qwen3-rl/bin/python3"
 
-LLAMA2  = "/data/shared/llama2/llama-2-13b-hf"
-QWEN3   = "/data/shared/qwen3/Qwen3-8B"
+LLAMA2  = "meta-llama/Llama-2-13b-hf"
+QWEN3   = "Qwen/Qwen3-8B"
 SFT_L   = f"{BASE}/rl_sft_llama2_13b_generator"
 SFT_Q   = f"{BASE}/rl_sft_qwen3_8b_generator"
 VFR     = f"{BASE}/qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2"

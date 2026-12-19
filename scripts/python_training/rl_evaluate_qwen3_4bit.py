@@ -8,7 +8,7 @@ Usage:
     CUDA_VISIBLE_DEVICES=0 conda run -n qwen3-rl python3 \
         scripts/python_training/rl_evaluate_qwen3_4bit.py \
         --test_data_path preference_data/Paul_new_data/Cardiff/Cardiff_vicuna_13b_finetuned_random_100.json \
-        --base_model_path /data/shared/qwen3/Qwen3-8B \
+        --base_model_path Qwen/Qwen3-8B \
         --sft_lora_path models/rl_sft_qwen3_8b_generator \
         --output_path rl_eval_results/qwen3_4bit_cardiff_eval.json \
         --device cuda:0 --verifier_device cuda:0 --nli_device cpu
@@ -296,7 +296,7 @@ def evaluate_model(model_name, gen_model, gen_tok, ver_model, ver_tok,
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--test_data_path", required=True)
-    parser.add_argument("--base_model_path", default="/data/shared/qwen3/Qwen3-8B")
+    parser.add_argument("--base_model_path", default="Qwen/Qwen3-8B")
     parser.add_argument("--sft_lora_path", default="models/rl_sft_qwen3_8b_generator")
     parser.add_argument("--verifier_path",
                         default="models/qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2")

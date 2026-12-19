@@ -7,7 +7,7 @@ The trained Verifier model acts as the Reward Model.
 
 Usage (single GPU 7):
     CUDA_VISIBLE_DEVICES=7 conda run -n qwen3-rl python3 rl_train_ppo_qwen3.py \
-        --model_name_or_path /data/shared/qwen3/Qwen3-8B \
+        --model_name_or_path Qwen/Qwen3-8B \
         --sft_adapter_path ./rl_sft_qwen3_8b_generator \
         --verifier_path ./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2 \
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \
@@ -44,7 +44,7 @@ VERIFIER_INSTRUCTION = (
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/qwen3/Qwen3-8B")
+    model_name_or_path: str = field(default="Qwen/Qwen3-8B")
     sft_adapter_path: Optional[str] = field(default="./rl_sft_qwen3_8b_generator")
     verifier_path: str = field(default="./qiming_alpaca_7B_Cardiff_Sydney_merged_verifier_way_2")
     output_dir: str = field(default="./rl_ppo_qwen3_8b_generator")

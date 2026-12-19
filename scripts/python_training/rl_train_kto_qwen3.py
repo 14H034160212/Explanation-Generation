@@ -22,7 +22,7 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/qwen3/Qwen3-8B")
+    model_name_or_path: str = field(default="Qwen/Qwen3-8B")
     sft_adapter_path: Optional[str] = field(default="models/rl_sft_qwen3_8b_generator")
     cache_dir: Optional[str] = field(default="cache")
 

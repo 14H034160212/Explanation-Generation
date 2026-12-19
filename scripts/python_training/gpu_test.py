@@ -4,7 +4,7 @@ import sys
 import os
 
 device = "cuda:0"
-model_path = "/data/qbao775/Explanation-Generation/vicuna-13b"
+model_path = "./vicuna-13b"
 print(f"CUDA_VISIBLE_DEVICES: {os.environ.get('CUDA_VISIBLE_DEVICES')}")
 print(f"Device count: {torch.cuda.device_count()}")
 print(f"Loading model to {device}...")

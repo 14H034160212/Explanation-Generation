@@ -1,7 +1,7 @@
 import json
 import os
 
-results_dir = "/data/qbao775/Explanation-Generation/rl_eval_results/"
+results_dir = "./rl_eval_results/"
 
 TARGETS = {
     "Law": {"bleu": 0.1382, "acr": 0.7171, "nli": 0.7366},

@@ -9,7 +9,7 @@ alignment tax observed when using verifier reward for Qwen3.
 
 Usage (two GPUs, actor on cuda:0, NLI on CPU):
     CUDA_VISIBLE_DEVICES=5,7 python rl_train_ppo_nli.py \
-        --model_name_or_path /data/shared/llama2/llama-2-13b-hf \
+        --model_name_or_path meta-llama/Llama-2-13b-hf \
         --sft_adapter_path ./rl_dpo_nli_llama2_generator \
         --output_dir ./rl_ppo_nli_llama2_generator \
         --data_path ./Paul_new_data/Merged_Sydney_Cardiff_Law_Medical_Y1_Y2/generator_merged_avg_3_lenexp_10.json \
@@ -58,7 +58,7 @@ ALPACA_PROMPT = (
 
 @dataclass
 class ModelArguments:
-    model_name_or_path: str = field(default="/data/shared/llama2/llama-2-13b-hf")
+    model_name_or_path: str = field(default="meta-llama/Llama-2-13b-hf")
     sft_adapter_path: Optional[str] = field(
         default="./rl_sft_llama2_13b_generator",
         metadata={"help": "SFT or DPO-NLI LoRA adapter to initialise the Actor."},
