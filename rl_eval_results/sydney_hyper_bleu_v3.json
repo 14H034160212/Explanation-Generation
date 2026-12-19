@@ -1,0 +1,54 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a3bf00f744: available on request, see README]",
+        "reference": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "best_explanation": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "metrics": {
+            "nli": 0.9939444661140442,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 09ab943971: available on request, see README]",
+        "reference": "[PeerWise text 7211d6eee5: available on request, see README]",
+        "best_explanation": "True, identifying the problem could be quite difficult. Poor quality DNA in particular is very common when sequencing plasmid DNA templates, thus, reviewing the sample and the methods used to extract it are necessary when trying to identify the reason for results.",
+        "Generated_Explanation": "True, identifying the problem could be quite difficult. Poor quality DNA in particular is very common when sequencing plasmid DNA templates, thus, reviewing the sample and the methods used to extract it are necessary when trying to identify the reason for results.",
+        "metrics": {
+            "nli": 0.000586210167966783,
+            "verifier": 2.0,
+            "acr": 1.0,
+            "bleu": 0.6369136105468162
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1c41634b51: available on request, see README]",
+        "reference": "[PeerWise text b78cebcfc5: available on request, see README]",
+        "best_explanation": "[PeerWise text b78cebcfc5: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text b78cebcfc5: available on request, see README]",
+        "metrics": {
+            "nli": 0.984879195690155,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a1004e29e6: available on request, see README]",
+        "reference": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "best_explanation": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "metrics": {
+            "nli": 0.9901946187019348,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    }
+]

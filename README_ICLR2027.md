@@ -26,10 +26,12 @@ python scripts/rebuttal_iclr/summary_figure.py
 | Reproduced verifier | `train_verifier_repro.py`, `check_verifier_repro.py` | `rebuttal_verifier_repro_check.json` |
 
 **What is not here**
-- The PeerWise test questions and training files behind these evaluations. Scripts that re-score or re-judge outputs
+- The PeerWise questions and training files behind these evaluations; they are available on request by e-mail (see
+  "PeerWise data" in [README.md](README.md)). Scripts that re-score or re-judge outputs
   need them; the table scripts do not, except for the preference-pair statistics table, which `gen_tables.py` then skips.
   Question text was removed from the `*_generations.json` files added with this release.
 - The LoRA adapters, the original Alpaca-7B verifier (lost) and the human raters' individual answer sheets.
 
-**Redaction.** Some model outputs contained e-mail addresses. They are replaced by `[EMAIL]` in the files added with this
-release, so re-scoring those outputs can differ slightly from the stored scores.
+**Redaction.** E-mail addresses in model outputs are replaced by `[EMAIL]`, and PeerWise text by placeholders, so
+re-scoring the affected outputs can differ slightly from the stored scores. Models trained on PeerWise can still
+reproduce short passages of it in their own outputs.

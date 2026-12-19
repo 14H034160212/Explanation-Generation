@@ -1,0 +1,62 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e88f58cac9: available on request, see README]",
+        "reference": "[PeerWise text b1eba60a02: available on request, see README]",
+        "best_explanation": "The axillary nerve passes through the quadrangular space which is bounded by the humerus, teres minor and the deltoid. The axillary nerve is vulnerable to damage from shoulder surgery or traction if the shoulder is dislocated. Symptoms of this may include weakness and loss of sensation in the deltoid region.  https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/ Quadrangular Space\u2022Space in the shoulder region bounded by 3 bones \u2013Humerus\u2022Lateral border \u2013Formed by the humerus\u2022Medial border \u2013Formed by the long head of triceps brachii\u2022Inferior border \u2013Formed by the teres minor\u2022Superior border \u2013Formed by the teres major The Axillary Nerve\u2022Anterior rami of the cervical nerves C5 and C6\u2022Origin \u2013Anterior rami of C5 and C6\u2022Passes through the quadrangular space\u2022Bounded by the humerus, teres minor and the deltoid\u2022Vulnerable to damage from shoulder surgery or traction if the shoulder is dislocated\u2022Symptoms of this may include weakness and loss of sensation in the deltoid region https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/ Quadrangular Space Space in the shoulder region bounded by 3 bones \u2013Humerus\u2022Lateral border \u2013Formed by the humerus\u2022Medial border \u2013Formed by the long head of triceps brachii\u2022Inferior border \u2013Formed by the teres minor\u2022Superior border \u2013Formed by the teres major The Axillary NerveAnterior rami of the cervical nerves C5 and C6Origin \u2013Anterior rami of C5 and C6Passes through the quadrangular spaceBounded by the humerus, teres minor and the deltoidVulnerable to damage from shoulder surgery or traction if the shoulder is dislocatedSymptoms of this may include weakness and loss of sensation in the deltoid region https://teachmeanatomy.info/upper-limb/nerves/axillary-nerve/ I hope this helps! Let me know if you have",
+        "metrics": {
+            "nli": 0.9914854168891907,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.030871092542229424
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1883f6e244: available on request, see README]",
+        "reference": "[PeerWise text 437b31d8dc: available on request, see README]",
+        "best_explanation": "GLUT 2 is the glucose transporter that is found in beta cells of the pancreas. It acts as a glucose sensor, stimulating the release of insulin when blood glucose is high. - It has a low affinity for glucose, meaning that it only allows glucose to enter the cell when blood glucose is high. - The glucose must be present in the blood as it cannot cross the cell membrane via this transporter.  GLUT 1 and GLUT 3 are ubiquitous glucose transporters and are found in every cell.  They have a high affinity for glucose and allow it to enter the cell even when blood glucose is low.  GLUT 4 is found in muscle and adipose tissue and responds to insulin by bringing glucose into the cell.  It has a high affinity for glucose.  GLUT 5 is found in the kidney and reabsorbs glucose in the nephron.   This was in the 'Principles of homeostasis' lecture in case 11.  Dr James Matthews Immunology Phase 3 Lecture 'Insulin and Inflammation: The Two Faces of Protein 2' 23/11/2016 1. GLUT 2 transporters found in the beta cells of the pancreas. 2. Acts as a glucose sensor, stimulating the release of insulin when blood glucose is high. 3. Low affinity for glucose. 4. Blood glucose must be high for the glucose to enter the cell. 5. Binds to glucose and moves it across the cell membrane. 6. Glucose cannot enter the cell via this transporter without the presence of insulin. 7. The insulin response promotes glucose uptake into cells and inhibits the production of glucose. 8. Insulin is produced by the beta cells of the pancreas. 9. The beta cells sense the glucose and respond by producing insulin. 10. The insulin stimulates the movement of glucose into the cells. 11. The glucose",
+        "metrics": {
+            "nli": 0.00276777520775795,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.07802562641240367
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7d13641441: available on request, see README]",
+        "reference": "[PeerWise text d79025007e: available on request, see README]",
+        "best_explanation": "Damage to the radial nerve results in a 'wrist drop' in which the patient is unable to lift the wrist. There is also likely to be a loss of sensation in the lateral aspect of the forearm. This is because the radial nerve supplies the extensor muscles of the arm and the lateral aspect of the forearm. The radial nerve also supplies the posterior aspect of the hand, the thumb and the index and middle fingers. As the thumb, index finger and middle finger are mobile the radial nerve is most likely to be damaged in a 'wrist drop'. The ulnar nerve supplies the medial aspect of the forearm and the anterior aspect of the hand. The median nerve supplies the lateral aspect of the forearm, the posterior aspect of the hand and the flexor muscles of the arm. The musculocutaneous nerve supplies the anterior aspect of the arm. The medial pectoral nerve supplies the medial aspect of the thorax. The radial nerve is the terminal branch of the posterior cord of the brachial plexus. The ulnar nerve is the terminal branch of the medial cord of the brachial plexus. The median nerve is a branch of the medial cord. The musculocutaneous nerve is a branch of the lateral cord. The medial pectoral nerve is a branch of the medial cord.  Information from Moore's Anatomy under Radial Nerve and Brachial Plexus.  Anatomy and Physiology of the Nervous System tutorial in PCS1 clinical skills booklet.  PCS1- Wk6- General Sensation- Small Group Tutorial- hind leg/forearm (23771730) and General Sensation- Lecture (23771728) and Upper Limb- Small Group Tutorial (23771731) and Upper Limb- Lecture (23771730)  and Upper Limb- Essential Clinical Anatomy- Lecture (23771742) and Upper Limb- Gray's Anatomy for Students (accessed through Wiley Online Library)",
+        "metrics": {
+            "nli": 0.6924768686294556,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.08691840973893623
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text fdc3e6ef68: available on request, see README]",
+        "reference": "[PeerWise text 7422295ddc: available on request, see README]",
+        "best_explanation": "In heart failure, sympathetic stimulation is activated as a compensatory mechanism to raise the resting heart rate.  Endothelin pathway activation is responsible for increasing blood pressure to counteract the reduced ejection fraction.  Parasympathetic inhibition is responsible for decreasing the heart rate to reduce cardiac output.  RAAS activation causes sodium and water retention to increase blood volume.  Left ventricular hypertrophy is a result of the increased workload on the heart and is not a compensatory mechanism.  The increase in resting heart rate is one of the earliest symptoms of heart failure, and is caused by the activation of the sympathetic nervous system. This is in direct contrast to the parasympathetic inhibition that occurs in the body to decrease heart rate in heart failure.  The sympathetic stimulation of the heart causes an increased force of contraction, and the increased afterload places greater demands on the heart to increase its output.  The increased heart rate increases the oxygen demand of the heart, and it is not until this is not met that symptoms start to appear.  At rest, the heart beats slower to save energy, but with exercise the heart rate increases to increase cardiac output.  In heart failure, the heart is unable to increase its cardiac output despite the increase in resting heart rate.  As the heart is unable to increase its output, the increased afterload and oedema (build up of fluid) in the periphentery causes an inability to exercise and leads to the typical symptoms of heart failure.  The increased resting heart rate is therefore a manifestation of the neurohormonal compensatory mechanisms, but is not responsible for increasing the workload on the heart. This workload is increased as the heart cannot increase its output.  Source: Kumar and Clark's Clinical Medicine, 9e.  The information in this answer is from the 'The approach to the patient with heart failure' section.  I have reworded some of the information to make it more concise and to focus on the most relevant aspects for this question.  I hope this answer is helpful! If you have any questions or would like to see any other answers, please don't hesitate to ask.",
+        "metrics": {
+            "nli": 0.002162125427275896,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0715557443252779
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e31c8a8832: available on request, see README]",
+        "reference": "[PeerWise text d80c41df49: available on request, see README]",
+        "best_explanation": "A: An aganglionic segment of bowel, resulting in an inability of the smooth muscle to contract, thus causing an apparent obstruction due to lack of bowel motility. This is the classic presentation of Hirschprung's disease, usually seen in the context of congenital aganglionic megacolon. The defect usually arises during embryonic development, when the precursor of the enteric nervous system, the splanchnic mesoderm, fails to migrate into the bowel wall.  B: An agglanglionic segment of bowel, resulting in an inability of the smooth muscle to relax, thus causing bowel obstruction. This is the correct answer.  C: A patent ductus arteriosum, resulting in mixing of blood from the right and left sides of the heart causing systemic blood to have less than full oxygenation. This is a product of the foregut not being patent, resulting in mixing of the venous blood. This is a classic presentation of a number of conditions, including transposition of great vessels, and isomerism.  D: A small, blind-ended pouch of bowel exists in the ileum, within two feet of the ileocaecal junction. This is the description of a Meckel's diverticulum, which usually arises post embryonic development, as the ectodermal tissue that fails to integrate with the bowel wall is in the ileum, usually 2 feet from the ileocaecal junction.  E: The duodenum is not patent, resulting in an obstruction in the upper gastrointestinal tract. This is the result of the midgut not being patent, resulting in obstruction of the upper GI tract. This is a classic presentation of annular pancreas, where the pancreas forms a ring around the superior mesenteric artery, resulting in its absence from the duodenum. Other conditions include: 1) duodenal atresia (complete aganglionic bowel) 2) Jejunal atresia (complete aganglionic bowel before the ampulla of Vater) 3) Failure of the midgut to rotate during development, resulting in a complete obstruction of the hindgut (the hindgut is",
+        "metrics": {
+            "nli": 0.0047506606206297874,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.046793505848908165
+        }
+    }
+]

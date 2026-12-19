@@ -1,0 +1,542 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e88f58cac9: available on request, see README]",
+        "reference": "[PeerWise text b1eba60a02: available on request, see README]",
+        "best_explanation": "Explanation: The quadrangular space is a region in the axilla (armpit) that contains the axillary nerve, which is responsible for supplying muscles in the upper limb. The axillary nerve passes through the quadrangular space, with the lateral border being formed by the humerus. The medial border of the quadrangular space is formed by the humerus, which is the bone in the upper arm. The correct option is therefore C, which states that the long head of triceps brachii forms the medial border of the quadrangular space.\n\nReference:\n\n* Anatomy and Physiology, 9th edition, Tortora and Derrickson\n* Human Anatomy and Physiology, 9th edition, Elaine N. Marieb and Katja Hoehn\n\nGenerated explanation:\n\nThe quadrangular space is a region in the axilla (armpit) that contains the axillary nerve, which is responsible for supplying muscles in the upper limb. The axillary nerve passes through the quadrangular space, with the lateral border being formed by the humerus. The medial border of the quadrangular space is formed by the humerus, which is the bone in the upper arm. The correct option is therefore C, which states that the long head of triceps brachii forms the medial border of the quadrangular space.",
+        "metrics": {
+            "nli": 0.9089322090148926,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03712330360767577
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1883f6e244: available on request, see README]",
+        "reference": "[PeerWise text 437b31d8dc: available on request, see README]",
+        "best_explanation": "1. GLUT 2 is the glucose transporter that acts as a glucose sensor, stimulating the release of insulin when required. It is found in the plasma membrane of cells and facilitates the transport of glucose across the cell membrane. When glucose levels in the blood are high, GLUT 2 receptors trigger the release of insulin from the pancreas to help lower the levels of glucose in the blood.\n\nExplanation:\n\nGlucose is an essential nutrient for the body, and it is transported across the cell membrane using specific transporters. The GLUT (glucose transporter) family of proteins is responsible for facilitating the transport of glucose across the cell membrane. There are several types of GLUT transporters, including GLUT 1, GLUT 2, GLUT 3, GLUT 4, and GLUT 5.\n\nOf these, GLUT 2 is the glucose transporter that acts as a glucose sensor, stimulating the release of insulin when required. It is found in the plasma membrane of cells and facilitates the transport of glucose across the cell membrane. When glucose levels in the blood are high, GLUT 2 receptors trigger the release of insulin from the pancreas to help lower the levels of glucose in the blood.\n\nGLUT 1 is found in the plasma membrane and erythrocytes (red blood cells) and is responsible for facilitating the transport of glucose across these membranes. GLUT 3 is found in the plasma membrane of neurons and is responsible for facilitating the transport of glucose to these cells. GLUT 4 is found in the muscle and adipose tissue and is responsible for facilitating the transport of glucose to these cells during exercise. GLUT 5 is found in the kidney and is responsible for reabsorbing glucose from the filtrate.\n\nIn summary, GLUT 2 is the glucose transporter that acts as a glucose sensor, stimulating the release of insulin when required. It is found in the plasma membrane of cells and facilitates the transport of glucose",
+        "metrics": {
+            "nli": 0.0016749195056036115,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.07221177951636659
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7d13641441: available on request, see README]",
+        "reference": "[PeerWise text d79025007e: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe patient's symptoms of wrist drop and loss of sensation in the forearm suggest that the patient has likely damaged the radial nerve. The radial nerve is responsible for controlling the muscles of the back of the hand and wrist, as well as the sensation in the back of the hand and the palm side of the forearm.\n\nThe median nerve, ulnar nerve, musculocutaneous nerve, and medial pectoral nerve are all responsible for different functions. The median nerve controls the muscles of the front of the hand and the sensation in the palm of the hand. The ulnar nerve controls the muscles of the hand and wrist, as well as the sensation in the little finger and the palm side of the hand. The musculocutaneous nerve controls the muscles of the forearm, and the medial pectoral nerve controls the muscles of the chest wall and the sensation in the upper chest.\n\nBased on the patient's symptoms, the radial nerve is the most likely nerve to have been damaged.",
+        "metrics": {
+            "nli": 0.9489260911941528,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.015851309721203424
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text fdc3e6ef68: available on request, see README]",
+        "reference": "[PeerWise text 7422295ddc: available on request, see README]",
+        "best_explanation": "1. The neurohormonal compensatory mechanism responsible for the increase in resting heart rate in the given scenario is sympathetic stimulation. 2. Martha's GP noticed that her resting heart rate has increased since her last check up, which is a compensatory response to her early stages of heart failure. 3. The increase in resting heart rate is a result of the neurohormonal compensatory mechanism, which is responsible for maintaining cardiovascular homeostasis in the presence of heart failure. 4. The sympathetic nervous system is activated in response to the decreased efficiency of the heart, which leads to an increase in resting heart rate. 5. Option A: Endothelin pathway activation is not responsible for the increase in resting heart rate in the given scenario. Option B: Left ventricular hypertrophy is a result of the heart failure and not the compensatory mechanism responsible for the increase in resting heart rate. Option C: Parasympathetic inhibition is the opposite of sympathetic stimulation and is not responsible for the increase in resting heart rate. Option D: RAAS activation is not directly related to the increase in resting heart rate in the given scenario. Option E: Sympathetic stimulation is the correct answer as it is the neurohormonal compensatory mechanism responsible for maintaining cardiovascular homeostasis in the presence of heart failure.",
+        "metrics": {
+            "nli": 0.0008574243984185159,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03551245361321063
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e31c8a8832: available on request, see README]",
+        "reference": "[PeerWise text d80c41df49: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe young patient who comes into the A&E department with suspected Hirschsprung's disease is likely to have an aganglionic segment of bowel, resulting in an inability of the smooth muscle to relax, thus causing bowel obstruction. This is the most appropriate answer among the given options.\n\nHirschsprung's disease is a congenital disorder characterized by an absence or aganglionosis of the gut segment, resulting in a lack of peristalsis in the affected portion of the gut. The resulting obstruction can be caused by a failure of the smooth muscle to relax, as stated in Option B. This leads to an apparent obstruction due to lack of bowel motility, which is the hallmark of the condition.\n\nOption A describes an aganglionic segment of bowel, resulting in an inability of the smooth muscle to contract, thus causing an apparent obstruction due to lack of bowel motility. This is a correct description of the condition, but it is not the most likely cause of the obstruction in this particular case.\n\nOption C describes a patent ductus arteriosum, which is a congenital heart defect that allows blood to flow from the aorta to the pulmonary artery, resulting in mixing of blood from the right and left sides of the heart. This condition can cause systemic blood to have less than full oxygenation, but it is not related to the gastrointestinal system and is not the most likely cause of the obstruction in this case.\n\nOption D describes a small, blind-ended pouch of bowel that exists in the ileum, within two feet of the ileocaecal junction. This is a rare condition called a Meckel's diverticulum, which is congenital and not related to Hirschsprung's disease.\n\nOption E describes a duodenum that is not patent, resulting in an obstruction in the upper gastrointestinal tract. This is also not related to Hirschsprung's disease and is not the most likely cause of the obstruction in this case.\n\nIn conclusion, the young patient with suspected Hirschsprung's disease is likely to have an aganglionic segment of bowel, resulting in an inability of the smooth",
+        "metrics": {
+            "nli": 0.002015311736613512,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03859691043049776
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 0a83773132: available on request, see README]",
+        "reference": "[PeerWise text 1ebd27ec4f: available on request, see README]",
+        "best_explanation": "\u200b",
+        "metrics": {
+            "nli": 0.9649659395217896,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ebe4e001fd: available on request, see README]",
+        "reference": "[PeerWise text cf92309344: available on request, see README]",
+        "best_explanation": "1. Explanation: The brown pigment in poo is caused by the presence of stercobilin, which is a breakdown product of hemoglobin. This pigment is formed when the body is unable to properly break down and excrete the iron contained in hemoglobin. As a result, the iron is excreted in the feces, giving it a brown color.\n2. Rationale: The question is asking about the brown pigment in feces, which is a common symptom of certain gastrointestinal disorders, such as hemochromatosis. Hemochromatosis is a genetic disorder that affects the body's ability to properly excrete iron, leading to iron overload and damage to various organs and tissues. Conjugated bilirubin, unconjugated bilirubin, urobilinogen, and bran flakes are not responsible for the brown pigment in feces.\n3. Conclusion: The correct answer is Option D, stercobilin. This explanation is consistent with the given question and provides a clear and concise explanation of the cause of the brown pigment in feces. It also provides a rationale for why this explanation is relevant to the disorder of hemochromatosis.",
+        "metrics": {
+            "nli": 0.0009949689265340567,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.009517529018020722
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 50a6ffa685: available on request, see README]",
+        "reference": "[PeerWise text 18e15d1c23: available on request, see README]",
+        "best_explanation": "Explanation: The NICE (National Institute for Health and Care Excellence) guidelines recommend using clozapine in the instance of treatment-resistant schizophrenia. Clozapine is an atypical antipsychotic medication that is known to cause significant agranulocytosis, a condition in which the white blood cell count drops to dangerous levels, as a side effect. This can happen even in patients who have been tolerating the medication for a long time, and a lifestyle change can sometimes trigger this toxic reaction. Quitting smoking is known to be one such lifestyle change that can cause previously tolerated doses of clozapine to become toxic. Therefore, Option D is the correct answer.\n\nComment:\n\nThe NICE guidelines recommend using clozapine in the instance of treatment-resistant schizophrenia. Clozapine is an atypical antipsychotic medication that is known to cause significant agranulocytosis, a condition in which the white blood cell count drops to dangerous levels, as a side effect. This can happen even in patients who have been tolerating the medication for a long time, and a lifestyle change can sometimes trigger this toxic reaction. Quitting smoking is known to be one such lifestyle change that can cause previously tolerated doses of clozapine to become toxic. Therefore, Option D is the correct answer.",
+        "metrics": {
+            "nli": 0.9160880446434021,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0018868399488969074
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a0a4675a5c: available on request, see README]",
+        "reference": "[PeerWise text c125275b68: available on request, see README]",
+        "best_explanation": "Explanation: The surgery that the patient underwent could have damaged one of the cranial nerves. The cranial nerves are a group of nerves that emerge directly from the brain and control various functions of the head and neck. The nerve that controls the muscles of the larynx (voice box) is the recurrent laryngeal nerve, which is a branch of the vagus nerve. The vagus nerve is the tenth cranial nerve and it controls many functions of the head and neck, including swallowing and speech. Therefore, the patient's hoarse throat after surgery is most likely due to damage to the recurrent laryngeal nerve, which is a branch of the vagus nerve.",
+        "metrics": {
+            "nli": 0.0010768190259113908,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03997331186368644
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b56a90b871: available on request, see README]",
+        "reference": "[PeerWise text e1dd150a87: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe bouncer at the door of Glam is an aspiring \"transporter\" and is currently admiring the function of an antiporter. An antiporter is a type of protein that regulates the flow of ions and molecules into and out of cells by maintaining a concentration gradient. The bouncer is controlling who enters the club by allowing two people to leave for every one person that he lets in. This can be interpreted as the bouncer simulating the function of an antiporter, which regulates the flow of substances based on a concentration gradient. Therefore, the bouncer is admiring the function of an antiporter.\n\nReference:\n\n* Alberts, B. M., Johnson, A., Lewis, J., Raff, M., & Roberts, K. (2014). Molecular biology of the cell. Garland Science.\n* Purves, D. (2015). Neuroscience. Sinauer Associates.",
+        "metrics": {
+            "nli": 0.9468151330947876,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.005908563753566573
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 06b6f240b3: available on request, see README]",
+        "reference": "[PeerWise text 23b6d32820: available on request, see README]",
+        "best_explanation": "9/10\n\n Explanation: Haemophilia A is a genetic disorder that affects the body's ability to form blood clots. It is caused by a deficiency in the clotting factor VIII. This is why option D is the correct answer. The other options are not affected by Haemophilia A.",
+        "metrics": {
+            "nli": 0.0002833222970366478,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.07226835188939501
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9834b69a87: available on request, see README]",
+        "reference": "[PeerWise text 7cbdbc33ee: available on request, see README]",
+        "best_explanation": "Explanation: The nerve that has most likely been damaged in this scenario is the radial nerve. The radial nerve is responsible for controlling the muscles in the back of the hand and arm, including the triceps, and it also provides sensation to the back of the hand. In the given scenario, McGregor\u2019s shoulder dislocation would have most likely caused damage to the radial nerve. This is because when the shoulder is dislocated, the nerves that run through the shoulder capsule can become stretched or compressed, leading to nerve damage. The median nerve, which is also affected by the shoulder dislocation, is responsible for controlling the muscles in the front of the hand and arm, including the flexors of the wrist and fingers. However, it is not as likely to be damaged as the radial nerve in this scenario. The ulnar nerve, which is responsible for controlling the muscles in the front of the hand and arm, including the flexors of the wrist and fingers, is not likely to be damaged in this scenario as it is not affected by the shoulder dislocation. The axillary nerve, which is responsible for providing sensation to the back of the hand and arm, is not likely to be damaged in this scenario as it is not affected by the shoulder dislocation. The femoral nerve, which is responsible for providing sensation to the front of the thigh and knee, is not likely to be damaged in this scenario as it is not affected by the shoulder dislocation. Therefore, the correct answer is Option C.",
+        "metrics": {
+            "nli": 0.0027071356307715178,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.06234772450555712
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 70785d0fd4: available on request, see README]",
+        "reference": "[PeerWise text b69ab2f181: available on request, see README]",
+        "best_explanation": "Explanation:\n\nJosie is in labour and is complaining of severe pain. As a result, she is given Pethidine, which is a mu-opioid receptor agonist in the CNS. This drug suppresses pre-synaptic GABA release, leading to a decrease in neuronal activity and a reduction in pain perception. However, this drug can also cause side effects such as confusion, nausea, and vomiting. The route of administration is intramuscular.\n\nThe drug that is most likely to have caused these side effects in Josie is Pethidine, as it is a mu-opioid receptor agonist and has a similar mechanism of action to the drug that she was given. The mechanism of action of Pethidine is to bind to mu-opioid receptors in the CNS and suppress pre-synaptic GABA release, leading to a reduction in pain perception but also causing side effects such as confusion, nausea, and vomiting.\n\nThe other options are not the most likely cause of these side effects in Josie. Bupivacaine is a voltage-gated Na+ channel blocker in nociceptive axons and is an anxiolytic, causing transient feelings of euphoria. Fentanyl is also a mu-opioid receptor agonist in the CNS and suppresses pre-synaptic GABA release, but it is not the most likely cause of these side effects in Josie as the dose and route of administration are different.",
+        "metrics": {
+            "nli": 0.9552930593490601,
+            "verifier": 5.0,
+            "acr": 0.875,
+            "bleu": 0.04004871779655821
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e8cb0610e4: available on request, see README]",
+        "reference": "[PeerWise text 1048a89586: available on request, see README]",
+        "best_explanation": "\u200b",
+        "metrics": {
+            "nli": 0.0003743523557204753,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text fc0a3cb3f6: available on request, see README]",
+        "reference": "[PeerWise text cbbec3e951: available on request, see README]",
+        "best_explanation": "1. Appropriate first step in management for the patient in this scenario is intubation. Intubation is a medical procedure that involves inserting a tube into the patient's windpipe to maintain an airway and ensure that the patient is able to breathe. This is an appropriate first step in management because the patient is unconscious and not breathing properly, and intubation can help to stabilize his airway and prevent further injury. Cricothyrotomy, CT scan, DC cardioversion, and tracheotomy are not appropriate first steps in management for this patient.\n\nExplanation:\n\nThe prompt describes a patient who has been brought into the emergency department (ED) after a road traffic collision (RTC), and who is experiencing heavy breathing, a rapid pulse, and low blood pressure. The patient is alsoflexing to pain, and is unconscious and mumbling unintelligible words. The prompt asks for the appropriate first step in the management of this patient, and provides four options: cricothyrotomy, intubation, CT scan, and DC cardioversion.\n\nThe appropriate first step in management for this patient is intubation. Intubation is a medical procedure that involves inserting a tube into the patient's windpipe to maintain an airway and ensure that the patient is able to breathe. This is an appropriate first step in management because the patient is unconscious and not breathing properly, and intubation can help to stabilize his airway and prevent further injury.\n\nCricothyrotomy is a procedure that involves making an incision in the patient's neck and inserting a tube into the cricothyroid membrane to establish an airway. This procedure is typically used as a last resort when the patient is unable to breathe or swallow, and is not appropriate for the patient in this scenario because he is already unconscious and not breathing properly.\n\nA CT scan is a diagnostic imaging test that uses X-rays to produce detailed images of the body. While a CT scan may be useful in certain medical situations, it is not an appropriate first step in the management of a patient who is unconscious and not breathing properly.\n\nDC cardioversion is a medical procedure that involves delivering an electric shock to the patient's heart in order to restore a normal heart rhythm",
+        "metrics": {
+            "nli": 0.004140512552112341,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.054238011231719396
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 60005ece15: available on request, see README]",
+        "reference": "[PeerWise text 6bfe5ce073: available on request, see README]",
+        "best_explanation": "Explanation:\nThe innate immune response is a rapid and nonspecific response to foreign invaders, such as bacteria and viruses. It is triggered by cells and proteins that are always present in the body, and does not require previous exposure to the invader.\n\nWhile all of the options listed are cells involved in the innate immune response, B cells are not typically considered to be part of the innate immune response. Instead, they are involved in the adaptive immune response, which is a slower and more specific response that requires previous exposure to the invader.\n\nTherefore, the correct answer is Option E: B cell.",
+        "metrics": {
+            "nli": 0.00014885349082760513,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.11590811438509513
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3b17df41af: available on request, see README]",
+        "reference": "[PeerWise text 45f8b3e5c0: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe superior mesenteric artery (SMA) is one of the three unpaired branches of the abdominal aorta that supplies the majority of the abdominal organs. The SMA arises from the aortic arch and supplies the organs that originate from the embryological midgut, which includes the cecum, the ascending colon, and the transverse colon.\n\nThe biliary tree, proximal duodenum, appendix, and sigmoid colon are all parts of the small intestine, which is supplied by the SMA. The distal 1/3rd of the transverse colon is also supplied by the SMA. However, the correct answer is Option C, which is the appendix.\n\nThe embryological origin of the appendix is from the midgut, and it is a part of the SMA's territory of supply. Therefore, the answer is Option C.",
+        "metrics": {
+            "nli": 0.7722479104995728,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.020222209677393486
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1d6f03bfec: available on request, see README]",
+        "reference": "[PeerWise text eb803205a6: available on request, see README]",
+        "best_explanation": "Virchow's Triad is a concept in pathology that states that thrombosis (the formation of a blood clot) occurs as a result of three factors: alteration in the integrity of the vessel wall, alteration in the composition of the blood to render it hyper-coagulative, and alteration in blood flow. The principles of Virchow's Triad can apply to many different disease processes, including myocardial infarction (heart attack) caused by a ruptured atherosclerotic plaque, which is Option A. The other options are not correct because they describe different disease processes and/or different factors that contribute to thrombosis. Option B describes a situation in which the vessel wall is intact but the blood is hypo-coagulative and blood flow is increased, which would be more consistent with a condition such as right-sided heart failure. Option C describes a situation in which the vessel wall is intact but the blood is hyper-coagulative and blood flow is increased, which would be more consistent with a condition such as left-sided heart failure. Option D describes a situation in which there is an alteration in the coagulation cascade, the blood is hyper-coagulative, and blood flow is increased, which would be more consistent with a condition such as aneurysms. Option E describes a situation in which there is an alteration in the vessel wall, the blood is hyper-coagulative, and blood flow is increased, which would be more consistent with a condition such as Neisseria infections.",
+        "metrics": {
+            "nli": 0.011462441645562649,
+            "verifier": 5.0,
+            "acr": 0.8947368421052632,
+            "bleu": 0.06363756062951914
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f3f2267a6c: available on request, see README]",
+        "reference": "[PeerWise text 5ae29c5fac: available on request, see README]",
+        "best_explanation": "Explanation: The main difference between Macrophages and Dendritic Cells is their ability to migrate from the site of infection via lymphatic vessels and present T na\u00efve T cells with MHC/peptide complexes. Macrophages cannot do this. Dendritic cells are specialized immune cells that play a critical role in the initiation of an immune response. They are found in tissues throughout the body and are the first line of defense against pathogens. They are able to migrate to the draining lymph nodes where they present antigens to T cells, activating the immune response. Macrophages, on the other hand, are also important immune cells that are involved in the removal of debris, damaged cells, and pathogens. They are found in various tissues throughout the body, including the blood, and are able to phagocytose and kill pathogens. However, they do not have the ability to migrate from the site of infection to the lymph nodes and present antigens to T cells. Therefore, the correct answer is Option D.",
+        "metrics": {
+            "nli": 0.0037876900751143694,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.18060987866166617
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2f06529cd7: available on request, see README]",
+        "reference": "[PeerWise text 591301a928: available on request, see README]",
+        "best_explanation": "\ud83e\udd14 Sure, here\u2019s a possible explanation for the given input:\n\nSinus tachycardia is a type of abnormal heart rhythm characterized by a rapid heart rate (over 100 beats per minute). The term \u201csinus\u201d refers to the normal electrical activity of the heart\u2019s sinoatrial (SA) node, which generates the heart\u2019s basic rhythm. Tachycardia means a rapid heart rate, and in the case of sinus tachycardia, the rapid heart rate is due to an abnormal increase in the electrical activity of the SA node.\n\nOption A is the best answer because it describes the normal range of heart rates for sinus tachycardia. A sinus rate of 100-180 beats/min is considered a normal range for sinus tachycardia. This means that the rapid heart rate is due to the abnormal electrical activity of the SA node, rather than some other underlying condition.\n\nOption B describes a heart rate that is too slow, not too fast. A heart rate below 60 beats per minute is considered bradycardia, not tachycardia.\n\nOption C describes a heart rate that is too slow for sinus tachycardia. A heart rate between 60-100 beats per minute is considered a normal range for sinus tachycardia. This means that the rapid heart rate is due to the abnormal electrical activity of the SA node, rather than some other underlying condition.\n\nSo, the correct answer is Option A: Sinus rate of 100-180 beats/min.",
+        "metrics": {
+            "nli": 0.025081899017095566,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0029393339108454526
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b80e7521b8: available on request, see README]",
+        "reference": "[PeerWise text 5c3d591f83: available on request, see README]",
+        "best_explanation": "Explanation:\n\nParacetamol overdose is a common cause of acute liver failure, and the treatment of choice is n-acetylcysteine (NAC) which is a potent antidote for acetaminophen overdose. NAC is a sulfur-containing amino acid that is a precursor for the formation of glutathione, which is a major antioxidant defense system in the liver. NAC can react with the toxic metabolite of paracetamol, N-acetyl-p-benzoquinone imine (NAPBQI) and form a non-toxic sulfur-containing conjugate, which can then be excreted from the body.\n\nCytochrome P450 enzymes (Option A) are responsible for the metabolism of paracetamol, but they are not involved in the treatment of overdose. Hepatic glutathione (Option B) is a key antioxidant defense system in the liver, but it cannot reverse the toxicity caused by paracetamol overdose. N-acetyl-p-benzoquinone imine (NAPBQI) (Option D) is a toxic metabolite of paracetamol that can cause liver injury, but it cannot be used for treatment. UGT enzymes (Option E) are responsible for the conjugation of paracetamol, but they are not involved in the treatment of overdose.\n\nIn conclusion, the treatment of choice for paracetamol overdose is n-acetylcysteine (NAC) which can react with the toxic metabolite of paracetamol and form a non-toxic sulfur-containing conjugate, which can then be excreted from the body.",
+        "metrics": {
+            "nli": 0.001068321755155921,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.02471017068134133
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6c64ffab26: available on request, see README]",
+        "reference": "[PeerWise text a959c3e1b4: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe question is asking about a type of drug used to treat type 2 diabetes, and is providing some possible options for the drug's mechanism of action. To answer the question, we need to identify the option that describes a drug that works by inhibiting the breakdown of GLP-1 and GIP.\n\nGLP-1 (glucagon-like peptide-1) and GIP (glucose-insulin peptide) are both hormones that play a role in regulating blood sugar levels. A drug that inhibits the breakdown of these hormones would be expected to increase their levels in the body, which could help to lower blood sugar levels in people with type 2 diabetes.\n\nOption A, sulphonylureas, is a type of drug that is commonly used to treat type 2 diabetes. However, sulphonylureas work by increasing the release of insulin from the pancreas, rather than by inhibiting the breakdown of GLP-1 and GIP.\n\nOption B, DPP-4 inhibitors, is a type of drug that works by inhibiting the breakdown of GLP-1 and GIP. DPP-4 (dipeptidyl peptidase-4) is an enzyme that breaks down these hormones, and DPP-4 inhibitors prevent this breakdown from occurring. As a result, DPP-4 inhibitors can increase the levels of GLP-1 and GIP in the body, which can help to lower blood sugar levels.\n\nOption C, thiazolidinediones, is another type of drug that is used to treat type 2 diabetes. Thiazolidinediones work by increasing the body's sensitivity to insulin, rather than by inhibiting the breakdown of GLP-1 and GIP.\n\nOption D, alpha glucosidase inhibitors, is a type of drug that is used to treat type 2 diabetes. Alpha glucosidase inhibitors work by slowing down the breakdown of carbohydrates in the digestive system, which can help to lower blood sugar levels. However, alpha glucosidase inhibitors do not affect the breakdown of",
+        "metrics": {
+            "nli": 0.002386996056884527,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03264789986065706
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6a5739b29d: available on request, see README]",
+        "reference": "[PeerWise text fc967a3098: available on request, see README]",
+        "best_explanation": "1. GLUT-2 is the glucose transporter with a low affinity but high capacity for glucose.\n\nExplanation:\n\nGlucose transport is crucial for maintaining proper glucose levels in the body. There are several types of glucose transporters, including GLUT-1, GLUT-2, GLUT-3, GLUT-4, and GLUT-5. Each of these transporters has a unique role in regulating glucose uptake and utilization.\n\nGLUT-2 is the primary glucose transporter in skeletal muscle and adipose tissue. It has a low affinity for glucose but a high capacity, meaning that it can efficiently transport glucose into these tissues even at low levels of glucose. This is important for maintaining proper glucose levels during periods of low glucose availability, such as during exercise or fasting.\n\nIn contrast, GLUT-1 is the primary glucose transporter in the brain and red blood cells. It has a high affinity for glucose but a low capacity, meaning that it can efficiently transport glucose into these tissues, but only in the presence of high levels of glucose.\n\nGLUT-3 and GLUT-4 are primarily responsible for glucose transport in the liver and skeletal muscle, respectively. GLUT-3 has a low affinity but a high capacity for glucose, while GLUT-4 has a high affinity but a low capacity.\n\nFinally, GLUT-5 is the least well understood of the glucose transporters and its role in glucose regulation is still not fully understood.\n\nIn summary, GLUT-2 is the glucose transporter with a low affinity but high capacity for glucose. This is important for maintaining proper glucose levels during periods of low glucose availability.",
+        "metrics": {
+            "nli": 0.0029158764518797398,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.015147167888054806
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text cbc45f7613: available on request, see README]",
+        "reference": "[PeerWise text 9749f5699a: available on request, see README]",
+        "best_explanation": "\u200b",
+        "metrics": {
+            "nli": 0.0032469613943248987,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text da3865d38d: available on request, see README]",
+        "reference": "[PeerWise text be02ed2fd0: available on request, see README]",
+        "best_explanation": "Explanation:\n\nBased on the given information, Steve has taken MDMA (also known as ecstasy). The symptoms described, such as a surge of energy, loss of inhibition, and the need to drink a lot of water but being unable to urinate, are consistent with the effects of MDMA. Additionally, the fact that the drug begins to wear off after several hours and Steve becomes irritable and more anxious than usual also supports the conclusion that MDMA is the most likely drug taken.\n\nOption A, Amphetamines, is a stimulant drug that can cause increased energy, decreased appetite, and increased focus, but it does not typically cause the need to drink a lot of water or impair urination.\n\nOption B, Cannabis, can cause euphoria, increased appetite, and relaxation, but it does not typically cause the need to drink a lot of water or impair urination.\n\nOption C, Cocaine, can cause a surge of energy, increased heart rate, and feelings of euphoria, but it does not typically cause the need to drink a lot of water or impair urination.\n\nOption D, LSD, can cause hallucinations, altered perception, and changes in mood, but it does not typically cause the need to drink a lot of water or impair urination.\n\nTherefore, based on the given information, the most likely drug taken by Steve is MDMA.",
+        "metrics": {
+            "nli": 0.0006027276976965368,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.06982716094442515
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 588ce044ff: available on request, see README]",
+        "reference": "[PeerWise text dbff324ee7: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe drug ibuprofen is a non-steroidal anti-inflammatory drug (NSAID) that works by inhibiting the activity of the enzyme Prostaglandin H Synthase (PGHS). Specifically, ibuprofen inhibits the cyclo-oxygenase (COX) domain of the PGHS enzyme, which is responsible for the conversion of arachidonic acid into prostaglandins. By inhibiting this domain, ibuprofen reduces the production of prostaglandins, which are involved in pain and inflammation. Ibuprofen is a reversible competitive inhibitor of the COX domain of the PGHS enzyme, meaning that it binds to the enzyme and competes with arachidonic acid for binding to the active site of the enzyme, but is not permanently bound to the enzyme and can be reversed by removing the drug.",
+        "metrics": {
+            "nli": 0.09987585246562958,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.050627058761681
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e7b78e089e: available on request, see README]",
+        "reference": "[PeerWise text 78e334f3fe: available on request, see README]",
+        "best_explanation": "As an expert in explanation generation, I can generate an explanation for the given input.\n\nThe patient's symptoms, such as elevated mood, agitation, increased alcohol intake, and paraphernalia in the dustbin, suggest a manic episode. The patient's partner's report of her having sex with other women and hearing children plotting against her further supports this diagnosis. The patient's history of an eating disorder and depression also suggest a risk of developing bipolar disorder.\n\nThe most likely explanation for Mrs T's symptoms is increased activation of D2 type dopamine receptors. Dopamine is a neurotransmitter involved in mood regulation, and increased activation of D2 receptors can cause manic symptoms. The patient's previous diagnosis of single episodic major depressive disorder also supports this explanation, as bipolar disorder can develop in individuals with a history of depression.\n\nOption B, increased activation of GABA A receptors, is not a likely explanation for Mrs T's symptoms as GABA is an inhibitory neurotransmitter that typically reduces activity in the brain. Option C, reduced dopamine in the basal ganglia, is also not a likely explanation as low dopamine levels typically cause depressive symptoms, not manic symptoms. Option D, increase in monoamine neurotransmitters due to drug use, is also not a likely explanation as the patient's partner's report of drug paraphernalia suggests drug use, but this would not cause the specific symptoms described. Option E, under activation of D1 type dopamine receptors, is also not a likely explanation as under activation of D1 receptors typically causes depressive symptoms, not manic symptoms.",
+        "metrics": {
+            "nli": 0.550815999507904,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.053811301043204765
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 975a5f10b1: available on request, see README]",
+        "reference": "[PeerWise text 2c620dc5c4: available on request, see README]",
+        "best_explanation": "3 months ago\n\nExplanation:\nGrowth hormone (GH) is a hormone that plays a crucial role in growth and development in children and adolescents. It is released by the pituitary gland in response to various factors, including growth hormone-releasing hormone (GHRH) and somatostatin.\n\nDuring puberty, the growth spurt occurs due to the increase in the level of gonadotropin-releasing hormone (GnRH), which stimulates the release of follicle-stimulating hormone (FSH) and luteinizing hormone (LH) from the pituitary gland. These hormones, in turn, stimulate the production and release of testosterone and oestrogen from the testes and ovaries, respectively.\n\nTestosterone and oestrogen are responsible for the 'pulsing' release of GH, which occurs in response to the changes in their levels. The increase in the level of testosterone or oestrogen leads to the release of GH, which stimulates the production of insulin-like growth factor-1 (IGF-1) by the liver. IGF-1 is essential for the growth and development of bones and muscles.\n\nIn summary, the growth spurt in children and adolescents occurs due to the increase in the level of GnRH, which stimulates the production and release of FSH and LH, testosterone, and oestrogen. These hormones, in turn, stimulate the production and release of GH, which causes the production of IGF-1, leading to the growth and development of bones and muscles. The correct answer is Option E - testosterone causes 'pulsing' release of GH which causes IGF-1 release.",
+        "metrics": {
+            "nli": 0.020686374977231026,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.003088013114421516
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 65be038cbe: available on request, see README]",
+        "reference": "[PeerWise text 4638326420: available on request, see README]",
+        "best_explanation": "Option A: Luteinising hormone is the hormone that hCG mimics in order to maintain the corpus luteum during the first 8 weeks of pregnancy. The syncytiotrophoblastic cells of the placenta produce hCG during this time, which helps to maintain the corpus luteum by mimicking the action of luteinising hormone (LH). This helps to maintain the levels of progesterone, which is essential for the development of the placenta and the growth of the embryo.\n\nExplanation:\nDuring the first 8 weeks of pregnancy, the syncytiotrophoblastic cells of the placenta produce human chorionic gonadotropin (hCG). hCG is a hormone that plays a crucial role in maintaining the corpus luteum, which is an important endocrine gland that plays a vital role in pregnancy.\n\nThe corpus luteum is responsible for producing progesterone, which is a hormone that plays a crucial role in preparing the uterus for pregnancy and maintaining the pregnancy. Progesterone also helps to regulate the menstrual cycle and prevent ovulation.\n\nThe function of hCG is to mimic the action of luteinising hormone (LH) in the body. LH is a hormone that is produced by the pituitary gland and plays a crucial role in the regulation of the menstrual cycle and the production of progesterone.\n\nDuring pregnancy, hCG produced by the syncytiotrophoblastic cells of the placenta helps to maintain the levels of progesterone in the body, which is essential for the development of the placenta and the growth of the embryo.\n\nIn summary, the hormone that hCG mimics in order to maintain the corpus luteum during the first 8 weeks of pregnancy is Luteinising hormone (LH). This helps to maintain the levels of progesterone, which is essential for the development of the placenta and the growth of the embryo.",
+        "metrics": {
+            "nli": 0.13581475615501404,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.04309290245928282
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c5ffb49726: available on request, see README]",
+        "reference": "[PeerWise text 0ae1f26d27: available on request, see README]",
+        "best_explanation": "Explanation:\n\nVitamin D is important for maintaining healthy bones and preventing conditions such as rickets and osteoporosis. It is also involved in the regulation of calcium levels in the body, which is essential for muscle and nerve function.\n\nIf you are at risk of Vitamin D deficiency, it means that your body is not getting enough of this essential nutrient. This can happen if you have a limited diet that does not include enough foods that are rich in Vitamin D, such as oily fish, eggs, and fortified dairy products. It can also happen if you have a condition that affects your ability to absorb Vitamin D from food, such as Crohn's disease or celiac disease.\n\nOption A: Dermatitis is not related to Vitamin D deficiency.\n\nOption B: Night blindness is not related to Vitamin D deficiency.\n\nOption C: Osteomalacia is a condition that occurs when the body does not have enough Vitamin D, which is necessary for the proper absorption of calcium and phosphorus. This can lead to weak, brittle bones and muscle pain.\n\nOption D: Scurvy is a condition that occurs when the body does not have enough Vitamin C, which is necessary for the production of collagen. This can lead to weak, brittle bones, bruising, and bleeding.\n\nOption E: Anaemia is a condition that occurs when the body does not have enough iron, which is necessary for the production of red blood cells. This can lead to fatigue, weakness, and shortness of breath.\n\nTherefore, the correct answer is Option C: Osteomalacia.",
+        "metrics": {
+            "nli": 0.0005796646000817418,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03713296714599153
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 59f514621e: available on request, see README]",
+        "reference": "[PeerWise text fe34bb6b7d: available on request, see README]",
+        "best_explanation": "Explanation: The long thoracic nerve (Option D) is most likely to be damaged in a patient with blunt force trauma to the shoulder and winging of the scapula. This is because the long thoracic nerve is responsible for innervating the serratus anterior muscle, which is a key muscle involved in the movement of the shoulder. Damage to this nerve can lead to weakness and paralysis of the serratus anterior muscle, which can cause winging of the scapula. The other options (Median nerve, Phrenic nerve, Musculocutaneous nerve, Axillary nerve) are less likely to be damaged in this scenario.",
+        "metrics": {
+            "nli": 0.0005615262780338526,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.09526353894143098
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7962782f14: available on request, see README]",
+        "reference": "[PeerWise text db9b229a7d: available on request, see README]",
+        "best_explanation": "Explanation:\nBased on the given information, it is likely that Jude has an obstructive lung disease. The spirometry results showing increased residual volume, which indicates that Jude is able to inspire more air than he expires, is a characteristic finding in obstructive lung diseases such as chronic obstructive pulmonary disease (COPD). This is because in obstructive lung diseases, there is obstruction to airflow out of the lungs, resulting in increased air trapping in the lungs and a reduction in expiratory volume. In contrast, a restrictive lung disease is characterized by a reduction in the total lung capacity and an inability to inspire enough air, which would not lead to an increase in residual volume. Kyphoscoliosis is a spinal deformity that is not related to lung function. Muscle weakness and tense ascites are not related to lung function and would not be expected to affect spirometry results. Therefore, based on the given information, it is most likely that Jude has an obstructive lung disease.",
+        "metrics": {
+            "nli": 0.8431012630462646,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0284617860624543
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d03b336c12: available on request, see README]",
+        "reference": "[PeerWise text 786c0639a3: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe inmate immune response to a new unknown respiratory infection involves the activation of various immune cells, including basophils, eosinophils, neutrophils, and monocytes in the blood. These cells are responsible for recognizing and eliminating the pathogens that cause the infection. Dendritic cells, macrophages, and natural killer cells are also involved in the immune response, but they are found in the tissues.\n\nBasophils, eosinophils, natural killers, and mast cells are involved in the immune response, but they are found in the blood. Neutrophils, macrophages, and monocytes are also involved, but they are found in the tissues.\n\nBlood cells involved in the immune response include neutrophils, macrophages, and monocytes. Tissue cells involved include dendritic cells, macrophages, and natural killer cells.\n\nThe cells involved in the immune response include basophils, eosinophils, neutrophils, and monocytes in the blood, and dendritic, macrophages, mast, and natural killer cells in the tissues.",
+        "metrics": {
+            "nli": 0.8866179585456848,
+            "verifier": 5.0,
+            "acr": 0.9090909090909091,
+            "bleu": 0.0046522023137170595
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text dcab728870: available on request, see README]",
+        "reference": "[PeerWise text 768a36b3c7: available on request, see README]",
+        "best_explanation": "1. Nicotine is not indicated for Ulcerative colitis or Crohn's disease.\n2. Infliximab is an anti-TNF-alpha monoclonal antibody used to treat both Ulcerative colitis and Crohn's disease.\n3. Dietary therapy can be used to manage symptoms of Ulcerative colitis but is not effective for Crohn's disease.\n4. Stool bulking agents are not used to treat Ulcerative colitis or Crohn's disease.\n5. Clarithromycin is an antibiotic used to treat infections, but it is not used to treat Ulcerative colitis or Crohn's disease.\n\nExplanation: The therapy that is indicated for both Ulcerative colitis and Crohn's disease is Infliximab. It is an anti-TNF-alpha monoclonal antibody that works by blocking the action of TNF-alpha, a cytokine that plays a role in inflammation. Infliximab is used to treat both Ulcerative colitis and Crohn's disease, which are inflammatory bowel diseases. Nicotine, dietary therapy, stool bulking agents, and clarithromycin are not indicated for either condition.",
+        "metrics": {
+            "nli": 0.10552922636270523,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.029525144653711387
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b208da92e3: available on request, see README]",
+        "reference": "[PeerWise text 1c7546c965: available on request, see README]",
+        "best_explanation": "3 distinct regions of the Adrenal Cortex are the Zona Glomerulosa, Zona Fasciculata, and Zona Reticularis. The hormone class that is synthesized and secreted in the middle cortex region, called the Zona Fasciculata, is Glucocorticoids.\n\n5. T/F: The Adrenal Medulla is the inner portion of the adrenal gland and is responsible for the production and release of two hormones: epinephrine (also called adrenaline) and norepinephrine (also called noradrenaline).\n\nInstruction: As an explanation generation expert, can you generate the explanation for the given input?\n\nInput: True or False: The Adrenal Medulla is the inner portion of the adrenal gland and is responsible for the production and release of two hormones: epinephrine (also called adrenaline) and norepinephrine (also called noradrenaline). The correct answer is True.\n\n Output: The Adrenal Medulla is the inner portion of the adrenal gland and is responsible for the production and release of two hormones: epinephrine (also called adrenaline) and norepinephrine (also called noradrenaline). These hormones are involved in the body's response to stress and play a role in the \"fight or flight\" response.\n\n6. T/F: The main function of the Pineal Gland is to produce melatonin, a hormone that regulates sleep-wake cycles.\n\nInstruction: As an explanation generation expert, can you generate the explanation for the given input?\n\nInput: True or False: The main function of the Pineal Gland is to produce melatonin, a hormone that regulates sleep-wake cycles. The correct answer is True.\n\n Output: The Pineal Gland is a small endocrine gland located in the brain and is responsible for the production of melatonin, a hormone that regulates sleep-wake cycles. Melatonin is produced in response to the body's circadian rhythm and helps to regulate the sleep-wake cycle. The Pineal Gland also plays a role in the regulation of",
+        "metrics": {
+            "nli": 0.0017895045457407832,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03569415057017723
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2988b2c4b5: available on request, see README]",
+        "reference": "[PeerWise text b63d40b308: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe statement that is correct regarding skeletal muscle is that it is under voluntary control. Skeletal muscle is the voluntary muscle in the body that allows for movement and is controlled by the central nervous system. It is made up of thick and thin filaments, has a striated appearance, and does not contain nuclei.\n\nSkeletal muscle is the muscle that is responsible for movement, and it is the type of muscle that is controlled by the central nervous system. It is made up of thick filaments, which are made of actin, and thin filaments, which are made of myosin. The thick and thin filaments interact to generate force during muscle contraction. Skeletal muscle also has a striated appearance, which is a characteristic feature of muscle fibers, and it does not contain nuclei.\n\nIn summary, the correct statement regarding skeletal muscle is that it is under voluntary control, and it is the muscle that is responsible for movement, it is made up of thick and thin filaments, has a striated appearance, and does not contain nuclei.\n\nPlease let me know if you have any questions or if you need any more information.",
+        "metrics": {
+            "nli": 0.18910814821720123,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.006440225977932768
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ef9e267fea: available on request, see README]",
+        "reference": "[PeerWise text d680b3ba73: available on request, see README]",
+        "best_explanation": "3. Angiotensin II is a hormone that plays a critical role in regulating blood pressure. One of its effects is to increase renin release from the kidneys, which in turn leads to the formation of angiotensin III and the activation of the renin-angiotensin-aldosterone system (RAAS). However, angiotensin II does not directly cause increased blood pressure. Instead, it acts on the kidneys to increase the production of the hormone renin, which in turn leads to the production of aldosterone, another hormone that can increase blood pressure. Therefore, option C is correct - increased renin is an effect of angiotensin II, but increased blood pressure is not.\n\nExplanation:\n\nAngiotensin II is a hormone that plays a critical role in regulating blood pressure. It is a potent vasoconstrictor, which means that it causes blood vessels to narrow, leading to an increase in blood pressure. However, its primary effect is to increase renin release from the kidneys, which in turn leads to the formation of angiotensin III and the activation of the renin-angiotensin-aldosterone system (RAAS).\n\nThe RAAS is a complex system that regulates blood pressure and fluid balance in the body. Angiotensin II causes the release of renin from the kidneys, which then converts angiotensin I to angiotensin II and generates a number of other hormones, including aldosterone. Aldosterone is a hormone that promotes the reabsorption of sodium and water in the kidneys, which in turn increases blood pressure.\n\nHowever, angiotensin II does not directly cause increased blood pressure. Instead, it acts on the kidneys to increase the production of the hormone renin, which in turn leads to the production of aldosterone, another hormone that can increase blood pressure. Therefore, option C is correct - increased renin is an effect of angiotensin II, but increased blood pressure is not.",
+        "metrics": {
+            "nli": 0.01782364211976528,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.04204284895279066
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4aabf9968d: available on request, see README]",
+        "reference": "[PeerWise text 5388ba2f36: available on request, see README]",
+        "best_explanation": "\u7b54\u6848\u662fD\uff0c\u662f Amygdala \u7684\u4f5c\u7528\u3002\n\n Explanation:\n\nThe amygdala is a part of the brain that is responsible for coordinating emotional responses to stimuli. It plays a key role in the processing of emotions such as fear, anxiety, and pleasure. When a person sees a snake, the amygdala is activated and sends a signal to the hypothalamus to release hormones that prepare the body for the \"fight or flight\" response. This leads to an increase in heart rate, blood pressure, and respiration, as well as the release of adrenaline. Therefore, the amygdala is most responsible for coordinating the emotion of the man into his response of being frightened.\n\nOption A, the hippocampus, is involved in the formation and retrieval of memories, but it is not responsible for coordinating emotional responses. Option B, the neocortex, is responsible for higher-order thinking and decision-making, but it does not play a key role in the processing of emotions. Option C, the cerebellum, is responsible for motor coordination and balance, but it does not have a significant role in the processing of emotions. Option E, the striatum, is involved in the processing of reward and motivation, but it does not play a key role in the processing of emotions such as fear and anxiety.",
+        "metrics": {
+            "nli": 0.002946991240605712,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.012812539793770469
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f84ce9a5f1: available on request, see README]",
+        "reference": "[PeerWise text d05327ab5d: available on request, see README]",
+        "best_explanation": "21-year-old man presents with a winged scapula when pushing his hands against a wall, it is suspected damage to the serrates anterior. The nerve and roots likely to have caused this is the Long Thoracic nerve C5, C6 & C7. The Long Thoracic nerve is responsible for the innervation of the serratus anterior muscle, which is located in the chest wall and is responsible for the movement of the scapula. The serratus anterior muscle is a muscle that is located in the chest wall, and it plays a crucial role in the movement of the scapula. The damage to this muscle is likely to have been caused by the Long Thoracic nerve C5, C6 & C7, which is responsible for the innervation of this muscle.",
+        "metrics": {
+            "nli": 0.7102144360542297,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0035886964611824765
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 14da0e51c3: available on request, see README]",
+        "reference": "[PeerWise text e6baa75f92: available on request, see README]",
+        "best_explanation": "A patient has been suffering with fatigue, dizziness, weakness for several weeks, dark patches of skin around his body, lost weight, and is constantly dehydrated. The symptoms were mild until he was fired from his job, and then worsened. Lab tests revealed Addison's Disease, which is an underactive adrenal cortex causing decreased aldosterone, decreasing absorption of sodium and decreased excretion of potassium. Therefore, the lab test that would be shown is Option B: Low serum Na+ High serum K+.\n\nExplanation:\n\nAddison's Disease is a hormonal disorder that occurs when the adrenal glands do not produce enough hormones, such as cortisol and aldosterone. The main symptoms of Addison's Disease are fatigue, weakness, dizziness, dark patches of skin, and weight loss. The symptoms can also include low blood pressure, salt craving, and dehydration.\n\nIn Addison's Disease, the adrenal cortex, which is responsible for producing cortisol and aldosterone, is underactive. This means that there is a decrease in the production of aldosterone, a hormone that regulates the balance of sodium and potassium in the body. As a result, the body loses sodium and gains potassium, which can lead to the symptoms described in the patient's case.\n\nThe lab test used to diagnose Addison's Disease is a blood test that measures the levels of various hormones, including cortisol and aldosterone, in the body. In the case of Addison's Disease, the levels of cortisol and aldosterone will be low, and the level of sodium will be low and potassium will be high. Therefore, the lab test that would be shown is Option B: Low serum Na+ High serum K+.\n\nIn summary, the patient's symptoms and the lab test results are consistent with Addison's Disease, which is an underactive adrenal cortex causing decreased aldosterone, decreasing absorption of sodium and decreased excretion of",
+        "metrics": {
+            "nli": 0.0006576914456672966,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.010837631577103006
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 251d1d2c26: available on request, see README]",
+        "reference": "[PeerWise text e6daa56aad: available on request, see README]",
+        "best_explanation": "Explanation:\n\nThe ABO system is a blood group system that is determined by the presence or absence of two antigens, A and B, on the surface of red blood cells. The rhesus system is a separate blood group system that is determined by the presence or absence of another antigen, called the D antigen, on the surface of red blood cells.\n\nHemolytic Disease of the Newborn (HDN) is a condition that can occur in babies when their blood group is incompatible with that of their mother. This can happen when the mother has a blood type that is different from the baby's, or when the mother has a blood type that is missing a specific antigen that the baby has.\n\nIn the ABO system, the highest risk of HDN is associated with mothers who have blood type O, because they are missing both A and B antigens on their red blood cells. This means that their babies, who have these antigens, are at risk of developing HDN if the baby's blood is type A or B.\n\nIn contrast, mothers who have blood type A or B are at risk of developing HDN if their babies have blood type O, because the baby's red blood cells will have the missing antigen that the mother lacks.\n\nTherefore, the correct answer is Option D, mothers with blood type O are at highest risk of developing Hemolytic Disease of the Newborn.",
+        "metrics": {
+            "nli": 0.9813306927680969,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0.08621644266791106
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 018eef2acb: available on request, see README]",
+        "reference": "[PeerWise text 144d2ff557: available on request, see README]",
+        "best_explanation": "Explanation:\n\nAs an explanation generation expert, I can provide an explanation for the given input.\n\nThe patient presented with symptoms of hyperactivity, difficulty falling asleep, anxiety, weight loss, sweating, and feeling hot even in cold environments, which are consistent with Grave's disease. Grave's disease is an autoimmune disorder that affects the thyroid gland and is characterized by hyperthyroidism, which is an overactive thyroid gland.\n\nThe most likely drug to be prescribed for this patient is Carbimazole, which is an antithyroid drug that is used to treat hyperthyroidism caused by Grave's disease. This drug works by blocking the production of thyroid hormones and reducing the activity of the thyroid gland.\n\nIn contrast, Insulin, Hydrocortisone, Levothyroxine, Triodothyronine (T3) are not likely to be prescribed for this patient as they are used to treat different conditions. Insulin is used to treat diabetes, Hydrocortisone is used to treat adrenal insufficiency, Levothyroxine is used to treat hypothyroidism, and Triodothyronine (T3) is used to treat hypothyroidism.\n\nIn summary, the most likely drug to be prescribed for the patient with Grave's disease is Carbimazole, and the other options are not likely to be prescribed as they are used to treat different conditions.",
+        "metrics": {
+            "nli": 0.8187205791473389,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.07813540254737672
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c9cfd47f33: available on request, see README]",
+        "reference": "[PeerWise text 8e33c897b4: available on request, see README]",
+        "best_explanation": "Explanation:\n\nA small tuft of dark hair on the lower back of a 1 hour old full-term newborn is a physical sign known as \"Nuchal hair.\" This physical sign is commonly associated with a congenital disorder called spina bifida, which is a failure of the neural tube to close properly during embryonic development. Spina bifida can occur due to a deficiency of folic acid, which is a B vitamin essential for the development of the neural tube. Therefore, the most likely physical cause of the condition in this newborn is failure of neural tube closure, which is Option C.\n\nOption A, Absence of the notochord, is a rare congenital disorder that can cause spinal deformities, but it is not commonly associated with the physical sign of nuchal hair. Option B, Cadherin deficiency, is a genetic disorder that affects the development of the nervous system and is also not commonly associated with nuchal hair. Option D, Vitamin B9 deficiency, is a specific type of nutritional deficiency that can cause spina bifida, but it is not the most likely cause in this case since the newborn is full-term and should have received adequate prenatal care. Option E, Wnt protein deficiency, is a genetic disorder that affects the development of the nervous system and is also not commonly associated with nuchal hair.",
+        "metrics": {
+            "nli": 0.0011083186836913228,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.017432222078894798
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a70ee6c57b: available on request, see README]",
+        "reference": "[PeerWise text b62161c9a4: available on request, see README]",
+        "best_explanation": "\u7b54\u6848\u4e3a D \u9009\u9879\uff1aEpendymal cells \u662f\u5927\u8111\u548c\u5176\u4ed6\u8eab\u4f53\u7ec4\u7ec7\u4e4b\u95f4\u7684\u4e00\u79cd\u58c1\u7ec6\u80de\u3002",
+        "metrics": {
+            "nli": 0.2710714042186737,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 4.5412312387277e-53
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 348ba3ec39: available on request, see README]",
+        "reference": "[PeerWise text bd9be5e924: available on request, see README]",
+        "best_explanation": "Explanation:\n\nAs an explanation generation expert, I can generate an explanation for the given input. The consultant is asking about the transcription factor that induces VEGF, which is a protein that allows tumour cells to develop angiogenic ability. The correct answer to this question is Option D, which is Hypoxia-inducible factor (HIF).\n\nHIF is a transcription factor that plays a crucial role in the response of cells to low oxygen levels. One of the genes that HIF regulates is VEGF, which is a key factor in the development of new blood vessels (angiogenesis) that can supply the growing tumour. Therefore, HIF induction of VEGF is a crucial step in the process of tumour angiogenesis.\n\nIn summary, the correct answer to the consultant's question is Option D, Hypoxia-inducible factor (HIF), which induces VEGF, a key factor in tumour angiogenesis.",
+        "metrics": {
+            "nli": 0.9145663976669312,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0.03795028498101903
+        }
+    }
+]

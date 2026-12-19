@@ -1,0 +1,119 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a3bf00f744: available on request, see README]",
+        "reference": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "best_explanation": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "metrics": {
+            "nli": 0.9939444661140442,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 09ab943971: available on request, see README]",
+        "reference": "[PeerWise text 7211d6eee5: available on request, see README]",
+        "best_explanation": "Identifying the problem within poor DNA sequencing results could be quite difficult due to there being many possible causing factors. Performing a process of elimination is often the best option by simply reviewing the steps of the experiment and ensuring the correct chemicals and equipment were used. True, since there are many possibilities that could cause DNA sequencing to be performed incorrectly. Thus, reviewing the sample and the methods used to sequence it are necessary when trying to identify the reason for results.",
+        "Generated_Explanation": "Identifying the problem within poor DNA sequencing results could be quite difficult due to there being many possible causing factors. Performing a process of elimination is often the best option by simply reviewing the steps of the experiment and ensuring the correct chemicals and equipment were used. True, since there are many possibilities that could cause DNA sequencing to be performed incorrectly. Thus, reviewing the sample and the methods used to sequence it are necessary when trying to identify the reason for results.",
+        "metrics": {
+            "nli": 0.425603985786438,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.307570403380379
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1c41634b51: available on request, see README]",
+        "reference": "[PeerWise text b78cebcfc5: available on request, see README]",
+        "best_explanation": "False. Although DNA polymerases do have an inherent proof-reading function, this function is not responsible for the termination of growing viral DNA chains. Instead, these drugs are able to terminate DNA chains because they are able to incorporate into the growing DNA chain and remove the 3' OH group. This prevents the chain from growing any longer.",
+        "Generated_Explanation": "False. Although DNA polymerases do have an inherent proof-reading function, this function is not responsible for the termination of growing viral DNA chains. Instead, these drugs are able to terminate DNA chains because they are able to incorporate into the growing DNA chain and remove the 3' OH group. This prevents the chain from growing any longer.",
+        "metrics": {
+            "nli": 0.002615751698613167,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.013235309440597958
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a1004e29e6: available on request, see README]",
+        "reference": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "best_explanation": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "metrics": {
+            "nli": 0.9901946187019348,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4a637b5695: available on request, see README]",
+        "reference": "[PeerWise text 7f05286a46: available on request, see README]",
+        "best_explanation": "[PeerWise text 7f05286a46: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 7f05286a46: available on request, see README]",
+        "metrics": {
+            "nli": 0.8938790559768677,
+            "verifier": 2.81232222,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 157b73fb5d: available on request, see README]",
+        "reference": "[PeerWise text 70602b7842: available on request, see README]",
+        "best_explanation": "[PeerWise text 70602b7842: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 70602b7842: available on request, see README]",
+        "metrics": {
+            "nli": 0.987065851688385,
+            "verifier": 2.55,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 489e1bc071: available on request, see README]",
+        "reference": "[PeerWise text de4ba0df50: available on request, see README]",
+        "best_explanation": "DNA helicase breaks the hydrogen bonds between the complementary bases in DNA.",
+        "Generated_Explanation": "DNA helicase breaks the hydrogen bonds between the complementary bases in DNA.",
+        "metrics": {
+            "nli": 0.9928667545318604,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c283c0ae4b: available on request, see README]",
+        "reference": "[PeerWise text 6389a1a036: available on request, see README]",
+        "best_explanation": "The sigma subunit is specialised to detect where the consensus sequence is. The sigma subunit is attached to the core enzyme and is responsible for the detection of the promoter sequence and the initiation of the unwinding reaction. The core enzyme is described as a structure that catalyses the transcription process once the RNA polymerase has detected the promoter sequence. This core enzyme is composed of multiple proteins including those responsible for the unwinding of the DNA sequence, the alignment of the DNA sequence and the synthesis of the RNA sequence. The core enzyme is able to regulate the process of transcription due to the ability for it to change its structure. For example, the core enzyme can change its structure to accommodate for differences in the promoter sequences.",
+        "Generated_Explanation": "The sigma subunit is specialised to detect where the consensus sequence is. The sigma subunit is attached to the core enzyme and is responsible for the detection of the promoter sequence and the initiation of the unwinding reaction. The core enzyme is described as a structure that catalyses the transcription process once the RNA polymerase has detected the promoter sequence. This core enzyme is composed of multiple proteins including those responsible for the unwinding of the DNA sequence, the alignment of the DNA sequence and the synthesis of the RNA sequence. The core enzyme is able to regulate the process of transcription due to the ability for it to change its structure. For example, the core enzyme can change its structure to accommodate for differences in the promoter sequences.",
+        "metrics": {
+            "nli": 0.01719515025615692,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.06206934655465543
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text eefdeacfca: available on request, see README]",
+        "reference": "[PeerWise text dd88e79128: available on request, see README]",
+        "best_explanation": "Hydroelectricity is similar to our metabolism. It stores water in a reservoir. Water is released from a reservoir to flow through a turbine spinning it, which in turn activates a generator which produces electricity.  Which components of this system best represents those of our metabolism.  Hydroelectricity = our metabolism Fuels are broken down, in order to generate ATP White adipose tissue is where fuels are stored Carbohydrates are also stored in the cytoplasm, unlike fatty acids Electron transport chain and F0 channel + ADP + Pi are required to generate ATP from ADP and Pi",
+        "Generated_Explanation": "Hydroelectricity is similar to our metabolism. It stores water in a reservoir. Water is released from a reservoir to flow through a turbine spinning it, which in turn activates a generator which produces electricity.  Which components of this system best represents those of our metabolism.  Hydroelectricity = our metabolism Fuels are broken down, in order to generate ATP White adipose tissue is where fuels are stored Carbohydrates are also stored in the cytoplasm, unlike fatty acids Electron transport chain and F0 channel + ADP + Pi are required to generate ATP from ADP and Pi",
+        "metrics": {
+            "nli": 0.0019514936720952392,
+            "verifier": 2.55555555,
+            "acr": 0.8461538461538461,
+            "bleu": 0.15522002299977608
+        }
+    }
+]

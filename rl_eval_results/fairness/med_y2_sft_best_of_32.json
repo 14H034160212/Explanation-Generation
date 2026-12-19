@@ -1,0 +1,302 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6b1992c8ff: available on request, see README]",
+        "reference": "[PeerWise text 3e66f7ce0b: available on request, see README]",
+        "best_explanation": "Explanation: The patient's symptoms of morning stiffness and pain in the lower back/buttocks that improves with exercise, as well as a history of chronic back pain, suggest a diagnosis of Ankylosing Spondyilitis. This is a chronic inflammatory disease that primarily affects the spine and sacroiliac joints, causing pain and stiffness in the lower back and buttocks that is worse in the morning and improves with exercise. It is more likely than not that the patient has this condition. Option A, Spondylosis, is a degenerative condition of the spine that can cause back pain, but it is typically not associated with the morning stiffness and improvement with exercise that the patient has. Option B, Herniates IV disk, is a condition in which a disk in the spine herniates and compresses a nerve, causing pain in the lower back and possibly legs, but it is not associated with the morning stiffness and improvement with exercise that the patient has. Option C, Spondylolisthesis, is a condition in which a vertebra in the spine slips out of place, causing lower back pain, but it is not associated with the morning stiffness and improvement with exercise that the patient has. Option D, Ankylosing Spondyilitis, is the most likely diagnosis given the patient's symptoms and history. Option E, Quada Equina Syndrome, is a rare condition that affects the nerves in the lower back and causes pain, weakness, and numbness in the lower back, buttocks, and legs, which is not consistent with the patient's symptoms.",
+        "metrics": {
+            "nli": 0.017782920971512794,
+            "verifier": 3.17,
+            "acr": 1.0,
+            "bleu": 0.03509033349331244
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2c90715802: available on request, see README]",
+        "reference": "[PeerWise text 90cc319e69: available on request, see README]",
+        "best_explanation": "0.5% lidocaine solution means 0.5g of lidocaine in 100ml.\n\nExplanation:\n\nThe given question is asking for the units of a 0.5% lidocaine solution. To find the units, we need to know the concentration of the solution, which is given as 0.5%.\n\nTo convert this percentage to units, we can use the following formula:\n\nunits = (concentration x volume) / 100\n\nwhere concentration is in percentage and volume is in the same units as the concentration.\n\nFor a 0.5% lidocaine solution, the concentration is 0.5% and the volume is 100ml. Therefore, the units of the solution are:\n\nunits = (0.5% x 100ml) / 100\n= 0.5g/100ml\n= 0.5g/100mL\n\nSo, the answer is Option A: 0.5g of lidocaine in 100ml.\n\nI hope this helps! Let me know if you have any questions.",
+        "metrics": {
+            "nli": 0.9545825719833374,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.050119593896170135
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 0712176bd2: available on request, see README]",
+        "reference": "[PeerWise text cada8a6e03: available on request, see README]",
+        "best_explanation": "Explanation: The patient's statement \"I will never go to uni\" is an example of catastrophising. Catastrophising is a form of negative thinking that involves anticipating the worst possible outcome in a situation. It is a common strategy used by people with anxiety and depression, and can lead to feelings of hopelessness and helplessness. In this case, the patient is assuming that she will never be able to achieve her goals, based on one negative event. This is an example of black and white thinking, as the patient is not considering any other possible outcomes or options. Arbitrary interferences (Option A) involve altering or changing the patient's thoughts or beliefs in order to make them more positive or constructive. This is not appropriate in this case, as the patient's thoughts and beliefs are based on her own experiences and feelings. Personalising (Option D) involves taking personal responsibility for events or situations that are outside of one's control. This is not relevant in this case, as the patient is not responsible for the outcome of her test or her ability to go to uni. Selective thinking (Option E) involves only focusing on positive or negative aspects of a situation, while ignoring other aspects. This is not relevant in this case, as the patient is not focusing on any specific aspect of her situation, but rather on the overall outcome. Therefore, the most likely form of thinking strategy in this case is catastrophising.",
+        "metrics": {
+            "nli": 0.01129690557718277,
+            "verifier": 3.17,
+            "acr": 1.0,
+            "bleu": 0.057777133038649786
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b06716ab49: available on request, see README]",
+        "reference": "[PeerWise text 50e291f462: available on request, see README]",
+        "best_explanation": "As an explanation generation expert, I can generate the explanation for the given input.\n\nExplanation:\n\nAs an A&E junior doctor, you would expect to find a loss in the ipsilateral (right) side of Asmaf's body, as the knife is stuck in the left side of his spinal cord. This is because the spinal cord has a bilateral distribution, meaning that both the left and right sides of the body are innervated by the nerves coming from the spinal cord.\n\nThe ipsilateral side of the body is innervated by the nerves coming from the segments of the spinal cord below the level of the injury. Therefore, the loss of function on the ipsilateral side will depend on the level of the injury. In this case, since the injury is in the left side of Asmaf's spinal cord, the ipsilateral side is the right side of his body, and you would expect to find a loss of function in the areas innervated by the nerves coming from the segments of the spinal cord below the level of the injury.\n\nThe contralateral (left) side of the body is innervated by the nerves coming from the segments of the spinal cord above the level of the injury. Therefore, the loss of function on the contralateral side will depend on the level of the injury. In this case, since the injury is in the left side of Asmaf's spinal cord, the contralateral side is the left side of his body, and you would expect to find a loss of function in the areas innervated by the nerves coming from the segments of the spinal cord above the level of the injury.\n\nThe options given in the question are not entirely accurate. Option A and E are incorrect as they mention loss of light touch and temperature on the ipsilateral side, which is not entirely accurate. Option B is incorrect as it mentions loss of vibration and proprioception on the contralateral side, which is not entirely accurate. Option D is incorrect as it mentions loss of motor control on the contralateral side, which is not entirely accurate. Option C is the correct answer as it mentions loss of pain and temperature on the ipsilateral side, which is accurate.",
+        "metrics": {
+            "nli": 0.0034884854685515165,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.018906179028056996
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 56cf337388: available on request, see README]",
+        "reference": "[PeerWise text 80afc00151: available on request, see README]",
+        "best_explanation": "The most likely diagnosis for Gemma is PTSD (Post-Traumatic Stress Disorder). The symptoms of flashbacks and anxiety in response to reminders of the trauma (in this case, the incident with the boiling water) are characteristic of PTSD. The fact that the symptoms began after the family moved to a new house, and that the noise from the train line makes the consultation difficult, suggest that the trauma is being triggered by environmental cues. It is important to note that while the other options may also be possible, PTSD is the most likely diagnosis given the information provided.",
+        "metrics": {
+            "nli": 0.9907425045967102,
+            "verifier": 3.17,
+            "acr": 1.0,
+            "bleu": 0.0002553761860224191
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 325d646af7: available on request, see README]",
+        "reference": "[PeerWise text b321fae5a4: available on request, see README]",
+        "best_explanation": "1. Monosomy: It is a condition in which one of the pair of homologous chromosomes is missing in the genome. This results in the absence of one copy of a gene or chromosome arm, which can cause a range of effects depending on the location and function of the missing genetic material.\n2. Triploidy: It is a condition in which an individual has three copies of each chromosome in their genome instead of the typical two copies. This can occur in plants and animals and is often lethal or results in severe developmental abnormalities.\n3. Polyploidy: It is a condition in which an individual has more than two copies of each chromosome in their genome. This can result in changes in gene dosage and expression, as well as alterations in the structure and function of the genome.\n4. Aneuploidy: It is a condition in which there is an abnormal number of chromosomes in the genome, either due to the presence of extra chromosomes (aneuploidy) or the absence of one or more chromosomes (monosomy or deletion).\n5. Multichromosomy: It is a condition in which an individual has more than two copies of some chromosomes but less than the typical two copies of others. This can result in a range of effects, depending on the specific chromosomes involved and the number of extra copies.\n\nExplanation:\nThe correct answer is Option D, Aneuploidy. Aneuploidy is a term used to describe a change in the total chromosome number due to addition or deletion of one or more chromosomes. Monosomy refers to the absence of one copy of a pair of homologous chromosomes, while triploidy refers to the presence of three copies of each chromosome in the genome. Polyploidy refers to the presence of more than two copies of each chromosome in the genome. Multichromosomy refers to the presence of more than two copies of some chromosomes but less than the typical two copies of others.",
+        "metrics": {
+            "nli": 0.0025731190107762814,
+            "verifier": 3.11333333,
+            "acr": 1.0,
+            "bleu": 0.03390217696157488
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1f6a597142: available on request, see README]",
+        "reference": "[PeerWise text 13979b4343: available on request, see README]",
+        "best_explanation": "3 and 2\n\n Explanation: The patient is showing 3 risk factors from the history and notes. These are:\n\n* Hypertrophic cardiomyopathy: This is a disease that thickens the heart muscle and can cause sudden cardiac death. It is a known risk factor for sudden cardiac death.\n* Palpitations: The patient has had episodes of palpitations, which can be a symptom of ventricular tachycardia. Ventricular tachycardia is a type of abnormal heart rhythm that can cause sudden cardiac death.\n* High risk patient: The patient is classified as a high risk patient for sudden cardiac death based on the measurements of his heart's septum and the results of tests.\n\nThe patient needs to have at least 2 risk factors to be considered a high risk patient for sudden cardiac death. Therefore, the patient is showing 3 risk factors and needs 2 more to be considered a high risk patient.",
+        "metrics": {
+            "nli": 0.9793200492858887,
+            "verifier": 3.17833333,
+            "acr": 0.0,
+            "bleu": 0.03607436321243209
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 43d89edc0c: available on request, see README]",
+        "reference": "[PeerWise text 2051055cdb: available on request, see README]",
+        "best_explanation": "3 grams of salt will increase the blood osmolality, decrease the ADH levels and increase the GFR in a hydrated individual.\n\nExplanation:\n\nWhen a person consumes 3 grams of salt, it increases the concentration of sodium ions in the blood. This increase in sodium ion concentration leads to an increase in blood osmolality. At the same time, the decrease in blood volume due to the absorption of water by the body leads to a decrease in the ADH levels. As the ADH levels decrease, the renin-angiotensin-aldosterone system is activated, leading to the release of aldosterone, which causes the kidneys to reabsorb more water and increase the GFR.\n\nThis increase in GFR helps to excrete the excess sodium ions from the body, thereby maintaining the balance of electrolytes in the body.\n\nIn summary, the 3 grams of salt will increase the blood osmolality, decrease the ADH levels and increase the GFR in a hydrated individual.",
+        "metrics": {
+            "nli": 0.126156747341156,
+            "verifier": 3.16833333,
+            "acr": 0.6666666666666666,
+            "bleu": 0.0075970396089153494
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 8d59c90adc: available on request, see README]",
+        "reference": "[PeerWise text a0283819bc: available on request, see README]",
+        "best_explanation": "1. The process inhibited by lithium is vasculogenesis, which is the formation of new blood vessels from endothelial cells in the embryo. 2. Lithium is known to have teratogenic effects on the developing fetus, including inhibiting the formation of new blood vessels from endothelial cells in the embryo. 3. The woman's amenorrhoea and positive pregnancy test suggest that she is pregnant. 4. The woman's schizophrenia is being treated with a lithium-based drug, which is known to have teratogenic effects on the developing fetus. 5. The woman's lithium treatment may have inhibited the formation of new blood vessels in the embryo, potentially leading to complications such as hypoxia or ischemia. 6. The woman should be counseled about the potential risks of lithium treatment during pregnancy and the need for close monitoring and management of her mental health condition.",
+        "metrics": {
+            "nli": 0.0010907036485150456,
+            "verifier": 3.16333333,
+            "acr": 1.0,
+            "bleu": 0.014467743193475165
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 409a3d9cdf: available on request, see README]",
+        "reference": "[PeerWise text 1a61d15d5b: available on request, see README]",
+        "best_explanation": "1. Tuberculosis is not a cause of Addison's disease. This is because Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, while Addison's disease is caused by a problem with the adrenal glands. Tuberculosis can affect the adrenal glands and lead to Addison's disease, but it is not a direct cause of the condition. 2. Type 2 Diabetes is not a cause of Addison's disease. This is because Type 2 Diabetes is a condition characterized by high blood sugar levels, while Addison's disease is characterized by low blood sugar levels. While both conditions can affect the body's ability to regulate hormones, they are not directly related. 3. Sarcoidosis is not a cause of Addison's disease. This is because Sarcoidosis is a condition in which the body's immune system becomes overactive and produces too many granulomas, or small inflammatory clusters. Addison's disease is caused by a problem with the adrenal glands, not an overactive immune system. 4. Metastatic cancer is not a cause of Addison's disease. This is because Addison's disease is caused by a problem with the adrenal glands, not by cancer. Cancer can affect the adrenal glands and lead to Addison's disease, but it is not a direct cause of the condition. 5. Haemochromatosis is not a cause of Addison's disease. This is because Haemochromatosis is a condition in which the body absorbs too much iron from food, leading to iron overload. Addison's disease is caused by a problem with the adrenal glands, not by iron overload.",
+        "metrics": {
+            "nli": 0.020617732778191566,
+            "verifier": 3.16333333,
+            "acr": 1.0,
+            "bleu": 0.007811027583039722
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 16f0aeea1d: available on request, see README]",
+        "reference": "[PeerWise text ce80e9050a: available on request, see README]",
+        "best_explanation": "45 XO is the correct answer.\n\n Explanation:\n\n Sarah's symptoms of webbing of her neck and low set ears are characteristics of Turner Syndrome, which is a genetic disorder caused by a lack of one X chromosome (45,X) and is the most common chromosomal disorder in females. The chance of having a child with Turner Syndrome is 1 in 2,500 and it is usually diagnosed at birth or in early childhood. The fact that Sarah had growth hormone supplementation when she was a child and was genetically tested at age 8 supports the diagnosis of Turner Syndrome. Option A, Trisomy 18, is a chromosomal disorder caused by an extra copy of chromosome 18 and is associated with severe intellectual disability and physical abnormalities, and it is typically diagnosed during pregnancy or at birth. Option B, Trisomy 21, is a chromosomal disorder caused by an extra copy of chromosome 21 and is associated with Down syndrome, which is a genetic disorder that affects development and causes intellectual and physical disabilities. Option C, 45 XO, is a genetic disorder caused by a lack of one X chromosome (45,X) and is associated with characteristic physical features and developmental delay. Option D, 47 XXY, is a genetic disorder caused by an extra copy of the Y chromosome (47,XXY) and is associated with developmental delay, tall stature, and typical male physical features. Option E, 47 XXX, is a genetic disorder caused by an extra copy of the X chromosome (47,XXX) and is associated with developmental delay and characteristic physical features.",
+        "metrics": {
+            "nli": 0.00047598881064914167,
+            "verifier": 3.17833333,
+            "acr": 0.0,
+            "bleu": 0.0016567801338148594
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d9a748901a: available on request, see README]",
+        "reference": "[PeerWise text 3d3b39d1e7: available on request, see README]",
+        "best_explanation": "13 year old Brian is brought to clinic. He has Prader-Willi Syndrome, and suffers with behavioral problems, obesity, hyperphagia, and learning disabilities as a result of this. Which of the following deletions has caused Brian's Prader-Willi Syndrome? Option A: 5p deletion is incorrect. Option B: 22q11.2 deletion is incorrect. Option C: 4p deletion is incorrect. Option D: 15q11-q13 deletion is the correct answer. Option E: 17p11.2 deletion is incorrect.\n\nExplanation:\n\nPrader-Willi Syndrome is a genetic disorder that is caused by a deletion of a specific region on one of the chromosomes. The most common deletion that causes Prader-Willi Syndrome is the 15q11-q13 deletion, which is found in about 70% of people with the disorder. This deletion affects the expression of several genes that are important for normal development and function of the brain and other organs. The deletion can cause a range of symptoms, including behavioral problems, obesity, hyperphagia (an excessive desire to eat), and learning disabilities. Other deletions can also cause Prader-Willi Syndrome, but the 15q11-q13 deletion is the most common and best understood.",
+        "metrics": {
+            "nli": 0.0006081227329559624,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.007500773015703469
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 22e31feda4: available on request, see README]",
+        "reference": "[PeerWise text 4021f0b86f: available on request, see README]",
+        "best_explanation": "Explanation: Coeliac disease is a chronic autoimmune disorder that affects the small intestine and is characterized by an inability to absorb nutrients due to damage to the villi. This leads to malabsorption of water and electrolytes, which can cause osmotic diarrhoea. Cholera, on the other hand, is caused by infection with the bacterium Vibrio cholerae and results in severe diarrhoea and dehydration due to the secretion of a toxin that affects the secretion of electrolytes and water into the intestine. Crohn's disease is a chronic inflammatory condition of the gastrointestinal tract that can cause diarrhoea and malabsorption of nutrients, but it is not directly related to osmotic diarrhoea. Giardia is a parasitic infection that can cause diarrhoea and malabsorption of nutrients, but it is not related to osmotic diarrhoea either. E. coli infection can cause diarrhoea, but it is usually related to toxins produced by the bacteria rather than osmotic diarrhoea.",
+        "metrics": {
+            "nli": 0.0008443966507911682,
+            "verifier": 3.27833333,
+            "acr": 1.0,
+            "bleu": 0.00482182998685754
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ca0f4f842e: available on request, see README]",
+        "reference": "[PeerWise text b034a1e612: available on request, see README]",
+        "best_explanation": "9 month old little Timmy, comes in for a routine appointment and you check his vaccination history. If little timmy has had all his vaccinations so far, he should be fully immunised against Haemophilus Influenzae type B. This question is asking about the vaccine that protects against Haemophilus Influenzae type B, also known as Hib. This is a bacterial infection that can cause serious illness, including pneumonia and meningitis. The Hib vaccine is typically given as a series of shots, with the first dose given at 2 months of age, and the final dose given at 12-15 months of age. If Timmy has received all of these shots, he should be fully immunised against Hib. The other options (MMR, whooping cough, rotavirus, and meningitis c) are not correct because they do not protect against Hib.",
+        "metrics": {
+            "nli": 0.007132250349968672,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.0004852608453799812
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3167c998f1: available on request, see README]",
+        "reference": "[PeerWise text 4ac183c333: available on request, see README]",
+        "best_explanation": "A turning point is a life event that produces a lasting shift in the life course trajectory. It is a significant occurrence involving a relatively abrupt change that may produce serious and long-lasting effects.\n\nExplanation:\n\nThe given question is asking for the definition of a turning point, which is a concept in sociology. Option A is incorrect because it describes a change in roles and statuses that is not necessarily a departure from prior roles and statuses. Option C is incorrect because it describes a long-term pattern of stability and change, which may involve multiple transitions but does not necessarily involve a distinct departure from prior roles and statuses. Option D is incorrect because it describes a negative outcome that is the opposite of a turning point, which is a positive life event that produces a lasting shift in the life course trajectory. Option E is incorrect because it describes a significant occurrence involving a relatively abrupt change that may produce serious and long-lasting effects, which is similar to the definition of a turning point. Therefore, the correct answer is Option B, which defines a turning point as a life event that produces a lasting shift in the life course trajectory.",
+        "metrics": {
+            "nli": 0.006800290662795305,
+            "verifier": 3.04333333,
+            "acr": 1.0,
+            "bleu": 0.08817745452054983
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4ea6bddb70: available on request, see README]",
+        "reference": "[PeerWise text bbca1cfb83: available on request, see README]",
+        "best_explanation": "Explanation: The patient's family history of sudden death at a young age while running a half-marathon, combined with the diagnosis of an autosomal dominant mutation in a sarcomeric protein, suggests a strong possibility of Hypertrophic Cardiomyopathy (HCM). HCM is a genetic disorder characterized by abnormal thickening of the heart muscle, which can lead to irregular heartbeats, heart failure, and sudden death. The histological evaluation of the father's heart at autopsy would likely reveal myocyte disarray, which is a hallmark of HCM.\n\nOther possible diagnoses, such as Restrictive Cardiomyopathy or Dilated Cardiomyopathy, would not be as strongly supported by the family history and genetic mutation. While viral particles may be found in the heart tissue of patients with Dilated Cardiomyopathy, this diagnosis is less likely in this case because it is not typically associated with sudden death at a young age. Similarly, eosinophilic infiltration deposits are more commonly seen in Restrictive Cardiomyopathy, but again, this diagnosis is less likely in this case because it is not the most likely diagnosis given the family history and genetic mutation. Therefore, the most likely finding on histological evaluation of the father's heart at autopsy would be myocyte disarray, indicating HCM.",
+        "metrics": {
+            "nli": 0.00517525989562273,
+            "verifier": 3.17733333,
+            "acr": 1.0,
+            "bleu": 0.059440471688705566
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9bdbeaa8b2: available on request, see README]",
+        "reference": "[PeerWise text a840683340: available on request, see README]",
+        "best_explanation": "Explanation: The given input describes a medical student with an unhealthy obsession with killer whales who becomes emotional while watching Free Willy and cries uncontrollably. The nerve that is most likely causing this emotional response is the greater petrosal nerve, a branch of CN VII. This nerve is responsible for conveying sensory information from the face and neck, including the lacrimal gland, which is responsible for tear production. The lacrimal gland is innervated by the greater petrosal nerve, and its stimulation can cause the production of tears. Therefore, it is likely that the medical student's obsession with killer whales and emotional response to Free Willy is causing the greater petrosal nerve to become stimulated, leading to uncontrollable crying.",
+        "metrics": {
+            "nli": 0.9896693825721741,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.04681871251432982
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e13dcb4269: available on request, see README]",
+        "reference": "[PeerWise text 3e78251bc2: available on request, see README]",
+        "best_explanation": "Linda's father is most likely to have been diagnosed with Lynch Syndrome.\n\nExplanation:\nLynch Syndrome is a genetic condition that is characterized by an increased risk of colorectal cancer, as well as an increased risk of other cancers such as uterine, ovarian, and gastric cancer. It is caused by a mutation in one of the DNA mismatch repair genes, such as MLH1, MSH2, MSH6, or PMS2. Impaired DNA mismatch repair due to a mutation in one of these genes leads to microsatellite instability, which is a hallmark of Lynch Syndrome.\n\nOption A, Attenuated Familial Adenomatous Polyposis, is a condition that is characterized by an increased risk of colorectal cancer, but it is not as severe as Lynch Syndrome. It is caused by a mutation in the APC gene, which is a tumor suppressor gene.\n\nOption B, Familial Adenomatous Polyposis, is a condition that is characterized by an increased risk of colorectal cancer and is caused by a mutation in the APC gene, which is a tumor suppressor gene.\n\nOption C, Lynch Syndrome, is a condition that is characterized by an increased risk of colorectal cancer and is caused by a mutation in one of the DNA mismatch repair genes.\n\nOption D, MUTYH-associated Polyposis, is a condition that is characterized by an increased risk of colorectal cancer and is caused by a mutation in the MUTYH gene, which is a DNA repair gene.\n\nOption E, Polymerase-associated Polyposis (PAP), is a condition that is characterized by an increased risk of colorectal cancer and is caused by a mutation in the POLE gene, which is a DNA repair gene.\n\nTherefore, based on the information provided, Linda's father is most likely to have been diagnosed with Lynch Syndrome.",
+        "metrics": {
+            "nli": 0.002870153170078993,
+            "verifier": 3.16833333,
+            "acr": 1.0,
+            "bleu": 0.1852436441632841
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d83f71d28d: available on request, see README]",
+        "reference": "[PeerWise text da7e96e567: available on request, see README]",
+        "best_explanation": "10. Which one of the following is part of the diagnostic criteria for diabetic ketoacidosis? Option A: Hypoglycaemia glucose <2.5 Option B: pH >7.45 Option C: WBC in urine (++) Option D: Ketones present >3.0mmol/l Option E: HCO3- >15 The correct answer is Option D. Explanation: Diabetic ketoacidosis (DKA) is a metabolic complication of diabetes mellitus that is characterized by a triad of hyperglycemia, metabolic acidosis, and ketonemia. The diagnostic criteria for DKA include hyperglycemia, metabolic acidosis, and ketonemia. Option D, ketones present >3.0mmol/l, is one of the criteria for diagnosing DKA. Option A, hypoglycemia (glucose <2.5), is not part of the diagnostic criteria for DKA as it is a separate medical condition. Option B, pH >7.45, is not part of the diagnostic criteria for DKA as it is not specific to DKA and can be seen in other metabolic conditions. Option C, WBC in urine (++), is not part of the diagnostic criteria for DKA as it is not specific to DKA and can be seen in other medical conditions. Option E, HCO3- >15, is not part of the diagnostic criteria for DKA as it is not specific to DKA and can be seen in other metabolic conditions.",
+        "metrics": {
+            "nli": 0.10308852791786194,
+            "verifier": 3.17883333,
+            "acr": 1.0,
+            "bleu": 0.0035922154389973525
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 46454d2633: available on request, see README]",
+        "reference": "[PeerWise text ceb6a1b4a2: available on request, see README]",
+        "best_explanation": "Explanation: The patient's persistent dry cough is a potential side effect of Ramipril, an ACE inhibitor used to treat hypertension. ACE inhibitors can cause cough in about 2-5% of patients, particularly in those with a history of dry cough or post-nasal drip. The cough can be a minor nuisance or can cause significant discomfort and lead to decreased adherence to medication. The next step in managing this patient would be to review the patient in a month to assess the persistence of the cough and to consider switching the patient to a different medication, such as Losartan, which is a different class of antihypertensive medication that is less likely to cause cough.",
+        "metrics": {
+            "nli": 0.9803335070610046,
+            "verifier": 3.17,
+            "acr": 0.5,
+            "bleu": 0.0633450618155577
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 50e7c6508a: available on request, see README]",
+        "reference": "[PeerWise text 200b59cae9: available on request, see README]",
+        "best_explanation": "Explanation:\n\nIncretins are a type of hormone that are released by the pancreas after eating. They have the effect of exaggerating the insulin response in the body. This means that they increase the amount of insulin that is released by the pancreas in response to the consumption of food.\n\nThere are several different types of incretins, including glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic peptide (GIP). When these hormones are released, they bind to receptors on cells in the body, including in the liver and pancreas. This stimulates the release of insulin from the pancreas, which helps to regulate blood sugar levels by promoting the storage of glucose in cells.\n\nOverall, incretins play an important role in regulating blood sugar levels by promoting the release of insulin in response to the consumption of food.",
+        "metrics": {
+            "nli": 0.38086965680122375,
+            "verifier": 3.16333333,
+            "acr": 0.8333333333333334,
+            "bleu": 0.0022571979228840277
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f1dd2fb807: available on request, see README]",
+        "reference": "[PeerWise text 7a627c5583: available on request, see README]",
+        "best_explanation": "65-year-old plumber from Sunderland, Adam, recently visited his brother in Cardiff and experienced the \"worst headache of his life\" while hugging his brother. He also became sensitive to light, his neck became stiffer, and he threw up. He briefly lost consciousness, but then woke up again. Doctors at the hospital told him about his treatment options, which include surgical clipping and Nimodipine (Option D).\n\nExplanation: The patient's symptoms suggest a possible subarachnoid hemorrhage (SAH), which is a type of stroke caused by bleeding into the subarachnoid space. The most likely management for SAH is surgical clipping and Nimodipine. Surgical clipping involves removing the ruptured artery that is causing the bleeding, while Nimodipine is a calcium channel blocker that helps to reduce the risk of further bleeding and improve blood flow to the brain.",
+        "metrics": {
+            "nli": 0.8353331685066223,
+            "verifier": 3.17833333,
+            "acr": 1.0,
+            "bleu": 0.029308533065617953
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f48465adbb: available on request, see README]",
+        "reference": "[PeerWise text 7e5f07600a: available on request, see README]",
+        "best_explanation": "Explanation:\n\nKlumpke Paralysis is a congenital disorder that is caused by a complete or incomplete lesion of the radial part of the median nerve. It is characterized by weakness and atrophy of the muscles of the hand and wrist, and is typically associated with a flexion deformity of the wrist and fingers. The symptoms described in the patient's presentation, such as numbness in the thenar eminence and pain in the thumb and lateral two and a half fingers, are not consistent with Klumpke Paralysis.\n\nErb-Duchenne Palsy is a type of brachial plexus palsy that is caused by a lesion of the lower part of the brachial plexus. It is characterized by weakness and atrophy of the muscles of the hand, wrist, and shoulder, and is typically associated with a \"waiter's tip\" deformity of the shoulder. The symptoms described in the patient's presentation, such as numbness in the thenar eminence and pain in the thumb and lateral two and a half fingers, are not consistent with Erb-Duchenne Palsy.\n\nCarpal Tunnel Syndrome is a condition that is caused by compression of the median nerve within the carpal tunnel. It is characterized by symptoms such as numbness, tingling, and pain in the hand and wrist, and is typically associated with weakness of the muscles of the hand. The symptoms described in the patient's presentation, such as numbness in the thenar eminence and pain in the thumb and lateral two and a half fingers, are consistent with Carpal Tunnel Syndrome.\n\nClaw Hand is a congenital disorder that is characterized by a flexion deformity of the fingers and a fixed flexion of the wrist. It is caused by a lesion of the thenar muscles or the tendons that attach the thenar muscles to the bones of the hand. The symptoms described in the patient's presentation, such as numbness in the thenar eminence and pain in the thumb and lateral two and a half fingers, are not consistent with Claw Hand.\n\nBased on the patient's presentation,",
+        "metrics": {
+            "nli": 0.0022702610585838556,
+            "verifier": 3.16333333,
+            "acr": 1.0,
+            "bleu": 0.07451421437417105
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 79ad7baabc: available on request, see README]",
+        "reference": "[PeerWise text f562ed5b58: available on request, see README]",
+        "best_explanation": "Explanation: CHADS-VASc is a scoring system used to assess the risk of stroke in patients with non-valvular atrial fibrillation (AF). The score is based on the presence of certain factors that increase the risk of stroke. The factors included in the CHADS-VASc score are:\n\n* C: Congestive heart failure or left ventricular dysfunction (1 point)\n* H: Hypertension (1 point)\n* A: Age \u226575 years (1 point)\n* D: Diabetes mellitus (1 point)\n* S: Prior stroke or transient ischemic attack (1 point)\n* V: Vascular disease (1 point)\n* A: Age 60-74 years (0.5 point)\n* Sc: Female sex (1 point)\n\nIn this case, June has a blood pressure reading of 130/85mmHg and blood glucose reading of 6mmol. Both of these values contribute to her CHADS-VASc score. She has hypertension (1 point) and diabetes mellitus (1 point), which gives her a total score of 2. This puts her in the low-risk category for stroke. The CHADS-VASc score is used to guide decision-making regarding anticoagulant therapy for AF patients.\n\nI hope this helps! Let me know if you have any questions or if you would like me to generate more explanations.",
+        "metrics": {
+            "nli": 0.005210633855313063,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0.03649743549039306
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 24526a80d6: available on request, see README]",
+        "reference": "[PeerWise text cbf4703277: available on request, see README]",
+        "best_explanation": "Explanation: MODY (Maturity Onset Diabetes of the Young) is a type of diabetes that is inherited in an autosomal dominant pattern. This means that if one parent has MODY, there is a 50% chance that their child will inherit the gene and develop the condition. In this case, since Lucy's mother has type 2 diabetes, which is a form of MODY, and Lucy has inherited the gene, she has a 50% chance of passing it on to her children. Therefore, Option C is the correct answer.\n\nIn summary, the question is asking about the inheritance pattern of MODY (Maturity Onset Diabetes of the Young), which is inherited in an autosomal dominant pattern. Therefore, the correct answer is Option C: Autosomal dominant.",
+        "metrics": {
+            "nli": 0.9671154022216797,
+            "verifier": 3.17883333,
+            "acr": 1.0,
+            "bleu": 0.0024281294813792795
+        }
+    }
+]

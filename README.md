@@ -11,6 +11,12 @@ This repository contains two progressive lines of work for automatically generat
 
 ---
 
+## PeerWise data
+
+The PeerWise questions and student explanations are not in this repository. If you are interested in using the PeerWise dataset referenced in this paper, please email [Qiming Bao](mailto:bqmbill714@gmail.com) to request a copy. Please note that the data is for your personal use only and must not be shared with others.
+
+Question text and student explanations in the released files are replaced by placeholders such as `[PeerWise text 2b0763a814: available on request, see README]`. The code is the first 10 hex digits of the SHA-1 of the original text (runs of whitespace collapsed to one space, ends trimmed), so it can be matched to the dataset.
+
 ## Table of Contents
 - [Architecture Overview](#architecture-overview)
 - [Project Structure](#project-structure)

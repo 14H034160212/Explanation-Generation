@@ -1,0 +1,1022 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c2971bea75: available on request, see README]",
+        "reference": "[PeerWise text aeb832e071: available on request, see README]",
+        "best_explanation": "Capital gain = Capital proceeds - Cost base (B) is the correct answer. because capital gain can get by deducting capital proceeds from base of the cost hence capital gain = capital proceeds - cost base. reference: topic 6 capital gain tax, slide 11.  https://www.dlsweb.rmit.edu.au/toolbox/finance/fnbacc02a/preparetax/keyprinciple/capgain.htm  prepare by: poonam verma  student no: 19874655  create date: 27/07/2016  review date: 27/07/2016  topic 6 capital gain tax, slide 11.  capital gain = capital proceeds - cost base (B) is the correct answer. because capital gain can get by deducting capital proceeds from base of the cost hence capital gain = capital proceeds - cost base. reference: topic 6 capital gain tax, slide 11.  https://www.dlsweb.rmit.edu.au/toolbox/finance/fnbacc02a/preparetax/keyprinciple/capgain.htm   prepare by: poonam verma  student no: 19874655  create date: 27/07/2016  review date: 27/07/2016  topic 6 capital gain tax, slide 11.  capital gain = capital proceeds - cost base (B) is the correct answer. because capital gain can get by deducting capital proceeds from base of the cost hence capital gain = capital proceeds - cost base. reference: topic 6 capital gain tax, slide 11.  https://www.dlsweb.rmit.edu.au/toolbox/finance/fnbacc02a/preparetax/keyprinciple/capgain.htm   prepare by: poonam verma  student no: 19874655  create date: 27/07/2016  review date: 27/07/2016  topic 6 capital gain tax, slide 11.  capital gain = capital proceeds - cost base (B",
+        "metrics": {
+            "nli": 0.0041170185431838036,
+            "verifier": 4.18274718,
+            "acr": 1.0,
+            "bleu": 0.1608948987483642
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9f399dd140: available on request, see README]",
+        "reference": "[PeerWise text da933b7322: available on request, see README]",
+        "best_explanation": "Leave can only be deducted in the year that it is paid.  Unpaid leave is not deductible.  Section 26-10 provides that leave can only be deducted in the year that it is paid.  This means that unpaid leave is not deductible.  In addition, section 26-10 provides that an employer may elect to deduct leave in the year that it is unpaid.  If an employer makes this election, then the leave is deductible in the year that it is unpaid.  However, if an employer does not make this election, then the leave is not deductible until the year that it is paid.  Therefore, the answer to the question is C.  Section 26-10 provides that leave can only be deducted in the year that it is paid.  Unpaid leave is not deductible.  An employer may elect to deduct leave in the year that it is unpaid.  If an employer makes this election, then the leave is deductible in the year that it is unpaid.  However, if an employer does not make this election, then the leave is not deductible until the year that it is paid.  Therefore, the answer to the question is C.  Source: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press. Page 449. Chapter 20: Statutory Deductions. Page 543. Note: Leave. Foundation of Taxation Law (9th ed.). Page 449. Chapter 20: Statutory Deductions. Page 543. Note: Leave. Source: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press. Page 449. Chapter 20: Statutory Deductions. Page 543. Note: Leave. Foundation of Taxation Law (9th ed.). Page 449. Chapter 20: Statutory Deductions. Page 543. Note: Leave. Source: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press. Page 449",
+        "metrics": {
+            "nli": 0.9680497646331787,
+            "verifier": 4.14314314,
+            "acr": 1.0,
+            "bleu": 0.1909532991583243
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f7fc3b6df5: available on request, see README]",
+        "reference": "[PeerWise text c967ff6f87: available on request, see README]",
+        "best_explanation": "50/50 split method is a method to calculate the taxable value of a meal entertainment fringe benefit. whereas all others are methods to calculate the taxable value of a car parking fringe benefit. Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. page no. 534-548. Chapter 20: Fringe Benefit Tax Methods to calculate the taxable value of a car parking fringe benefit: Commercial Parking station method, Average cost method, Statutory Formula Method. Methods to calculate the taxable value of a meal entertainment fringe benefit: 50/50 split method, 12-week register method. Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. page no. 534-548. Chapter 20: Fringe Benefit Tax. Taxable value of a car parking fringe benefit calculated by using: Commercial Parking station method, Average cost method, Statutory Formula Method. Taxable value of a meal entertainment fringe benefit calculated by using: 50/50 split method, 12-week register method. (Slide no.6 & 7 of topic 8 Fringe Benefit Tax)Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. page no. 534-548. Chapter 20: Fringe Benefit Tax. Taxable value of a car parking fringe benefit calculated by using: Commercial Parking station method, Average cost method, Statutory Formula Method. Taxable value of a meal entertainment fringe benefit calculated by using: 50/50 split method, 12-week register method. (Slide no.6 & 7 of topic 8 Fringe Benefit Tax)Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. page no. 534-548. Chapter 20: Fringe Benefit Tax. Taxable",
+        "metrics": {
+            "nli": 0.8373779058456421,
+            "verifier": 4.11421412,
+            "acr": 1.0,
+            "bleu": 0.25213180605350755
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 18fceb8d42: available on request, see README]",
+        "reference": "[PeerWise text 3bc1638ecc: available on request, see README]",
+        "best_explanation": "Travel expenses: general rules 1. No deduction under s 8-1 for normal travel to get to work: FCT v Ballesty (1977). 2. No deduction under s 8-1 for normal travel in the ordinary course of a taxpayer's work: FCT v Collings (1976). 3. Exceptions under s 8-1(2) for:  4. By itinerant workers: FCT v Wiener (1978)  5. By taxpayers who are required to carry bulky items to perform employment duties: FCT v Vogt (1975)  6. To alternative workplaces on a temporary basis: FCT v Ballesty (1977). Reference: Topic 10 - Travel expensesBarkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 10, TRAVEL EXPENSES, LECTURE Slide, Slide No. 11.  Note: All the exemptions are from FCT v Ballesty (1977).   Under normal work hours where work at home has started prior to undertaking travel: FCT v Collings (1976).   By itinerant workers: FCT v Wiener (1978).   By taxpayers who are required to carry bulky items to perform employment duties: FCT v Vogt (1975).   To alternative workplaces on a temporary basis: FCT v Ballesty (1977).  All of above are the exemptions that can be claimed against taxable income under the general rule of travel expenses.CSU LAW505 MODULE TOPIC 10 TRAVEL EXPENSES, LECTURE Slide, Slide No. 11.  Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 10, TRAVEL EXPENSES, LECTURE Slide, Slide No. 11.  Note",
+        "metrics": {
+            "nli": 0.9257304072380066,
+            "verifier": 4.27747142,
+            "acr": 1.0,
+            "bleu": 0.09123106107025818
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 5cccdfb3ef: available on request, see README]",
+        "reference": "[PeerWise text b4088fadd8: available on request, see README]",
+        "best_explanation": "Taxable value of meal entertainment fringe benefit = Amount of expenditure on meal entertainment \u00d7 Entitlement to fringe benefit / 50% \u00d7 30% = $ 90,000 \u00d7 30% = $ 27,000 Taxable value of meal entertainment fringe benefit is 27,000. As the meal entertainment fringe benefit is taxable for Smith, the taxable value of the fringe benefit is $ 27,000. The taxable value of meal entertainment fringe benefit is one-half of the total meal entertainment expenditure that is provided to employees as fringe benefits. The taxable value is reduced by the \u201centitlement\u201d to fringe benefit. The \u201centitlement\u201d is based on the estimate made by the firm of the percentage of the meal entertainment fringe benefit that was provided to the employee as a fringe benefit. The \u201centitlement\u201d is 30% in this scenario. The \u201centitlement\u201d is reduced from 50% to 30% because the meal entertainment fringe benefit is taxable for Smith. The 30% \u201centitlement\u201d is based on the estimated 30% of the meal entertainment expenditure that was provided to Smith as a fringe benefit. The taxable value of meal entertainment fringe benefit is reduced by 30%. The taxable value of meal entertainment fringe benefit is one-half of the estimated 30% of the meal entertainment expenditure that was provided to Smith as a fringe benefit. The taxable value of meal entertainment fringe benefit is 27,000. The taxable value of meal entertainment fringe benefit is $ 27,000. The taxable value of meal entertainment fringe benefit is $ 27,000. The taxable value of meal entertainment fringe benefit is $ 27,000. The taxable value of meal entertainment fringe benefit is $ 27,000. The taxable value of meal entertainment fringe benefit is $ 27,000. The taxable value of meal entertainment fringe benefit is $ 27,000",
+        "metrics": {
+            "nli": 0.9200373291969299,
+            "verifier": 4.18277421,
+            "acr": 0.0,
+            "bleu": 0.1346349589249495
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bc984b06cb: available on request, see README]",
+        "reference": "[PeerWise text 62a2cefba8: available on request, see README]",
+        "best_explanation": "Categories of exception or exemptions:i. Exempt gains and losses on certain assets.ii. Exempt or loss denying transactions.iii. Anti-overlap provisions.iv. Small business relief.  Reference: Foundation of taxation Law2017/ Stephen Barkoczy, edition: 9th edition, c2017  Topic 6 - Capital Gains Tax  Page no : 478.  Chapter 19 Capital Gains Tax                                                         Topic 6 Capital Gains Tax and its Categories.  Category of exception or exemptions are as follows:i. Exempt gains and losses on certain assets.ii. Exempt or loss denying transactions.iii. Anti-overlap provisions.iv. Small business relief.  Review of the Categories of exception or exemptions:The categories of exception or exemptions can be reviewed under 3 broad categories mentioned above. The book Foundation of taxation Law 2017, edition: 9th edition, c2017, page no 478, Chapter 19 Capital Gains Tax  Topic 6 Capital Gains Tax and its Categories.   Reference: Barkoczy, S. Foundation of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page no: 478. Chapter 19 Capital Gains Tax                                                        Topic 6 Capital Gains Tax and its Categories.   Category of exception or exemptions are as follows:i. Exempt gains and losses on certain assets.ii. Exempt or loss denying transactions.iii. Anti-overlap provisions.iv. Small business relief.  For further information please follow the page no and chapter no of the book.   Reference: Barkoczy, S. Foundation of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page no: 478. Chapter 19 Capital Gains Tax                                                        Topic 6 Capital Gains Tax and its Categories.   Category of exception or exemptions are as follows:i. Exempt gains and losses on certain assets.ii. Exempt or loss denying transactions.iii. Anti-overlap provisions.iv. Small business relief.  Review of the Categories of exception or exemptions:The categories of exception or",
+        "metrics": {
+            "nli": 0.9589214324951172,
+            "verifier": 4.15827421,
+            "acr": 1.0,
+            "bleu": 0.1387605764332759
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f82d394789: available on request, see README]",
+        "reference": "[PeerWise text fb45278824: available on request, see README]",
+        "best_explanation": "Ordinary income\u2019 defined under s 6-5(1) ITAA97 as amounts which are income in nature under common law.  Refer to topic 4 slides page 18.  Common law concept of income.  Tax law concept of income broader than the common law concept as it includes amounts that are not necessarily income under ordinary income concepts.  Amounts that are not income in nature under common law are called \u2018statutory income\u2019.  Refer to topic 6 slides page 21.  Statutory income. Barkoczy, S. Foundations of Taxation Law 2016. (8th edition). CCH Australia. Sydney.Ordinary income\u2019 defined under s 6-5(1) ITAA97 as amounts which are income in nature under common law.  Refer to topic 4 slides page 18.  Common law concept of income.  Tax law concept of income broader than the common law concept as it includes amounts that are not necessarily income under ordinary income concepts.  Amounts that are not income in nature under common law are called \u2018statutory income\u2019.  Refer to topic 6 slides page 21.  Statutory income. Barkoczy, S. Foundations of Taxation Law 2016. (8th edition). CCH Australia. Sydney.   Barkoczy, S. Foundations of Taxation Law 2016. (8th edition). CCH Australia. Sydney. 2016.  Page no. 18, 21.  ordinary income - page # 18 - slide # 11 statutory income - page # 21 - slide # 11.  ordinary income - page # 18 - slide # 11 statutory income - page # 21 - slide # 11.  Barkoczy, S. Foundations of Taxation Law 2016. (8th edition). CCH Australia. Sydney.  2016.  Page no. 18, 21.  ordinary income - page # 18 - slide # 11 statutory income - page # 21 - slide # 11.  Barkoczy, S. Foundations of Taxation Law 2016. (8",
+        "metrics": {
+            "nli": 0.9591043591499329,
+            "verifier": 4.21744217,
+            "acr": 1.0,
+            "bleu": 0.14034524927252368
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a4bbc775e4: available on request, see README]",
+        "reference": "[PeerWise text b97e3941d2: available on request, see README]",
+        "best_explanation": "1st class of exempt income \u2013 Under s 11-5 ITAA97 Scientific and Religious institutions/ Registered Charities and Public hospitals are comes under the 1st class of exempt income. 2nd class of exempt income \u2013 Under s 11-15 ITAA97 PDF Dividends and certain social security and veteran\u2019s payment, Non-cash business benefits not exceeding $300, Income and gains from eligible venture capital investments are comes under the 2nd class of exempt income. 3rd class of exempt income \u2013 Under s 11-20 ITAA97 Allowances received by members of the defense force are comes under the 3rd class of exempt income. (Barkoczy, 2017)Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 317-319). South Melbourne, Vic: Oxford University Press. (2017). 9th edition. Oxford University Press. Australia. 317-319. https://www.oxforduniversitypress.com.au/products/9780198786450/Foundations-of-Taxation-Law/Stephen-Barkoczy/9780198786450  (8th edition) 9780198786450 (8th edition)https://www.oxforduniversitypress.com.au/products/9780198786450/Foundations-of-Taxation-Law/Stephen-Barkoczy/9780198786450  (8th edition) 9780198786450 (8th edition)https://www.oxforduniversitypress.com.au/products/9780198786450/Foundations-of-Taxation-Law/Stephen-Barkoczy/9780198786450  (8th edition) 9780198786450",
+        "metrics": {
+            "nli": 0.031064173206686974,
+            "verifier": 4.17174536,
+            "acr": 1.0,
+            "bleu": 0.3581263390152567
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bfca13abfc: available on request, see README]",
+        "reference": "[PeerWise text 1b64a1d1d3: available on request, see README]",
+        "best_explanation": "No GST charged on the value in respect of GST free supplies. GST free supplies are listed in Div. 38.  Irrelevant of the value of the GST free supplies, no GST is charged. Exempt income is not counted in calculating assesable income, but is taken into account in determining the amount of revenue losses. GST free supplies are,FoodHealthEducationExportsWaterSupplier of going concernWater.  Food and ingredients for human consumption is GST free, unless an exception applies. Exceptions include:Food for consumption on the premises;Hot takeaway food;Ice-cream food;Confectionary.  References is taken from the book Foundations of Taxation law, 9th edition by Stephen Barkoczy, 2017, Oxford University Press Australia and New Zealand. Page number 149 and 150. Chapter 7 Goods and services Tax                              Topic 15 GST free supplies. (Barkoczy, 2017)Barkoczy, S. Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page Number: 149 and 150. Chapter 7 Goods and Services Tax                                    Topic 15 GST free supplies. (Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page Number: 149 and 150. Chapter 7 Goods and Services Tax                                    Topic 15 GST free supplies. (Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page Number: 149 and 150. Chapter 7 Goods and Services Tax                                    Topic 15 GST free supplies. (Barkoczy, 2017)Barkoczy, S. Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page Number: 149 and",
+        "metrics": {
+            "nli": 0.8775390386581421,
+            "verifier": 4.21442736,
+            "acr": 1.0,
+            "bleu": 0.19435240677017487
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text dd64849249: available on request, see README]",
+        "reference": "[PeerWise text 70f78ee109: available on request, see README]",
+        "best_explanation": "The land tax is levied by all the states and by the Australian Capital Territory except for the Northern Territory.  The land tax legislation is contained in the respective state and territory payroll tax legislation. The land tax legislation varies considerably between the states and territories. The land tax is levied on all states and by the Australian Capital Territory except for the Northern Territory. The land tax legislation is contained in the respective state and territory payroll tax legislation. The land tax legislation varies considerably between the states and territories. The land tax is levied on all states and by the Australian Capital Territory except for the Northern Territory. The land tax legislation is contained in the respective state and territory payroll tax legislation. The land tax legislation varies considerably between the states and territories. The land tax is levied by all the states and by the Australian Capital Territory except for the Northern Territory. The land tax legislation is contained in the respective state and territory payroll tax legislation. The land tax legislation varies considerably between the states and territories. The land tax is levied by all the states and by the Australian Capital Territory except for the Northern Territory. The land tax legislation is contained in the respective state and territory payroll tax legislation. The land tax legislation varies considerably between the states and territories. (Barkoczy, 2017, p 438) Topic 1 (Chapter 11)Introduction and overview of the tax system in Australia.Reference:Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 1, Taxation formula. slide no 17. https://interact2.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset.  (Barkoczy, 2017, p 438) Topic 1 (Chapter 11)Introduction and overview of the tax system in Australia.Reference:Barkoczy, S. Foundations of Taxation Law 2017",
+        "metrics": {
+            "nli": 0.8462186455726624,
+            "verifier": 4.27177441,
+            "acr": 1.0,
+            "bleu": 0.09591685167541814
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2d4558814e: available on request, see README]",
+        "reference": "[PeerWise text 57b820f006: available on request, see README]",
+        "best_explanation": "an extraordinary or isolated transaction to satisfy the first strand of Myer requires:there was a business operation or commercial transactionthere was a profit making intention upon entering the transactionthe profit was made by the means of consistent with the original intention  reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 412, topic 17 capital gain tax paragraph 9.30 and 9.31 Myer.  only 1 and 3 are necessary for an isolated transaction to satisfy the first strand of Myer. for the second strand of Myer we need to show that the gain was not of an income nature. for this we need to show that it was not a regular or recurrent transaction, it was an extraordinary or isolated transaction and it was entered with a profit making intention.  topic 17 capital gain tax page 412-414  foundation of taxation law, 9th edition, 2017, Stephen Barkoczy.  reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 412, topic 17 capital gain tax paragraph 9.30 and 9.31 Myer.  only 1 and 3 are necessary for an isolated transaction to satisfy the first strand of Myer. for the second strand of Myer we need to show that the gain was not of an income nature. for this we need to show that it was not a regular or recurrent transaction, it was an extraordinary or isolated transaction and it was entered with a profit making intention.  topic 17 capital gain tax page 412-414  foundation of taxation law, 9th edition, 2017, Stephen Barkoczy.  reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 412, topic 17 capital gain tax paragraph 9.30 and 9.31 Myer.  only 1 and 3 are necessary for an isolated transaction to satisfy the first strand of Myer. for the second strand of Myer we need to show that the gain was not of an income nature. for this we need to show that it was not a regular or recurrent transaction, it",
+        "metrics": {
+            "nli": 0.975084125995636,
+            "verifier": 4.29144291,
+            "acr": 0.0,
+            "bleu": 0.10063495904906634
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b6bb5c68a6: available on request, see README]",
+        "reference": "[PeerWise text f53a40a4ba: available on request, see README]",
+        "best_explanation": "The courts have adopted a number of approaches to determine whether a loss or outgoing is incurred in the course of gaining or producing assessable income. Which of following is not a test of Judicial -positive limbs of s 8-1Answer is C - Capital in nature test is not a test of Judicial -positive limbs of s 8-1. It is a test of the statutory negative limbs of s 8-1. Reference is taken from the book Foundations of taxation law, 9th edition, By Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number: 343. Chapter 11: Specific Deduction                      Topic 10 - General deduction                     Loss or outgoing incurred in gaining or producing assessable income   Answer is C - Capital in nature test is not a test of Judicial -positive limbs of s 8-1. It is a test of the statutory negative limbs of s 8-1. Reference is taken from the book Foundations of taxation law, 9th edition, By Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number: 343. Chapter 11: Specific Deduction                      Topic 10 - General deduction                     Loss or outgoing incurred in gaining or producing assessable income   Answer is C - Capital in nature test is not a test of Judicial -positive limbs of s 8-1. It is a test of the statutory negative limbs of s 8-1. Reference is taken from the book Foundations of taxation law, 9th edition, By Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number: 343. Chapter 11: Specific Deduction                      Topic 10 - General deduction                     Loss or outgoing incurred in gaining or producing assessable income   Answer is C - Capital in nature test is not a test of Judicial -positive limbs of s 8-1. It is a test of the statutory negative limbs of s 8-1. Reference is taken from the book Foundations of taxation law, 9th edition, By Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number",
+        "metrics": {
+            "nli": 0.028401976451277733,
+            "verifier": 4.15827742,
+            "acr": 1.0,
+            "bleu": 0.14336224269053932
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 50fe7e261f: available on request, see README]",
+        "reference": "[PeerWise text f8ee2f40b4: available on request, see README]",
+        "best_explanation": "All the income from the allowance received by the members of the defence force is exempt income and the rest of the options are the second class exempt income.  Chapter 12 - exempt income and non-assessable non-exempt income page 12.2 from the Foundations of taxation law 9th edition 2017, Stephen Barkoczy.  9th edition, 2017  Chapter 12 page 12.2 Foundations of Taxation  Law  Stephen Barkoczy 9th edition, 2017  Oxford University Press Australia and New Zealand  Page 12.2  12.1 Classes of exempt income There are two classes of exempt income: First class Second class 12.2 Examples of first class exempt income are: Charitable institutions Religious institutions Scientific institutions Public educational institutions Employee and employer associations Registered clubs Community service associations  Examples of second class exempt income are: Municipal corporations and local governing bodies Public hospitals Animal racing, Sports, musical and art societies and clubs Chapter 12 - exempt income and non-assessable non-exempt income page 12.2 from the Foundations of taxation law 9th edition 2017, Stephen Barkoczy.  9th edition, 2017  Chapter 12 page 12.2 Foundations of Taxation  Law  Stephen Barkoczy 9th edition, 2017  Oxford University Press Australia and New Zealand  Page 12.2  12.1 Classes of exempt income There are two classes of exempt income: First class Second class 12.2 Examples of first class exempt income are: Charitable institutions Religious institutions Scientific institutions Public educational institutions Employee and employer associations Registered clubs Community service associations  Examples of second class exempt income are: Municipal corporations and local governing bodies Public hospitals Animal racing, Sports, musical and art societies and clubs Chapter 12 - exempt income and non-assessable non-exempt income page 12.2 from the Foundations of taxation law 9th edition 2017, Stephen Barkoczy.  9th edition, 2017  Chapter 12 page 12",
+        "metrics": {
+            "nli": 0.7034984827041626,
+            "verifier": 4.21279154,
+            "acr": 1.0,
+            "bleu": 0.19777915765891496
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 8efe34af5c: available on request, see README]",
+        "reference": "[PeerWise text ac8d1c96ea: available on request, see README]",
+        "best_explanation": "Calculation of tax payer's income tax liability for the financial year is based on the formula in s 4-10 ITAA97. Refer to Topic 2. (Taxation formula)INCOME TAX PAYABLE = (Taxable income X Rate) - Tax offsets Refer to the lecture slide number 18. Taxable income = Assessable income - Deductions (refer to the slide number 17)Rate = 0 X 0 = 0 (refer to the slide number 20)Tax offsets = 0 X 0 = 0 (refer to the slide number 21)Therefore, INCOME TAX PAYABLE = (0 X 0) - 0 = 0Amendment: Tax payer's income tax liability for the financial year is based on the formula in s 4-10 ITAA97. Refer to Topic 2. (Taxation formula)INCOME TAX PAYABLE = (Taxable income X Rate) - Tax offsets Refer to the lecture slide number 18. Taxable income = Assessable income - Deductions (refer to the slide number 17)Rate = 0 X 0 = 0 (refer to the slide number 20)Tax offsets = 0 X 0 = 0 (refer to the slide number 21)Therefore, INCOME TAX PAYABLE = (0 X 0) - 0 = 0Amendment: Tax payer's income tax liability for the financial year is based on the formula in s 4-10 ITAA97. Refer to Topic 2. (Taxation formula)INCOME TAX PAYABLE = (Taxable income X Rate) - Tax offsets Refer to the lecture slide number 18. Taxable income = Assessable income - Deductions (refer to the slide number 17)Rate = 0 X 0 = 0 (refer to the slide number 20)Tax offsets = 0 X 0 = 0 (refer to the slide number 21)Therefore, INCOME TAX PAYABLE = (0 X 0) - 0 = 0Amendment: Tax p",
+        "metrics": {
+            "nli": 0.9641093015670776,
+            "verifier": 4.06421319,
+            "acr": 1.0,
+            "bleu": 0.1289083871431243
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6e831e1f8e: available on request, see README]",
+        "reference": "[PeerWise text ab42bc73ed: available on request, see README]",
+        "best_explanation": "The basic approach of interpreting legislation according to their natural and ordinary meaning is known as The golden rule. The literal rule, The mischief rule, The natural rule, The common rule are the approaches to interpret legislation. Reference is taken from the book Foundations of Taxation law, 9th edition, By Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number: 43. Chapter 2. Interpreting Legislation. 2.1 The Meaning of Legislation. 2.1.1 The Golden Rule. 2.1.2 The Literal Rule. 2.1.3 The Mischief Rule. 2.1.4 The Natural Rule. 2.1.5 The Common Rule. (Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law, 9th edition, Oxford University Press Australia and New Zealand, 2017. Page number: 43. Chapter 2. Interpreting Legislation. 2.1 The Meaning of Legislation. 2.1.1 The Golden Rule. 2.1.2 The Literal Rule. 2.1.3 The Mischief Rule. 2.1.4 The Natural Rule. 2.1.5 The Common Rule. (Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law, 9th edition, Oxford University Press Australia and New Zealand, 2017. Page number: 43. Chapter 2. Interpreting Legislation. 2.1 The Meaning of Legislation. 2.1.1 The Golden Rule. 2.1.2 The Literal Rule. 2.1.3 The Mischief Rule. 2.1.4 The Natural Rule. 2.1.5 The Common Rule. (Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law, 9th edition, Oxford University Press Australia and New Zealand, 2017. Page number: 43. Chapter 2. Interpreting Legislation. 2.1 The Meaning of Legislation. 2.1.1 The Golden Rule. 2.1.2 The Literal Rule. 2",
+        "metrics": {
+            "nli": 0.9745017886161804,
+            "verifier": 3.75827944,
+            "acr": 1.0,
+            "bleu": 0.02662078672492925
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 61d923765f: available on request, see README]",
+        "reference": "[PeerWise text befe4bb3b0: available on request, see README]",
+        "best_explanation": "Environment taxes, which includes taxes on carbon emissions.  Indirect taxes, which includes GST.  Local taxes, such as payroll tax and land tax.  Property taxes, such as stamp duty and land tax.  Employment taxes, such as payroll tax. Reference: Lecture slides, Topic 2.   Taxation formula:Refer to Topic 2.  Formula of taxation consists of five parts: 1. Commonwealth taxes2. State taxes3. Employment taxes4. Local taxes5. Environment taxes. Further, indirect taxes are included in the calculation of the formula. Indirect taxes are taxes that are passed on till the last stage wherein it is the customer of the goods and services who bears the tax. For example, GST. In the formula of taxation, the revenue is divided between commonwealth and state governments. The revenue consists of the taxes that are collected from the customers. The taxes that are imposed on the companies are collected by the government from the customers. The taxes that are imposed on the goods and services are included in the indirect taxes. Reference: Topic 2.  Formula of taxation.pptx.   Tax formula. (2017). In Barkoczy, S. (Ed.), Foundations of Taxation Law (p. 45). Australia: Oxford.  Taxation formula. (2017). In Barkoczy, S. (Ed.), Foundations of Taxation Law (p. 45). Australia: Oxford.  Taxation formula. (2017). In Barkoczy, S. (Ed.), Foundations of Taxation Law (p. 45). Australia: Oxford.  Taxation formula. (2017). In Barkoczy, S. (Ed.), Foundations of Taxation Law (p. 45). Australia: Oxford.  Taxation formula. (2017). In Barkoczy, S. (Ed.), Foundations of Taxation Law (p. 45). Australia: Oxford.  Taxation formula. (2017). In Barkoczy, S. (Ed.), Foundations of Taxation Law (p. 45). Australia: Oxford.  Taxation formula. (2017",
+        "metrics": {
+            "nli": 0.854992687702179,
+            "verifier": 4.2143154,
+            "acr": 1.0,
+            "bleu": 0.0029783018158334087
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9a94706491: available on request, see README]",
+        "reference": "[PeerWise text 9ca2884268: available on request, see README]",
+        "best_explanation": "The Capital expenditure deduction is not available to the extent that the expenditure falls within any of the specific exclusion.  Its form part of the cost of land. It is not deductible under a provision in the legislation for a reason other than it being of a capital nature. It forms part of the cost of depreciating Asset held by the taxpayer. Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 444, Capital write-offs and allowances.  Chapter 17.Topic 11.   Answer: d All of the above.  Barkoczy, S. (2017). Foundation of taxation law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page 444, Capital write-offs and allowances. Chapter 17.Topic 11.   Reference: Barkoczy, S. (2017). Foundation of taxation law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page 444, Capital write-offs and allowances. Chapter 17.Topic 11.   Answer: d All of the above.   Barkoczy, S. (2017). Foundation of taxation law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page 444, Capital write-offs and allowances. Chapter 17.Topic 11.   Reference: Barkoczy, S. (2017). Foundation of taxation law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page 444, Capital write-offs and allowances. Chapter 17.Topic 11.   Answer: d All of the above.   Barkoczy, S. (2017). Foundation of taxation law, 9th edition, 2017, Oxford University Press Australia and New Zealand. Page 444, Capital write-offs and allowances. Chapter 17.Topic 11.   Reference: Barkoczy, S. (2017). Foundation of taxation law, 9th edition, 2",
+        "metrics": {
+            "nli": 0.9439229965209961,
+            "verifier": 4.27177421,
+            "acr": 1.0,
+            "bleu": 0.2559483250940195
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 09950291f6: available on request, see README]",
+        "reference": "[PeerWise text 35a9d9138e: available on request, see README]",
+        "best_explanation": "Brent v FC of T 71 ATC 4195 case illustrates that rewards received for services rendered are an income nature and falls under income from personal exertion. The answer is B. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 269, Chapter 11.   Chapter 11: Income from personal exertion (Page 269)In this chapter the courts have looked at the income from personal exertion to include remuneration from employment and rewards received for services rendered. In the case of Brent v FC of T 71 ATC 4195 it was held that a person who gave a guarantee for a loan to a company of which he was a director and shareholder, and received a commission in respect of the loan, was not assessable on the commission under an income tax legislation. The High Court held that the payment was not income but a capital gain. The commission was received by virtue of his position as a director and shareholder and not by way of personal exertion. The fact that he had given a personal guarantee for the loan was immaterial. The answer is B. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 269, Chapter 11.   Chapter 11: Income from personal exertion (Page 269)In this chapter the courts have looked at the income from personal exertion to include remuneration from employment and rewards received for services rendered. In the case of Brent v FC of T 71 ATC 4195 it was held that a person who gave a guarantee for a loan to a company of which he was a director and shareholder, and received a commission in respect of the loan, was not assessable on the commission under an income tax legislation. The High Court held that the payment was not income but a capital gain. The commission was received by virtue of his position as a director and shareholder and not by way of personal exertion. The fact that he had given a personal guarantee for the loan was immaterial. (Page 269) Chapter 11: Income from personal",
+        "metrics": {
+            "nli": 0.019081393256783485,
+            "verifier": 4.11421294,
+            "acr": 1.0,
+            "bleu": 0.08353679229725641
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bb0300605e: available on request, see README]",
+        "reference": "[PeerWise text a11a854abc: available on request, see README]",
+        "best_explanation": "Proportional Tax: Also known as a flat tax, is a tax that is imposed at the same rate on all taxpayers. In Australia GST is levied at a flat rate of 10% which is a proportional tax.Indirect Tax: is a tax that is passed on till the last stage wherein it is the customer of the goods and services who bears the tax. In Australia GST is passed on till the last stage wherein it is the customer of the goods and services who bears the tax.Consumption Tax: is a tax on the consumption of goods and services in Australia. This tax is passed on till the last stage wherein it is the customer of the goods and services who bears the tax.Employment Tax: is a tax on the employment in Australia. This tax is levied on the employer and not the employee. A,B,C are the correct option.  Topic 15 - Chapter 7 Australian Taxes - 7.4 Proportional Tax, Indirect Tax, Consumption Tax, Employment Tax.  Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 15.1 - 15.4.  Chapter 7 Australian Taxes. 7.4 Proportional Tax, Indirect Tax, Consumption Tax, Employment Tax. 7.4.1 Proportional Tax - A tax that is imposed at the same rate on all taxpayers. In Australia GST is levied at a flat rate of 10% which is a proportional tax. 7.4.2 Indirect Tax - is a tax that is passed on till the last stage wherein it is the customer of the goods and services who bears the tax. In Australia GST is passed on till the last stage wherein it is the customer of the goods and services who bears the tax. 7.4.3 Consumption Tax - is a tax on the consumption of goods and services in Australia. This tax is passed on till the last stage wherein it is the customer of the goods and services who bears the tax. 7.4.4 Employment Tax - is a tax on the employment in Australia. This tax is levied on the employer and not the employee.  Chapter 7 Australian Taxes - 7.4 Pro",
+        "metrics": {
+            "nli": 0.4362754821777344,
+            "verifier": 4.27364273,
+            "acr": 0.0,
+            "bleu": 0.15500925351925438
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 34de3d96af: available on request, see README]",
+        "reference": "[PeerWise text 48d1da6853: available on request, see README]",
+        "best_explanation": "A range of benefits are taxable fringe benefits. Some of the taxable fringe benefits are as follows:De minimis benefit: A de minimis fringe benefit is a fringe benefit that has a taxable value of less than $300. Only one de minimis benefit is exempt from FBT each year, regardless of the number of employees. This exemption applies to any fringe benefit that satisfies the de minimis test. The test is satisfied if the taxable value of the fringe benefit is less than 2% of the total gross wages paid by the employer to all its employees in the year of tax. The de minimis benefit is also subject to a limit of once per employee each year.Benefits that are given to supervisory employees: A fringe benefit is not an exempt benefit if it is provided to a supervisor (as defined in s 136(1)) unless the benefit is also provided to a non-supervisory employee.Benefits provided to rank and file employees: A fringe benefit is not an exempt benefit if it is provided to a rank and file employee (as defined in s 136(1)) unless the benefit is also provided to a non-rank and file employee.Benefits given in the form of insurance or retirement benefits plan: These benefits are taxable fringe benefits. However, they are exempt benefits if they are provided by a person who provides insurance or a retirement benefits plan to the public.Benefits given to support employees education: These benefits are taxable fringe benefits unless the employee is on a study break. In this case, the benefit is not taxable while the employee is on a study break. Reference:Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 520-553). South Melbourne, Vic: Oxford University Press.CSU LAW505 (2017). Fringe Benefit Tax. Retrieved from https://interact2.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset. \u00a92017, Charles Sturt University. All rights reserved.   Exempt benefits are not",
+        "metrics": {
+            "nli": 0.006768334191292524,
+            "verifier": 4.21744174,
+            "acr": 1.0,
+            "bleu": 0.0875089531115141
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9c92597422: available on request, see README]",
+        "reference": "[PeerWise text 4ab657d1bf: available on request, see README]",
+        "best_explanation": "A taxi driver is allowed to deduct an expense under s 8-1 ITAA97 if it is a 'loss or outgoing' and is incurred in gaining or producing assessable income. The best example for an expense which can be allowed to deductible from assessable income of Taxi driver is Purchase of a navigation unit to help in finding customers. As per the case law of FC of T v The Myer Emporium Ltd 87 ATC 4362, an expense is not deductible under s 8-1 ITAA97 if it is a capital expense, private in nature or non-business in character. Therefore, the expenses such as Buy air tickets for Perth to meet his friend, Payment of monthly electricity bill, Purchase USD $40,000 shares fro ANZ not be allowed to deductible from assessable income. (Barkoczy, 2017)Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 345-346). Oxford University Press. Australia. (ANZ) (Source: Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 345-346). Oxford University Press. Australia.) (Barkoczy, 2017)Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 345-346). Oxford University Press. Australia. (ANZ) (Source: Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 345-346). Oxford University Press. Australia.) (Barkoczy, 2017)Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 345-346). Oxford University Press. Australia. (ANZ) (Source: Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 345-346). Oxford University Press. Australia.) (Barkoc",
+        "metrics": {
+            "nli": 0.8648350834846497,
+            "verifier": 4.27747142,
+            "acr": 1.0,
+            "bleu": 0.04332510615449779
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 00530872ec: available on request, see README]",
+        "reference": "[PeerWise text 043d24f8c4: available on request, see README]",
+        "best_explanation": "Trading stocks transactions are defined under ordinary income. Answer is B. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 449. Chapter 18 Trading Stock.  \nTopic 13 Statutory income.                                                                         Topic 14 Non-assessable non-exempt income.                                                         Topic 11 Ordinary income.                                                                         Topic 10 Exempt income. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 449. Chapter 18 Trading Stock. Topic 13 Statutory income. Topic 14 Non-assessable non-exempt income. Topic 11 Ordinary income. Topic 10 Exempt income. ordinary income includes income according to ordinary concepts, for example, salary, proceeds from sale of trading stock. Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 449. Chapter 18 Trading Stock. Topic 13 Statutory income. Topic 14 Non-assessable non-exempt income. Topic 11 Ordinary income. Topic 10 Exempt income. Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 449. Chapter 18 Trading Stock. Topic 13 Statutory income. Topic 14 Non-assessable non-exempt income. Topic 11 Ordinary income. Topic 10 Exempt income. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 449. Chapter 18 Trading Stock. Topic 13 Statutory income. Topic 14 Non-assessable non-exempt income. Topic 11 Ordinary income. Topic 10 Exempt income. B",
+        "metrics": {
+            "nli": 0.9089220762252808,
+            "verifier": 4.11864292,
+            "acr": 1.0,
+            "bleu": 0.02743526664112558
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 544fdf351d: available on request, see README]",
+        "reference": "[PeerWise text 386b5ed6c3: available on request, see README]",
+        "best_explanation": "The term 'annuity' is defined in s 27H(4) Income Tax Assessment Act 1936.Page # 306Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 11, Statutory Income. Source: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 11, Statutory Income.  Chapter 11 - Statutory Income. Page # 306.  Refer to textbook page # 306 for more information.  Textbook page # 306.  A.  Section 27H(4) B.  Section 6-5 C.  Section 22A(2) D.  Section 15-2  Answer: A - Section 27H(4)  Chapter 11 - Statutory Income. Page # 306. Refer to textbook page # 306 for more information.Textbook page # 306. A.  Section 27H(4) B.  Section 6-5 C.  Section 22A(2) D.  Section 15-2  Answer: A - Section 27H(4)  Source: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 11, Statutory Income.  Chapter 11 - Statutory Income. Page # 306.  Refer to textbook page # 306 for more information.  Textbook page # 306.  A.  Section 27H(4) B.  Section 6-5 C.  Section 22A(2) D.  Section 15-2  Answer: A - Section 27H(4)  Page # 306. Foundations of Taxation Law 2017,",
+        "metrics": {
+            "nli": 0.9213708639144897,
+            "verifier": 4.21744217,
+            "acr": 1.0,
+            "bleu": 0.06084393340552582
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 531bced630: available on request, see README]",
+        "reference": "[PeerWise text d70cd058d1: available on request, see README]",
+        "best_explanation": "40 and 25 years apply the rates 2.5% and 4% respectively. These rates are applied to the different types of capital works, the rates are used for different durations. The rates are used for the different types of capital works such as buildings, fences, drainage, etc. The rates are used for what period that use the rates of 2.5% and 4%? A. 40 and 25 years B. 30 and 20 years C. 45 and 20 years D. 35 and 20 years The correct answer is A. 40 and 25 years apply the rates 2.5% and 4% respectively. These rates are applied to the different types of capital works, the rates are used for different durations. The rates are used for the different types of capital works such as buildings, fences, drainage, etc. (Barkoczy, 2017, p 381) Topic 12 (Chapter 17) Capital Write offs and Allowances Reference:Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 12, CAPITAL WRITE OFFS AND ALLOWANCES, STRUCTURE OF ITAA 1997, CAPITAL WRITE OFFS, Deductions for capital write offs are not allowed for what periods that use the rates of 2.5% and 4%? A. 40 and 25 yearsB. 30 and 20 yearsC. 45 and 20 yearsD. 35 and 20 years (Barkoczy, 2017, p 381)  (Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 12, CAPITAL WRITE OFFS AND ALLOWANCES, STRUCTURE OF ITAA 1997, CAPITAL WRITE OFFS, Deductions for capital",
+        "metrics": {
+            "nli": 0.0022110259160399437,
+            "verifier": 4.55545454,
+            "acr": 1.0,
+            "bleu": 0.14878883092301215
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c998efafff: available on request, see README]",
+        "reference": "[PeerWise text fae65233e8: available on request, see README]",
+        "best_explanation": "Tax can also be called as tariff. A tariff is a tax imposed on imported or exported goods. In return the government allows the taxpayer to import or export the goods. A tax imposed on a step in the production,manufature, and distribution of goods. Any of the above is considered as tax.  Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 14.1 \u2013 14.2.  Tax is also called: Income, Revenue, CGT. Income tax is the tax on income. Revenue is the tax on the excess of the customs value of the imported goods over the value of the imported goods. CGT is the tax on the supply of goods.Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 14.1 \u2013 14.2.  Tax is also called: Income, Revenue, CGT. Income tax is the tax on income. Revenue is the tax on the excess of the customs value of the imported goods over the value of the imported goods. CGT is the tax on the supply of goods.Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 14.1 \u2013 14.2.  Tax is also called: Income, Revenue, CGT. Income tax is the tax on income. Revenue is the tax on the excess of the customs value of the imported goods over the value of the imported goods. CGT is the tax on the supply of goods.Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 14.1 \u2013 14.2.  Tax is also called: Income, Revenue, CGT. Income tax is the tax on income. Revenue is the tax on the excess of the customs value of the imported goods over the value of the imported goods. CGT is the tax on the supply of goods.Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition),",
+        "metrics": {
+            "nli": 0.970740556716919,
+            "verifier": 4.114,
+            "acr": 1.0,
+            "bleu": 0.04739368531063883
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 639006badc: available on request, see README]",
+        "reference": "[PeerWise text f1e8d6de6d: available on request, see README]",
+        "best_explanation": "Functional improvement: FC of T v Western Suburbs Cinemas Ltd (1952) 86 CLR 102  In this case, the taxpayer claimed a deduction for expenditure incurred in installing new air-conditioning equipment in the cinema. The High Court held that the expenditure was not a capital expenses and allowed the deduction. The court held that the expenditure was incurred in merely making the cinema a more pleasant place in which to watch films and that it was not a restoration of the cinema. The court distinguished between restoration and improvement.  Restoration: Arthur Murray (NSW) Pty Ltd v FC of T (1965) 114 CLR 314  In this case, the taxpayer claimed a deduction for expenditure incurred in replacing timber floor with a durable floor in one of its dance studios. The High Court held that the expenditure was capital expenditure and not allowed for income producing purpose. The court held that the studio was not a \u201crepair\u201d but a \u201creplacement\u201d. The court distinguished between a repair and a replacement.  Repairs: Point v FC of T 71 ATC 4014  In this case, the taxpayer claimed a deduction for expenditure incurred in repairing a damaged roof. The Commissioner allowed the deduction as the expenditure was incurred in making an item functionally better rather than its restoration. The court held that the expenditure was incurred in making the item functionally better rather than its restoration. The court distinguished between restoration and improvement.  Improvement: Henderson v FC of T 70 AT of C 4016  In this case, the taxpayer claimed a deduction for expenditure incurred in levelling a site and laying a foundation for a new building. The High Court held that the expenditure was capital expenditure and not allowed for income producing purpose. The court held that the expenditure was an improvement and not a repair. The court distinguished between a repair and a replacement. (Foundations of Taxation Law, 9th edition, 2017) Chapter 15, pp 424-425 Reference: Barkoczy, S. (20",
+        "metrics": {
+            "nli": 0.895433783531189,
+            "verifier": 4.25471442,
+            "acr": 1.0,
+            "bleu": 0.031063953254365912
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 0bb5bad6c3: available on request, see README]",
+        "reference": "[PeerWise text c98dbf657f: available on request, see README]",
+        "best_explanation": "Regular annuity payments is treated as ordinary income and insurance or indemnity is treated as a statutory income. In addition, selling an interest-bearing security will give you a capital gain which is not related to statutory income. Therefore, only full amount of the regular annuity payments is not related to statutory income. Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 310. Chapter 11 Statutory Income                      Topic 5 Miscellaneous provisions                     Page no. 310.                         A(1) - $50,000                                      B - Regular annuity payments is treated as ordinary incomeC - The proceed of selling an interest-bearing securityD - Amount received by the way of insurance and indemnityE - Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 310. Chapter 11 Statutory Income                      Topic 5 Miscellaneous provisions                     Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 310. Chapter 11 Statutory Income                      Topic 5 Miscellaneous provisions                     A(1) - $50,000                                      B - Regular annuity payments is treated as ordinary incomeC - The proceed of selling an interest-bearing securityD - Amount received by the way of insurance and indemnityE - Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 310. Chapter 11 Statutory Income                      Topic 5 Miscellaneous provisions                     Reference: Barkoczy, S. (2017). Foundation of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 310. Chapter 11 Statutory Income                      Topic 5 Miscellaneous provisions                     A(1) - $50,000                                      B - Regular annuity payments is treated",
+        "metrics": {
+            "nli": 0.18154600262641907,
+            "verifier": 4.18217412,
+            "acr": 1.0,
+            "bleu": 0.09534212905045429
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e3c0e36c0d: available on request, see README]",
+        "reference": "[PeerWise text 956a92611e: available on request, see README]",
+        "best_explanation": "A tax payers will not be able to deduct a debt which is written off in that particular income year if it was not included in the taxpayer's assessable income for the income year or an earlier income year. (Barkoczy, 2017, p453)  Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia, Oxford University Press. (8th edition)  Chapter 14 - Specific Deductions Page 453 Reference:  Bad debt - A bad debt is deductible in year that it is physically written off in the tax payer's accounts.  - A debt has gone bad when it is reasonably regarded as irrecoverable.  - Deductions are not available for debts that have been released, extinguished or compromised.  - It was not included in the taxpayer's assessable income for the income year or an earlier income year.  - A debt has gone bad when it is reasonably regarded as irrecoverable.  - It is in respect of money lent by the tax payer in the ordinary course of a money lending business.  - A debt has gone bad when it is reasonably regarded as irrecoverable.  - Deductions are not available for debts that have been released, extinguished or compromised.  - A bad debt is deductible in year that it is physically written off in the tax payer's accounts.  - It is in respect of money lent by the tax payer in the ordinary course of a money lending business.  - A debt has gone bad when it is reasonably regarded as irrecoverable.  - Deductions are not available for debts that have been released, extinguished or compromised.  - It was not included in the taxpayer's assessable income for the income year or an earlier income year.  - A bad debt is deductible in year that it is physically written off in the tax payer's accounts.  - A debt has gone bad when it is reasonably regarded as irrecoverable.  - Deductions are not available for debts that have been released, extinguished or compromised.  - A bad debt is ded",
+        "metrics": {
+            "nli": 0.48780709505081177,
+            "verifier": 4.27582747,
+            "acr": 1.0,
+            "bleu": 0.29608709629466773
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 66b75f716f: available on request, see README]",
+        "reference": "[PeerWise text 8259bd97a3: available on request, see README]",
+        "best_explanation": "Entities are required to hold tax invoices and adjustments notes at the time they lodge their GST returns for a relevent tax period in order to be able to claim input tax credits and decreasing adjustments for the period (s 29-10(3), s 29-20(3) GSTA).  Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. (Page 157).  Chapter: Goods and Services Tax.  \n\n Topic: Claiming Input Tax Credits and Decreasing Adjustments.  \n\n Note: It is important to keep documents such as tax invoices and adjustment notes for a period of five years in order to facilitate any potential tax audits.  \n\n Source: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. (Page 157).  Chapter: Goods and Services Tax.  \nReference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. (Page 157). Chapter: Goods and Services Tax. <https://www.ato.gov.au/General/GST-audits/Keep-records/>Relates to: Claiming Input Tax Credits and Decreasing Adjustments.  \n\n Tax Invoices and Adjustment Notes.  \nEntities are required to hold tax invoices and adjustments notes at the time they lodge their GST returns for a relevent tax period in order to be able to claim input tax credits and decreasing adjustments for the period (s 29-10(3), s 29-20(3) GSTA).  \nIt is important to note that entities must be able to produce tax invoices and adjustment notes for expenditure on request by the Commissioner.  \nFurther, entities must be able to produce evidence to support a claim for input tax credits or decreasing adjustments.  \nDocumentation should be kept for a period of five years in order to facilitate any potential tax audits.  \nSource: Barkoczy, S. Foundations",
+        "metrics": {
+            "nli": 0.9657225608825684,
+            "verifier": 4.21582742,
+            "acr": 0.0,
+            "bleu": 0.3923900276042851
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6d807e3105: available on request, see README]",
+        "reference": "[PeerWise text c2ea41893f: available on request, see README]",
+        "best_explanation": "GST-free supplies are excluded from the definition of taxable supplies. GST-free supplies are listed in Div 38, for example: FoodHealthEducationExportsWater, sewerage and drainageSupplies of going concernsTransport on international flights and voyages.Source: Topic 15 - Goods and Services Tax (Barkoczy, 2017) Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. pp 148. $29.95. ISBN: 9780190265268. (Chapter 7 - Goods and Services Tax). 15.3 GST-free supplies. Reference: Barkoczy, S. Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. 2017. $29.95. ISBN: 9780190265268. (Chapter 7 - Goods and Services Tax). 15.3 GST-free supplies. Page(s) 148. Source: Lecture Slides of Topic 15 - Goods and Services Tax (Slide 7)  Sources:  Barkoczy, S. Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. 2017. $29.95. ISBN: 9780190265268. (Chapter 7 - Goods and Services Tax). 15.3 GST-free supplies.  Lecture Slides of Topic 15 - Goods and Services Tax (Slide 7)  All of the above are GST free supplies. Reference: All of the above are GST free supplies. (Slide 7 of Topic 15 - Goods and Services Tax)  Source: CSU Lecture Slides - Topic 15 (Slide 7)  Supplies of most services are GST free, unless an exception applies.  Source: Australian Taxation Office - GST Supplies of most services are GST free, unless an exception applies. (ATO) Source: Australian Taxation Office - GST (Last modified:",
+        "metrics": {
+            "nli": 0.7657186388969421,
+            "verifier": 4.27364427,
+            "acr": 1.0,
+            "bleu": 0.0464328228808365
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text fe5774a345: available on request, see README]",
+        "reference": "[PeerWise text d3b919f1f7: available on request, see README]",
+        "best_explanation": "Mr. Chauree is required to show in his assessable income annually the following amount: $20,000 - ($400,000 x 10/24) = $12,500. The formula is based on the following: Deductible amount = A(B-C)                                     DA = the taxpayer's share of the annuity in relation to the year of incomeB = the amount of the undeducted purchase price of the annuityC = the residual capital value in relation to the annuity or nil (where such amount does not exist)D = the relevant number in relation to the annuity (life expectation of the annuity) (Barkoczy, 2017, p 308) Topic 5 (Chapter 11)Statutory IncomeReference:Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 5, ANNUITIES.",
+        "metrics": {
+            "nli": 0.808653712272644,
+            "verifier": 4.77475474,
+            "acr": 0.0,
+            "bleu": 0.44195420831506604
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a57acd97c9: available on request, see README]",
+        "reference": "[PeerWise text 343f9e1004: available on request, see README]",
+        "best_explanation": "If the value of trading stock at the end of the year is higher than at the start of the year, the difference is included in assessable income.If the value of trading stock at the end of the year is lower than at the start of the year, the difference is included in deduction.  From the topic 13 Trading stock. The correct option is A. Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 449. (Topic 13) Trading Stock. Statutory Deduction. 1. The value of trading stock at the end of the year is higher than at the start of the year, the difference is included in assessable income.2. The value of trading stock at the end of the year is lower than at the start of the year, the difference is included in deduction. 3. The taxpayer has a choice to either include the trading stock in assessable income or deduct the trading stock from the cost of the trading stock. Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 449. (Topic 13) Trading Stock. Statutory Deduction. 1. The value of trading stock at the end of the year is higher than at the start of the year, the difference is included in assessable income.2. The value of trading stock at the end of the year is lower than at the start of the year, the difference is included in deduction. 3. The taxpayer has a choice to either include the trading stock in assessable income or deduct the trading stock from the cost of the trading stock. Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 449. (Topic 13) Trading Stock. Statutory Deduction. 1. The value of trading stock at the end of the year is higher than at the start of the year, the difference is included in assessable income.2. The value of trading stock at the end of the year is lower than at the start of the year, the difference is included in deduction",
+        "metrics": {
+            "nli": 0.24824798107147217,
+            "verifier": 4.27174642,
+            "acr": 0.9375,
+            "bleu": 0.25955990573218773
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4d3eeb731d: available on request, see README]",
+        "reference": "[PeerWise text 454950ab13: available on request, see README]",
+        "best_explanation": "Definition of resident s(6(1) ITAA36) Individual para (a) includes all test such as resides test, domicile test, 183-days test, superannuation test, and ordinary concepts.  Therefore answer is A. Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 238, topic 9 Residence and source.        * Resides test: an individual resides in Australia if his or her bona fide home is in Australia.        * Domicile test: broadly, if an individual considers his or her permanent place of abode to be in Australia.        * 183-days test: an individual is a resident of Australia if he or she physically present in Australia for 183 days.        * Superannuation test: ensures that Australian government employees working at Australian posts overseas are treated as Australian residents.        * Ordinary concepts: under this concept an individual is a resident of Australia where his or her spouse is an Australian resident. Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 238, topic 9 Residence and source.  Topic 3  Residence and Source Foundation of Taxation  Law 9th Edition 2017 Stephen Barkoczy Page 238  A,B,C,D,E Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 238, topic 9 Residence and source.  A resides test is one of the test which examines that an individual is a resident of Australia under definition s 6(1) a.  Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 238, topic 9 Residence and source.  Incorporation test and power test are tests that examines that a company is a resident of Australia under definition s 6(1) b and c.  Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 238, topic 9 Residence and source.  Domicile test, 18",
+        "metrics": {
+            "nli": 0.416928231716156,
+            "verifier": 4.18179127,
+            "acr": 1.0,
+            "bleu": 0.1410992678924314
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text eacddb8aeb: available on request, see README]",
+        "reference": "[PeerWise text 00f12af51a: available on request, see README]",
+        "best_explanation": "Compensation for substitution of lost salary or wages is an ordinary income under the replacement principle (s 6-5). Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 392, topic 11 - Compensation for personal injuries and losses.  Topic 4 - Ordinary income.   Chapter 9 - Compensation and damages.  Note: The textbook is published by Oxford University Press Australia and New Zealand.  The publisher is not related to this course.  The textbook is available in the library of CSU interact.  The page number is not the exact page number of the textbook.  The access date is 16/09/2016.  The source is from the textbook foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 392, topic 11 - Compensation for personal injuries and losses.  Topic 4 - Ordinary income.   Chapter 9 - Compensation and damages.  Note: The textbook is published by Oxford University Press Australia and New Zealand.  The publisher is not related to this course.  The textbook is available in the library of CSU interact.  The page number is not the exact page number of the textbook.  The access date is 16/09/2016.  The source is from the textbook foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 392, topic 11 - Compensation for personal injuries and losses.  Topic 4 - Ordinary income.   Chapter 9 - Compensation and damages.  Note: The textbook is published by Oxford University Press Australia and New Zealand.  The publisher is not related to this course.  The textbook is available in the library of CSU interact.  The page number is not the exact page number of the textbook.  The access date is 16/09/2016.  The source is from the textbook foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 392, topic 11 - Compensation for personal",
+        "metrics": {
+            "nli": 0.9373800754547119,
+            "verifier": 4.18296942,
+            "acr": 1.0,
+            "bleu": 0.06985792403818
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 460e9eb598: available on request, see README]",
+        "reference": "[PeerWise text dde33ab3c4: available on request, see README]",
+        "best_explanation": "The main reason to rewrite Tax law Improvement project ITAA36 is To make ITAA36 Simpler. because it was too complex to understand and use. so the government decided to simplify it.  Chapter 1 - Introduction - Page 1.2 - Tax law improvement project ITAA36.Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LAW505 MODULE, TOPIC 1, Core structure of ITAA36 and ITAA97. (Slide 1.2)CSU LA",
+        "metrics": {
+            "nli": 0.9705933332443237,
+            "verifier": 4.18277748,
+            "acr": 1.0,
+            "bleu": 0.07400335902167954
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6aea678c42: available on request, see README]",
+        "reference": "[PeerWise text 2a9f7f00f5: available on request, see README]",
+        "best_explanation": "Answer is E because this is the amount of any superannuation benefit eligible for tax offset which is not considered for Medical Levy surcharge.Reference is taken from the book Foundations of Taxation Law, 9th edition by Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number 319. Chapter 12: Income for Medical Levy Surcharge                                                                                              Topic 10. General Deduction.                                                                                              Sub topic: Income for Medical Levy Surcharge.                                                                                              Ordinary Income.                                                                                              Answer is E because this is the amount of any superannuation benefit eligible for tax offset which is not considered for Medical Levy surcharge. Reference is taken from the book Foundations of Taxation Law, 9th edition by Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number 319. Chapter 12: Income for Medical Levy Surcharge                                                                                              Topic 10. General Deduction.                                                                                              Sub topic: Income for Medical Levy Surcharge.                                                                                              Ordinary Income.                                                                                              Answer is E because this is the amount of any superannuation benefit eligible for tax offset which is not considered for Medical Levy surcharge. Reference is taken from the book Foundations of Taxation Law, 9th edition by Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number 319. Chapter 12: Income for Medical Levy Surcharge                                                                                              Topic 10. General Deduction.                                                                                              Sub topic: Income for Medical Levy Surcharge.                                                                                              Ordinary Income.                                                                                              Answer is E because this is the amount of any superannuation benefit eligible for tax offset which is not considered for Medical Levy surcharge. Reference is taken from the book Foundations of Taxation Law, 9th edition by Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number 319. Chapter 12: Income for Medical Levy Surcharge",
+        "metrics": {
+            "nli": 0.9261409640312195,
+            "verifier": 4.06774711,
+            "acr": 1.0,
+            "bleu": 0.06527259118035897
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 30f5a68539: available on request, see README]",
+        "reference": "[PeerWise text 8f9d1a7bf1: available on request, see README]",
+        "best_explanation": "Unlike cash income, capital gains are not generally taxed until they are realized, that is, until a taxpayer disposes of the capital asset that has produced the gain. Capital gains can be either short-term or long-term.  Capital gains are computed by comparing the sale price of the capital asset with its cost. The gain is the difference between the two amounts. Capital losses can be used to offset capital gains. If the capital loss is more than the capital gain, the excess can be applied against other capital gains or against the net capital loss of the previous year. If the capital loss is a short-term capital loss, it can be applied only against a long-term capital gain.  In the given case, John made 30000$ capital gain on the sale of shares and 8000$ capital gain on the sale of units. He also made a 10000$ capital loss on the sale of his land but this loss is not able to apply against these capital gains because these gains are not capital losses. So, the net capital gain that must be included in John's assessable income is 0$. But, the net capital loss from previous year is 6000$ and this can be applied against these capital gains. So, the net capital gain that must be included in John's assessable income is 20000$ and it can be calculated as 30000$ capital gain - 6000$ net capital loss.  Refer to Topic 6 (Capital gains tax) of lecture slides.  Barkoczy, S. Foundations of taxation law 2016 (8th edition), CCH Australia (pp 440-442)  Barkoczy, S. Foundations of taxation law 2016 (8th edition), CCH Australia (pp 464-466)  Barkoczy, S. Foundations of taxation law 2016 (8th edition), CCH Australia (pp 488-489)  Barkoczy, S. Foundations of taxation law 2016 (8th edition), CCH Australia (pp 493-495)  Barkoczy, S. Foundations of taxation law",
+        "metrics": {
+            "nli": 0.027879726141691208,
+            "verifier": 4.64617464,
+            "acr": 0.0,
+            "bleu": 0.06818947291031056
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2a47b81103: available on request, see README]",
+        "reference": "[PeerWise text f240415d44: available on request, see README]",
+        "best_explanation": "According to the section 23L(1A) ITAA 1936, fringe benefits are treated as none assessable non exempt income for tax imputation purpose. Hence the answer is C. Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. (Page316) (Topic 20)Chapter 11 Ordinary Income and Tax Formulae.CSU LAW 505 MODULE.(2019).CSU INTEGRATED LEARNING SYSTEM. 21 June 2019.  Available from: <https://interact2.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset>  [Source of Taxation Law]  [CSU LAW 505 MODULE]  [CSU INTEGRATED LEARNING SYSTEM]  [Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. (Page316) (Topic 20)Chapter 11 Ordinary Income and Tax Formulae. ]  [ITAA 1936]  [ITAA 1997]  [Fringe Benefits]  [Tax Imputation]  [NANE (NONE ASSESSABLE NON EXEMPT INCOME)]  [S 23L(1A) ITAA 1936]  [S 23L(1A) ITAA 1936]  [S 23L(1A) ITAA 1936]  [S 23L(1A) ITAA 1936]  [S 23L(1A) ITAA 1936]  [S 23L(1A) ITAA 1936]  [S 23L(1A) ITAA 1936]  [S 23L(1",
+        "metrics": {
+            "nli": 0.9045591354370117,
+            "verifier": 4.18279181,
+            "acr": 1.0,
+            "bleu": 0.006663041178525284
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9f6f302412: available on request, see README]",
+        "reference": "[PeerWise text 8419f5e051: available on request, see README]",
+        "best_explanation": "Ordinary income does not include receipts that are not cash or convertible to cash (s 7-1).  The two views of business activities are categorized into broad and narrow view.  Lack of profit making intention does not preclude there being a business.  There is no exact formula to distinct between a business and a hobby to determine whether the tax payer is carrying on a business.  A receipt from normal business proceeds constitutes ordinary income (s 6-5).  My question is based on the topic 4&5 of income from business and the two views of business activities.  Reference: Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 265-301). South Melbourne, Vic: Oxford University Press.   Chapter: Ordinary income. Page no. 272.   Explanation: The correct answer for B is Ordinary income does not include receipts that are not cash or convertible to cash (s 7-1).  The two views of business activities are categorized into broad and narrow view.  Lack of profit making intention does not preclude there being a business.  There is no exact formula to distinct between a business and a hobby to determine whether the tax payer is carrying on a business.  A receipt from normal business proceeds constitutes ordinary income (s 6-5).  Reference: Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 265-301). South Melbourne, Vic: Oxford University Press.   Chapter: Ordinary income. Page no. 272.  Topic: 4&5 of income from business and the two views of business activities.  Acknowledged: 16th February, 2022.  Reference: Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 265-301). South Melbourne, Vic: Oxford University Press.   Chapter: Ordinary income. Page no. 272.  Explanation: The two views of business activities are categorized into broad and narrow view.  Lack of profit making intention does not preclude there being a business.",
+        "metrics": {
+            "nli": 0.9374837875366211,
+            "verifier": 4.11744129,
+            "acr": 1.0,
+            "bleu": 0.04597452627558879
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text acf42b20ba: available on request, see README]",
+        "reference": "[PeerWise text c7d96afe4b: available on request, see README]",
+        "best_explanation": "GST free supplies is the negative elements of the taxable supply.  All other are the positive elements of the taxable supply.  (Barkoczy, 2017, p 150) (Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia) (Oxford University Press)   Chapter 7 Goods and Services Tax Reference:Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia) (Oxford University Press)   Chapter 7 Goods and Services Tax  Page no. 150 -151   Supply is the foundation of the GST system.  A supply is 'taxable' if it contains 'taxable elements'.  A supply is 'non- taxable' if it contains 'non-taxable elements'.  GST free supplies is the negative elements of the taxable supply.  All other are the positive elements of the taxable supply.   (Barkoczy, 2017, p 150)  (Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia) (Oxford University Press)   Chapter 7 Goods and Services Tax Reference:Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia) (Oxford University Press)   Chapter 7 Goods and Services Tax  Page no. 150 -151   Supply is the foundation of the GST system.  A supply is 'taxable' if it contains 'taxable elements'.  A supply is 'non- taxable' if it contains 'non-taxable elements'.  GST free supplies is the negative elements of the taxable supply.  All other are the positive elements of the taxable supply.   (Barkoczy, 2017, p 150)  (Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia) (Oxford University Press)   Chapter 7 Goods and Services Tax Reference:Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Australia) (Oxford University Press)   Chapter 7",
+        "metrics": {
+            "nli": 0.020877204835414886,
+            "verifier": 4.64277421,
+            "acr": 1.0,
+            "bleu": 0.13749899842751398
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 457af5d34a: available on request, see README]",
+        "reference": "[PeerWise text 8935f9f2c2: available on request, see README]",
+        "best_explanation": "Division 25 ITAA97 contains following as specific deduction except * Borrowing expenses * Bad debts * Losses caused by theft * Repairs Gifts to political parties is specific deduction under s 25-25 ITAA97. Reference: Barkoczy, S. (2017). Foundations of Taxation Law. Oxford University Press: Australia. Page No: 380. Chapter 11 Specific Deductions.Topic 10. Page No: 317. General Deductions. and Page No: 380. Specific Deductions.   # 4.10 Specific deductions. * Specific deductions are deductions that fall outside the general deduction provision in s 8-1 ITAA97. * They are contained in Div 25 ITAA97. * Examples of specific deductions include: - Borrowing expenses (s 25-25) - Bad debts (s 25-35) - Losses caused by theft (s 25-40) - Repairs (s 25-10) and Gifts to political parties (s 25-25) Reference: Barkoczy, S. (2017). Foundations of Taxation Law. Oxford University Press: Australia. Page No: 380. Chapter 11 Specific Deductions.Topic 10. Page No: 317. General Deductions. and Page No: 380. Specific Deductions.   # 4.10 Specific deductions. * Specific deductions are deductions that fall outside the general deduction provision in s 8-1 ITAA97. * They are contained in Div 25 ITAA97. * Examples of specific deductions include: - Borrowing expenses (s 25-25) - Bad debts (s 25-35) - Losses caused by theft (s 25-40) - Repairs (s 25-10) and Gifts to political parties (s 25-25) and (Barkoczy, 2017, p 380) (Barkoczy, 20",
+        "metrics": {
+            "nli": 0.9830945134162903,
+            "verifier": 4.58277442,
+            "acr": 1.0,
+            "bleu": 0.08247317893723516
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 5128d91340: available on request, see README]",
+        "reference": "[PeerWise text 95f467f43f: available on request, see README]",
+        "best_explanation": "Incorporation test is used to determine an incorporated association's residency status. It is not a test that is used to determine an individual's residency status. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 238, Chapter 9. Residency and source. ISBN: 978-0-19-022475-2. (Barkoczy, 2017) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy, 2017, p238) (Barkoczy, 2017, para 9.3) (Barkoczy",
+        "metrics": {
+            "nli": 0.005338307470083237,
+            "verifier": 4.11774212,
+            "acr": 1.0,
+            "bleu": 0.12318386174043917
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f47b12b6bd: available on request, see README]",
+        "reference": "[PeerWise text fb646dd540: available on request, see README]",
+        "best_explanation": "Housing fringe benefits and single-trip benefit tax are some of the common fringe benefits which are exempt in DIV 13 from the fringe benefit tax.  Reference: Barkoczy, S. (2017). Foundations of tax law Oxford University Press; Australia (page 535).  minor benefits is not a term used in the textbook and it is not clear what it is referring to.  Therefore the answer is D.  Both B and C.  Textbook page number 535.  Chapter 20.  Exempt Benefits and Non-cash Payments.  13. Minor benefits.  This term is not defined in the textbook or in the case law.  It is not clear what is included in this term.  Therefore, it is not included in the list of exempt benefits.   Stephen Barkoczy, Foundation of Taxation Law, 9th edition, 2017, Australia.   Page 535.   Chapter 20.  Exempt Benefits and Non-cash Payments.  13. Minor benefits.   This term is not defined in the textbook or in the case law.  It is not clear what is included in this term.  Therefore, it is not included in the list of exempt benefits.   Stephen Barkoczy, Foundation of Taxation Law, 9th edition, 2017, Australia.   Page 535.   Chapter 20.  Exempt Benefits and Non-cash Payments.  13. Minor benefits.   This term is not defined in the textbook or in the case law.  It is not clear what is included in this term.  Therefore, it is not included in the list of exempt benefits.   Stephen Barkoczy, Foundation of Taxation Law, 9th edition, 2017, Australia.   Page 535.   Chapter 20.  Exempt Benefits and Non-cash Payments.  13. Minor benefits.   This term is not defined in the textbook or in the case law.  It is not clear what is included in this term.  Therefore, it is not included in the list of exempt benefits.   Stephen Barkoczy, Foundation of Taxation Law, 9th",
+        "metrics": {
+            "nli": 0.5379572510719299,
+            "verifier": 4.11421596,
+            "acr": 1.0,
+            "bleu": 0.06931734878055153
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ad69e2a02f: available on request, see README]",
+        "reference": "[PeerWise text ea42aca403: available on request, see README]",
+        "best_explanation": "Effective life of intangible depreciation assets is 8 years. (Barkoczy, 2017, p 434) Barkoczy, S. (2017). Capital write-offs and allowances. Foundations of Taxation Law, 9th ed. Oxford University Press, Australia.  \u200b   Chapter 17 Capital allowance regime \u2013 Page 434   Effective life of intangible depreciation assets is 8 years. (Barkoczy, 2017, p 434) Barkoczy, S. (2017). Capital write-offs and allowances. Foundations of Taxation Law, 9th ed. Oxford University Press, Australia.  \u200b   Chapter 17 Capital allowance regime \u2013 Page 434  Above mentioned effective life is for the innovative patient. (Barkoczy, 2017, p 434) Barkoczy, S. (2017). Capital write-offs and allowances. Foundations of Taxation Law, 9th ed. Oxford University Press, Australia.  \u200b   Chapter 17 Capital allowance regime \u2013 Page 434  Above mentioned effective life is for the innovative patient. (Barkoczy, 2017, p 434) Barkoczy, S. (2017). Capital write-offs and allowances. Foundations of Taxation Law, 9th ed. Oxford University Press, Australia.  \u200b   Chapter 17 Capital allowance regime \u2013 Page 434  Refer to the effective life of intangible depreciation assets. (Barkoczy, 2017, p 434) Barkoczy, S. (2017). Capital write-offs and allowances. Foundations of Taxation Law, 9th ed. Oxford University Press, Australia.  \u200b   Chapter 17 Capital allowance regime \u2013 Page 434  Innovative patient is 8 years. (Barkoczy, 2017, p 434) Barkoczy, S. (2017). Capital write-offs and allowances. Foundations of Taxation Law, 9th ed. Oxford University Press, Australia.",
+        "metrics": {
+            "nli": 0.9670666456222534,
+            "verifier": 4.27747717,
+            "acr": 1.0,
+            "bleu": 0.06388158661861112
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c95b038f3b: available on request, see README]",
+        "reference": "[PeerWise text 11220f4b97: available on request, see README]",
+        "best_explanation": "All are sources of tax law there by answer is none of the above. Reference is taken from Topic 1. Tax law sources.        Legislation         Case law         Practice of tax law by rulings issued by the commissioner of taxation.        ATO issues tax rulings that explain and apply tax laws. ITAA97, Schedule 1, 21-29.Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press. Australia.p 40-41. para 3.2.Chapter 3. Tax Law Sources. 1. Legislation 2. Case Law 3. Practice of tax law by rulings issued by the commissioner of taxation. 4. ATO issues tax rulings that explain and apply tax laws. ITAA97, Schedule 1, 21-29.  Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press. Australia.p 40-41. para 3.2.  Reference is taken from Topic 1. Tax law sources.        Legislation         Case law         Practice of tax law by rulings issued by the commissioner of taxation.        ATO issues tax rulings that explain and apply tax laws. ITAA97, Schedule 1, 21-29.Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press. Australia.p 40-41. para 3.2.Chapter 3. Tax Law Sources. 1. Legislation 2. Case Law 3. Practice of tax law by rulings issued by the commissioner of taxation. 4. ATO issues tax rulings that explain and apply tax laws. ITAA97, Schedule 1, 21-29.  Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press. Australia.p 40-41. para 3.2.  All are sources of tax law there by answer is none of the above. Reference is taken from Topic 1",
+        "metrics": {
+            "nli": 0.24004678428173065,
+            "verifier": 4.06129573,
+            "acr": 1.0,
+            "bleu": 0.12249474150775554
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2dbaf06c33: available on request, see README]",
+        "reference": "[PeerWise text a23c83a119: available on request, see README]",
+        "best_explanation": "The positive elements of Section 9-5 provide that an entity makes a taxable supply if:the entity makes the supply for considerationthe supply is made in the course or furtherance of an enterprise that the entity carries onthe supply is connected with the indirect tax zonethe entity is registered or required to be registered  Answer is option E - all of the above. Reference is taken from the book Foundations of Taxation Law, 9th edition by Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number 143. Chapter 7: Goods and Services Tax (7.6) Topic 17.   (Source: Barkoczy, S. 9th edition, 2017, pg- no 143. Chapter 7. Goods and services tax. 7.6. Taxable supply. Topic 17. GST registration and taxable supplies. Reference: Barkoczy, S. Foundations of Taxation Law, 9th edition. Oxford University Press Australia and New Zealand. 2017.) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017) (Barkoczy, S., 2017",
+        "metrics": {
+            "nli": 0.06906194984912872,
+            "verifier": 4.27187582,
+            "acr": 1.0,
+            "bleu": 0.03668473753838474
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e078ab9686: available on request, see README]",
+        "reference": "[PeerWise text 2d9045cd69: available on request, see README]",
+        "best_explanation": "Under the residency test, a company is considered a tax resident of Australia if it satisfies one of the following test: place of incorporation test, Central management and control test, or Controlling shareholder test.  Any of the above answers can be used to satisfy the residency test for a company. Chapter 9 - Residence and Source Stephen Barkoczy \"Foundation of Taxation Law 2017\" 9th edition. Page 238.  \u00a9 2017 Stephen Barkoczy. All rights reserved. Foundation of Taxation Law 2017, page 238, Chapter 9 - Residence and Source. 9.3 - Residency test for Companies. Topic 3. (Barkoczy, 2017)Reference:Barkoczy, S. Foundation of Taxation Law 2017 (9th edition). Oxford University Press Australia. Page 238.Chapter 9 - Residence and Source. 9.3 - Residency test for Companies. Topic 3. (Barkoczy, 2017)  (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 2017) (Barkoczy, 20",
+        "metrics": {
+            "nli": 0.9199098944664001,
+            "verifier": 4.21774582,
+            "acr": 1.0,
+            "bleu": 0.03791965757481012
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a6609134bc: available on request, see README]",
+        "reference": "[PeerWise text 8663d9aa1e: available on request, see README]",
+        "best_explanation": "A partnership's ordinary income or loss includes. 1. Income from property (including rental income and Royalty income) 2. Income from carrying on a business( including sales of property) 3. Interest income 4. Dividends received 5. Annuities (including superannuation lump sums and ETPs) 6. Royalties 7. Charitable contributions 8. Capital gains 9. Capital losses 10. Non-share dividends Source: (Barkoczy, 2017) Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page 449 to 450. Chapter 11 Ordinary Income. Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page 449 to 450. Chapter 11 Ordinary Income. Image: https://www.google.com.au/search?q=partnership&rlz=1C1GCEU_enAU720AU720&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiY5JW7vb7zAhUuV80KHQJ0BPQQ_AUIDCgD&biw=1366&bih=657#imgrc=>\\_MF0Zfc9a-6aQO94U5B5M6J3g==_A discussion of ordinary income and the tax formula. (2017). Foundation of Taxation Law 2017, (9th edition). Oxford University Press Australia. Page 449 to 450. Chapter 11. Ordinary Income. 9th edition. 2017. Page 449 to 450. Chapter 11. Ordinary Income. Oxford University Press Australia. Page 449 to 450. Chapter 11. Ordinary Income. 9th edition. 2017. Page 449 to 450. Chapter 11. Ordinary Income. Oxford University Press Australia. Page 449 to 4",
+        "metrics": {
+            "nli": 0.4990171492099762,
+            "verifier": 4.18277744,
+            "acr": 0.0,
+            "bleu": 0.025261032271394687
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 290268f114: available on request, see README]",
+        "reference": "[PeerWise text 5614eac747: available on request, see README]",
+        "best_explanation": "Gift is considered as exempt income and will not be accessible income. Any amount received by way of gift will not be an accessible income. Gift of $5000 received from a deceased relative will not be an accessible income. Reference: topic 4, Lecture slide 11. 12. and 13. An amount is accessible income if it is received as compensation or reward for any employment or the provision of any services. An amount is not accessible income if it is received by way of gift. Reference: Foundation of taxation Law2017/ Stephen Barkoczy, edition: 9th edition, c2017  Chapter 11, Income Tax Page no 307 and 308. Topic 4, Lecture slide 11,12 and 13.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 307 and 308.  Chapter 11, Income Tax Page no 3",
+        "metrics": {
+            "nli": 0.45881688594818115,
+            "verifier": 4.06421429,
+            "acr": 1.0,
+            "bleu": 0.040407225066364745
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 33eb50c96c: available on request, see README]",
+        "reference": "[PeerWise text 66618736fb: available on request, see README]",
+        "best_explanation": "CGT assets include any kind of property or legal or equitable right that is not property. Some common examples of CGT assets are: Land and buildingsShares in a company / units in a unit trustCollectibles costing over $500 (eg stamp collection)Personal use assets costing over $10,000 (eg boat)Contractual rights (eg restraint of trade)Source: Topic 6 - Capital Gains Tax - CSU Lecture slidesBarkoczy, S., Foundations of Taxation Law, 2017, 9th Edition, Oxford University Press Australia, pp 480-481.  #CGT #CGTasset #capitalgain #capitalloss  Reference: Stephen Barkoczy, Foundation of Taxation Law, 9th edition, 2017, Oxford University Press Australia, pp 480-481. (Topic 6 - Capital Gains Tax)  Chapter 19, Capital Gains Tax, Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Chapter 19 - Capital Gains Tax - Foundation of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Reference: Stephen Barkoczy, Foundation of Taxation Law, 9th edition, 2017, Oxford University Press Australia, pp 480-481. (Topic 6 - Capital Gains Tax)  Chapter 19, Capital Gains Tax, Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Chapter 19 - Capital Gains Tax - Foundation of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Chapter 19, Capital Gains Tax, Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Chapter 19 - Capital Gains Tax - Foundation of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Chapter 19, Capital Gains Tax, Foundations of Taxation Law, 9th edition, 2017, Oxford University Press Australia.  Chapter 19 - Capital Gains Tax - Foundation of",
+        "metrics": {
+            "nli": 0.9517663717269897,
+            "verifier": 4.46464427,
+            "acr": 0.0,
+            "bleu": 0.18417889610377441
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 27f0253fde: available on request, see README]",
+        "reference": "[PeerWise text f803cf3b7a: available on request, see README]",
+        "best_explanation": "49% is the current FBT rate. Ch. 4 Australian Taxes \u2013 Page # 4.3 \u2013 Fringe benefits tax. Revised in 2016. \u2013 49% is the current FBT rate. 46.5% and 47% were the rates for the year 2013/2014 and 2014/2015 respectively. Barkoczy, S. (2017). Foundation of Taxation Law 2017. (9th Edition). Oxford University Press, Australia. Page # 4.3 \u2013 Fringe benefits tax. Revised in 2016. \u2013 49% is the current FBT rate. 46.5% and 47% were the rates for the year 2013/2014 and 2014/2015 respectively.  Chapter 4 \u2013 Australian Taxes \u2013 Page # 4.3 \u2013 Fringe benefits tax. Revised in 2016. \u2013 49% is the current FBT rate. 46.5% and 47% were the rates for the year 2013/2014 and 2014/2015 respectively. Barkoczy, S. (2017). Foundation of Taxation Law 2017. (9th Edition). Oxford University Press, Australia. Page # 4.3 \u2013 Fringe benefits tax. Revised in 2016. \u2013 49% is the current FBT rate. 46.5% and 47% were the rates for the year 2013/2014 and 2014/2015 respectively.  Chapter 4 \u2013 Australian Taxes \u2013 Page # 4.3 \u2013 Fringe benefits tax. Revised in 2016. \u2013 49% is the current FBT rate. 46.5% and 47% were the rates for the year 2013/2014 and 2014/2015 respectively. Barkoczy, S. (2017). Foundation of Taxation Law 2017. (9th Edition). Oxford University Press, Australia. Page # 4.3",
+        "metrics": {
+            "nli": 0.9698931574821472,
+            "verifier": 4.21274211,
+            "acr": 0.0,
+            "bleu": 0.04138722001158851
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1af7444222: available on request, see README]",
+        "reference": "[PeerWise text 23805931f4: available on request, see README]",
+        "best_explanation": "s 302-195 describes about who are included as dependents of a tax payer for tax benefit. Tax benefit is explained in  tax formula ( page 456, textbook ) Dependent includes : Spouse or ex-spouse, The deceased\u2019s child who is under 18, Interdependency relationships , Anyone else dependent on the deceased before death. Therefore answer is E. textbook page 456.  lecture slide 17.   Topic 2.  Chapter 11.  Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 2, Tax Formula. pg 456.   Lecture Slide 17.   Dependent includes under s 302-195.   Oxford University Press Australia.  9th edition, 2017.   Page: 456.   Lecture slide 17.   Topic 2.   Chapter 11.   Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 2, Tax Formula. pg 456.   Lecture Slide 17.   Dependent includes under s 302-195.   Oxford University Press Australia.  9th edition, 2017.   Page: 456.   Lecture slide 17.   Topic 2.   Chapter 11.   Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 2, Tax Formula. pg 456.   Lecture Slide 17.   Dependent includes under s 302-195.   Oxford University Press Australia.  9th edition, 2017.   Page: 456.   Lecture slide 17.   Topic 2.   Chapter 11.   Reference: Barkoczy",
+        "metrics": {
+            "nli": 0.6632716059684753,
+            "verifier": 4.21421421,
+            "acr": 0.0,
+            "bleu": 0.1893790030801463
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2f4abcd0a6: available on request, see README]",
+        "reference": "[PeerWise text 73b977b6e9: available on request, see README]",
+        "best_explanation": "No, the fee is not deductible because the childcare is not a necessary expense for Mr. Jackson to work. He could have easily hired a babysitter to look after his children instead of sending them to a nursery school. Refer to Chapter 13 (Barcozy, 2017) for more information.   Reference: Barcozy, S. (2017). Foundations of taxation law (9th edition). Oxford University Press. Australia.   Source: Barkoczy, S. (2017). Foundation of taxation law. Oxford University Press: Australia. Page 381 - 383. Statutory Income. Retrieved from <https://www.barcozy.com/taxation-law/statutory-income/>  Chapter 13. 8th March 2021.  Jacky Tay, Lecturer.  ATO. Interact. 2.  Answer: B. Source: ATO.  Interact. 2. 2017. 8th March 2021. < https://interact2.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset>.  Source: Barkoczy, S. (2017). Foundation of taxation law. Oxford University Press: Australia. Page 381 - 383. Statutory Income. Retrieved from <https://www.barcozy.com/taxation-law/statutory-income/>  Chapter 13. 8th March 2021.  Jacky Tay, Lecturer.  ATO. Interact. 2.  < https://interact2.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset>.  ATO.  Interact. 2. 2017. 8th March 2021. < https://interact2.csu.edu.au/web",
+        "metrics": {
+            "nli": 0.03149684891104698,
+            "verifier": 4.21864218,
+            "acr": 0.0,
+            "bleu": 0.07832089579365212
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a8808fa38c: available on request, see README]",
+        "reference": "[PeerWise text 8dd3ca85af: available on request, see README]",
+        "best_explanation": "The \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the above Answer: The \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class\u2019 s (11-5) exempts the income of: a) Religious institutionsb) Scientific institutionc) PDF dividendsd) Registered charitiese) None of the aboveThe \u2018first class",
+        "metrics": {
+            "nli": 0.9528618454933167,
+            "verifier": 4.18217947,
+            "acr": 0.0,
+            "bleu": 0.30689387470593243
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 715c7d309f: available on request, see README]",
+        "reference": "[PeerWise text 8b88f6c1ed: available on request, see README]",
+        "best_explanation": "The functions of the AASB under s.227 of the ASIC Act include,Promoting financial stability by leading institutions to manage risk prudently for minimizing losses to depositors, policy holders etc.Developing a conceptual frameworkContributing for developing a single set of accounting standards for global useFormulating accounting standard that consist of law under s.334 of the Corporations ActUplifting the significance of main objects of the financial reporting system part of the ASIC Act (Barkoczy, 2017, p434). Barkoczy S. Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.   Chapter 8: The Accounting Standards Board and the Financial Reporting Framework Reference: Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.   Chapter 8, The Accounting Standards Board and the Financial Reporting Framework. Page: 434.  Functions of AASB (Australian Accounting Standards Board) under s.227 of ASIC Act, includes the following,Promoting financial stability by leading institutions to manage risk prudently for minimizing losses to depositors, policy holders etc.Developing a conceptual frameworkContributing for developing a single set of accounting standards for global useFormulating accounting standard that consist of law under s.334 of the Corporations ActUplifting the significance of main objects of the financial reporting system part of the ASIC Act (Barkoczy, 2017, p434). Barkoczy S. Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.   Chapter 8: The Accounting Standards Board and the Financial Reporting Framework.",
+        "metrics": {
+            "nli": 0.40501126646995544,
+            "verifier": 4.27174642,
+            "acr": 1.0,
+            "bleu": 0.3149177723751645
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3f4a917e25: available on request, see README]",
+        "reference": "[PeerWise text d151c24d99: available on request, see README]",
+        "best_explanation": "10% is the flat rate of GST on supplies and importations of most goods and services by registered entities.Reference: Barkoczy, S. (2017) Foundations of Taxation Law. (2nd ed.). Oxford University of press.Chapter: Goods and service tax. Page no. 140. (ISBN: 978-0-19-874581-8) (Barkoczy, 2017) (Barkoczy, 2017, 140) (Barkoczy, 2017, Chapter 7) (Barkoczy, 2017, 140-150) (Barkoczy, 2017, Chapter 7, 140-150) (Barkoczy, 2017, 7.2) (Barkoczy, 2017, 7.2, 140-150) (Barkoczy, 2017, 7.2, 140-150, GST) (Barkoczy, 2017, 7.2, 140-150, GST, Flat rate) (Barkoczy, 2017, 7.2, 140-150, GST, Flat rate, 10%) (Barkoczy, 2017, 7.2, 140-150, GST, Flat rate, 10%, registered entities) (Barkoczy, 2017, 7.2, 140-150, GST, Flat rate, 10%, registered entities, supplies and importations) (Barkoczy, 2017, 7.2, 140-150, GST, Flat rate, 10%, registered entities, supplies and importations of goods and services) (Barkoczy, 2017, 7.2, 140-150, GST, Flat rate, 10%, registered entities, supplies and importations of goods and services by registered",
+        "metrics": {
+            "nli": 0.9482423663139343,
+            "verifier": 4.13644211,
+            "acr": 0.0,
+            "bleu": 0.19972525185013343
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text fa11769962: available on request, see README]",
+        "reference": "[PeerWise text 9fb558a8e6: available on request, see README]",
+        "best_explanation": "Tax-deductible expenses:Travel between home and work expensesSelf-education expenses on related studiesClothing and dry-cleaning expenses (Occupational clothing)Relocation expensesChild care expenses Home office expenses  Source: Topic 10 - Chapter 11 - Statutory Deductions.  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Page 353.  Chapter 10. Statutory Deductions Reference:Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page 353. Chapter 10. Statutory Deductions.  Source: Topic 10 - Chapter 11 - Statutory Deductions.  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Page 353.  Chapter 10. Statutory Deductions.  Oxford University Press Australia. Page 353. Chapter 10. Statutory Deductions.  Source: Topic 10 - Chapter 11 - Statutory Deductions.  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Page 353.  Chapter 10. Statutory Deductions.  Oxford University Press Australia.Page 353. Chapter 10. Statutory Deductions.  Oxford University Press Australia. Page 353. Chapter 10. Statutory Deductions.  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Page 353.  Chapter 10. Statutory Deductions.  Oxford University Press Australia. Page 353. Chapter 10. Statutory Deductions.  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Page 353.  Chapter 10. Statutory Deductions.",
+        "metrics": {
+            "nli": 0.6173600554466248,
+            "verifier": 4.21774714,
+            "acr": 0.0,
+            "bleu": 0.18090355245658443
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 77cf0e9b5f: available on request, see README]",
+        "reference": "[PeerWise text af75a9b193: available on request, see README]",
+        "best_explanation": "Registered charities (s 50-5 ITAA97) is a 'non-assessable non-exempt income' income.  Foreign source income of a temporary resident (s 768 - 910 ITAA97) is a 'non-assessable non-exempt income'.  Genuine redundancy payments (s 83-170 ITAA97) is a 'non-assessable non-exempt income'.  Demerger dividends (s 44(4) ITAA36) is a 'non-assessable non-exempt income' income.  A 'non-assessable non-exempt income' is an income that is stated to be a 'non-assessable non-exempt income' in the income tax legislation and is not included in assessable income.  Exempt income is an income on which you don't need to pay tax.  Therefore, Answer A is the correct answer.  Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 317.  Chapter 12: Exempt Income and Non-Assessable Non-Exempt Income.                                         Topic 9. Exempt Income.     Exempt Income is an income on which you don't need to pay tax.  Income which is not subject to tax is called exempt income.  Therefore, Answer A is the correct answer.  Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 317.  Chapter 12: Exempt Income and Non-Assessable Non-Exempt Income.                                         Topic 9. Exempt Income.     Exempt Income is an income on which you don't need to pay tax.  Income which is not subject to tax is called exempt income.  Therefore, Answer A is the correct answer.  Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 317.  Chapter 12: Exempt Income and Non-Assess",
+        "metrics": {
+            "nli": 0.8827833533287048,
+            "verifier": 4.15827742,
+            "acr": 1.0,
+            "bleu": 0.11675510531969484
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 523ce87610: available on request, see README]",
+        "reference": "[PeerWise text ed703b641f: available on request, see README]",
+        "best_explanation": "A loss or outgoing will not be deductible when it has been specifically denied by the income tax legislation. Examples of denied deductions: Certain political gifts or donations made by business taxpayers: s 26-20 Losses or outgoings incurred in relation to obtaining a tax advantage: s 26-52 Losses or outgoings that are capital in nature: s 26-65 Legal expenses incurred to protect the taxpayer\u2019s title in an asset: s 25-5 Expenses involving alleged or actual wrongdoing by the taxpayer: s 26-53(1) Contributions towards higher education under government subsidy schemes: s 26-20  Reference: Foundation of taxation Law2017/ Stephen Barkoczy, edition: 9th edition, c2017  Topic 10 - Specific Deduction  Chapter 13 - Losses and outgoings Page no 383 and 384.  Barkoczy, S. (2017). Foundation of taxation law (9th ed., c2017). Oxford University Press. Australia.  Page no 383 and 384.  Barkoczy, S. (2017). Foundation of taxation law (9th ed., c2017). Oxford University Press. Australia.  Page no 383 and 384.  Barkoczy, S. (2017). Foundation of taxation law (9th ed., c2017). Oxford University Press. Australia.  Page no 383 and 384.  Barkoczy, S. (2017). Foundation of taxation law (9th ed., c2017). Oxford University Press. Australia. Page no 383 and 384.  Barkoczy, S. (2017). Foundation of taxation law (9th ed., c2017). Oxford University Press. Australia.  Page no 383 and 384.  Barkoczy, S. (2017). Foundation of taxation law (9th ed., c2017).",
+        "metrics": {
+            "nli": 0.5222370624542236,
+            "verifier": 4.27582758,
+            "acr": 1.0,
+            "bleu": 0.05257027677162966
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e1ca5da22f: available on request, see README]",
+        "reference": "[PeerWise text 3a074c2d5a: available on request, see README]",
+        "best_explanation": "Australian Tax Cases  is the full form of ATC.  ATC is a database which provides access to tax cases, including  judicial precedent,  statutory material and  legislation. It is a valuable resource for researchers,  practitioners and students of taxation law.  ATC is updated monthly and can be accessed through the ATO website.  Australian Tax Cases is a database which provides access to tax cases, including judicial precedent, statutory material and legislation. It is a valuable resource for researchers, practitioners and students of taxation law. ATC is updated monthly and can be accessed through the ATO website. (Barkoczy, 2017, p 43)Topic 2 (Chapter 1)Australian Taxation LawReference:Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CSU LAW505 MODULE, TOPIC 2, Australian Taxation Law.CSU INTELLECTUAL PROPERTY RIGHTS.CS",
+        "metrics": {
+            "nli": 0.9832218289375305,
+            "verifier": 4.61744571,
+            "acr": 1.0,
+            "bleu": 0.009909627760043697
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f973554d11: available on request, see README]",
+        "reference": "[PeerWise text e414049039: available on request, see README]",
+        "best_explanation": "970 = 2% of the taxable income of $48,500.Medicare Levy Act 1986 s 3, s 6(1).Medicare Levy Regulations 1986 reg 4.Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press. Australia.p 470. para 11.30. ISBN 978-0-19-022471-7.CSU LAW505 MODULE, TOPIC 1, MEDICARE LEVY. (2017).CSU.Interact. 2017.2.21.12.43.467642851. 2/2. 12:43.-467642851.2/2. 12:43.467642851.CSU INTERACT. 2017.2.21.12.43.467642851.2/2. 12:43.-467642851.2/2. 12:43.467642851.CSU INTERACT. 2017.2.21.12.43.467642851.2/2. 12:43.-467642851.2/2. 12:43.467642851.CSU LAW505 MODULE, TOPIC 1, MEDICARE LEVY. (2017).CSU.Interact. 2017.2.21.12.43.467642851.2/2. 12:43.-467642851.2/2. 12:43.467642851.CSU INTERACT. 2017.2.21.12.43.",
+        "metrics": {
+            "nli": 0.7291123270988464,
+            "verifier": 4.18179429,
+            "acr": 0.0,
+            "bleu": 0.10472900075192958
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e099f47cf9: available on request, see README]",
+        "reference": "[PeerWise text 7246b397ec: available on request, see README]",
+        "best_explanation": "Relevant example for the first class of exempt income entities are,Registered CharitiesPublic HospitalsScientific InstitutionsReligious Institutionsnot private companies(Ref Lecture notes)not private companies (textbook)p.g. 317 chapter 12 exempt income and non-assessable non-exempt income.class Lecture slides topic 9. class textbook topic 12.A,B,C,D,E are the examples for the first class of exempt income entities.textbook example for the second class of exempt income entities are,Employee and employer associationsTrustees of supperannuation fundsPublic educational institutionsScientific institutionsPublic hospitalsRegistered charitiesSports clubs and associationsnot private companies(Ref Lecture notes)not private companies (textbook)p.g. 317 chapter 12 exempt income and non-assessable non-exempt income.class Lecture slides topic 9. class textbook topic 12.A,B,C,D,E are the examples for the first class of exempt income entities.textbook example for the second class of exempt income entities are,Employee and employer associationsTrustees of supperannuation fundsPublic educational institutionsScientific institutionsPublic hospitalsRegistered charitiesSports clubs and associationsnot private companies(Ref Lecture notes)not private companies (textbook)p.g. 317 chapter 12 exempt income and non-assessable non-exempt income.class Lecture slides topic 9. class textbook topic 12.A,B,C,D,E are the examples for the first class of exempt income entities.textbook example for the second class of exempt income entities are,Employee and employer associationsTrustees of supperannuation fundsPublic educational institutionsScientific institutionsPublic hospitalsRegistered charitiesSports clubs and associationsnot private companies(Ref Lecture notes)not private companies (textbook)p.g. 317 chapter 12 exempt income and non-assessable non-exempt income.class Lecture slides topic 9. class textbook topic 12.A,B,C,D,E are the examples for the first class of ex",
+        "metrics": {
+            "nli": 0.8401342034339905,
+            "verifier": 4.18296421,
+            "acr": 1.0,
+            "bleu": 0.16761949344421465
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a22302cae9: available on request, see README]",
+        "reference": "[PeerWise text 28f229dfaa: available on request, see README]",
+        "best_explanation": "Answer: C. both A & BReference: Foundation of taxation Law2017/ Stephen Barkoczy, edition: 9th edition, c2017  Chapter 9  page no : 243Topic 3 - Residence and Source (Barakoczy, 2017) Barakoczy, S. Foundation of Taxation Law 2017 (9th edition), CCH Australia. Australia.Chapter 9, page no: 243. ISBN: 9780864386775. https://www.csu-lms.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset. Accessed: 17 Sep 2017. \u00a9 2017, Stephen Barkoczy. All rights reserved. (Barkoczy, 2017) (Barkoczy, 2017)Foundation of Taxation Law, 9th edition, 2017  Stephen Barkoczy 9th edition, c2017  CCH Australia  Australia  Chapter 9, page no: 243  ISBN: 9780864386775  https://www.csu-lms.csu.edu.au/webapps/blackboard/content/listContent.jsp?course_id=_27229_1&content_id=_1571070_1&mode=reset. Accessed: 17 Sep 2017. \u00a9 2017, Stephen Barkoczy. All rights reserved. (Barkoczy, 2017) (Barkoczy, 2017)Foundation of Taxation Law, 9th edition, 2017  Stephen Barkoczy 9th edition, c2017  CCH Australia  Australia  Chapter 9, page no: 243  ISBN: 9780864386775  https://www.csu-lms.csu.",
+        "metrics": {
+            "nli": 0.9024122953414917,
+            "verifier": 4.21774582,
+            "acr": 1.0,
+            "bleu": 0.06226269875843171
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c192a5d975: available on request, see README]",
+        "reference": "[PeerWise text dde585daf8: available on request, see README]",
+        "best_explanation": "2,255.50 is the answer. It is the sum of the following:-1,400 (her father's taxable income)x0.252,820 (her share of her father's adjusted taxable income)x0.25Lecture slides - Topic 14 - Tax offsets.Textbook - Chapter 8 - Tax offsets.Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 14, Slide No.12. 2,255.50 is the answer. It is the sum of the following:-1,400 (her father's taxable income)x0.252,820 (her share of her father's adjusted taxable income)x0.25Lecture slides - Topic 14 - Tax offsets.Textbook - Chapter 8 - Tax offsets.Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 14, Slide No.12.CSU LAW505 MODULE, TOPIC 14, Slide No.12.  I have attached the relevant page from the textbook as well as the slide from the lecture.  Please refer to them for more information.  You may also want to consider the following formula which relates to this question:Tax offset = 1,400 x 0.25 + 2,820 x 0.25 = 2,255.50CSU LAW505 MODULE, TOPIC 14, Slide No.12.CSU LAW505 MODULE, TOPIC 14, Slide No.12.  Please let me know if you have any questions or concerns.  I will be happy to help you.  Thank you.  Sadiq et al. (2016). Foundations of Taxation Law (8th edition) Thomson Reut",
+        "metrics": {
+            "nli": 0.9781413674354553,
+            "verifier": 4.27177421,
+            "acr": 0.0,
+            "bleu": 0.07858651979335475
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ffba87eeaf: available on request, see README]",
+        "reference": "[PeerWise text 66e909eb1b: available on request, see README]",
+        "best_explanation": "There are three residency tests needs to be satisfied for a company to be considered as a tax resident of australia. they are, 1. Place of incorporation test2. Central management and control test3. Controlling shareholders test  Reference: Foundation of taxation law, 9th edition, 2017, Stephen Barkoczy, page 238, topic 9 - Residence and source. Chapter 9 discusses about the residency tests for companies. (Textbook page 323) (Topic 9) (Chapter 9) (Page 238) (Textbook reference) (Barkoczy, 2017) (Foundation of taxation law, 9th edition, 2017) (Stephen Barkoczy) (Oxford University Press) (Australia) (Page 323) (Textbook reference) (Barkoczy, 2017) (Foundation of taxation law, 9th edition, 2017) (Stephen Barkoczy) (Oxford University Press) (Australia) (Page 238) (Chapter 9) (Central management and control test) (Controlling shareholders test) (Place of incorporation test) (Textbook page 323) (Topic 9) (Chapter 9) (Page 238) (Textbook reference) (Barkoczy, 2017) (Foundation of taxation law, 9th edition, 2017) (Stephen Barkoczy) (Oxford University Press) (Australia) (Page 323) (Textbook reference) (Barkoczy, 2017) (Foundation of taxation law, 9th edition, 2017) (Stephen Barkoczy) (Oxford University Press) (Australia) (Page 238) (Chapter 9) (Central management and control test) (Controlling shareholders test) (Place of incorporation test) (Textbook page 323) (Topic 9) (Chapter 9) (Page 238) (Textbook reference) (Barkoczy, 2017) (Foundation of",
+        "metrics": {
+            "nli": 0.9575974345207214,
+            "verifier": 4.11421719,
+            "acr": 1.0,
+            "bleu": 0.041551572733615635
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3c6dccdf5e: available on request, see README]",
+        "reference": "[PeerWise text 62f371b843: available on request, see README]",
+        "best_explanation": "The correct order is II, IV, I ,III because first we need to calculate the fringe benefit taxable amount then we can determine whether there is a fringe benefit or not and finally we can calculate the employer's FBT liability.  Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page 521. Chapter 20. Fringe Benefits Tax. Topic 8. Calculation of FBT. Paragraphs [1.150] - [1.160].   FBT = (Taxable value of fringe benefit - [Taxable value of fringe benefit x ETP]) - GD-RC The employer's FBT liability is calculated after deducting the maximum employee contribution and other specific deductions.  Taxable value of fringe benefit is calculated after identifying the types of fringe benefit and calculating its taxable value. So, the correct order is II, IV, I ,III. (Stephen Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page 521. Chapter 20. Fringe Benefits Tax. Topic 8. Calculation of FBT. Paragraphs [1.150] - [1.160].                                                                                                           FBT = (Taxable value of fringe benefit - [Taxable value of fringe benefit x ETP]) - GD-RC The employer's FBT liability is calculated after deducting the maximum employee contribution and other specific deductions.  Taxable value of fringe benefit is calculated after identifying the types of fringe benefit and calculating its taxable value. So, the correct order is II, IV, I ,III. (Stephen Barkoczy, 2017)  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia. Page 521. Chapter 20. Fringe Benefits Tax. Topic 8. Calculation of FBT. Paragraphs [1.150] - [1.160",
+        "metrics": {
+            "nli": 0.4238814413547516,
+            "verifier": 4.21742129,
+            "acr": 0.0,
+            "bleu": 0.054683518804374914
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a29ce51de5: available on request, see README]",
+        "reference": "[PeerWise text 32a99a64ed: available on request, see README]",
+        "best_explanation": "As per s(23-15.01), the entity must be registered with the ATO for GST if the turnover is $75,000 or more or $150,000 for non profit organisation. For profit organisation must register for GST if the turnover is $150,000 or more. For non profit organisation must register for GST if the turnover is $75,000 or more.  Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 143.   Chapter 7 Goods and Services Tax. ISBN: 978-1-9253-2598-2. Page No: 143.   Class Lecture Slides. (2016). Topic 15. Goods and Services Tax.   Provisions in s 7-1, s 13-2, s 13-5, s 13-15, s 15-10, s 15-20, s 15-22, s 15-25, s 15-30, s 15-35, s 15-40, s 15-45, s 15-50, s 15-55, s 15-56, s 15-58, s 15-60, s 15-63, s 15-65, s 15-66, s 15-67, s 15-68, s 15-70, s 15-75, s 15-80, s 15-85, s 15-90, s 15-95, s 15-100, s 15-105, s 15-110, s 15-115, s 15-120, s 15-125, s 15-130, s 15-135, s 15-140, s",
+        "metrics": {
+            "nli": 0.9623667001724243,
+            "verifier": 4.27582754,
+            "acr": 1.0,
+            "bleu": 0.08365748539777414
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9ea6711c28: available on request, see README]",
+        "reference": "[PeerWise text f99ede9c61: available on request, see README]",
+        "best_explanation": "An entity must register for GST when the following two requirements are satisfied:1. The entity carries on an \u2018enterprise\u20192. The entity\u2019s GST turnover is over the \u2018registration turnover threshold\u2019An entity may register for GST if they carry on an enterprise but do not meet or exceed the registration turnover threshold.An entity may choose to register for GST even if they do not meet the two requirements.  Reference: Foundation of taxation law, 9th Edition, Stephen Barkoczy, 2017, chapter 7, Goods and services tax, page 148, Topic 15. (Adapted from the resource folder on Law505 of CSU interact) (Barkoczy, 2017)  Barkoczy, S. (2017). Foundation of taxation law, 9th Edition, Stephen Barkoczy, 2017, chapter 7, Goods and services tax, page 148, Topic 15. (Adapted from the resource folder on Law505 of CSU interact) (Barkoczy, 2017)  Chp 7. Goods and services tax. 15. Registering for GST. (2017). Foundation of taxation law, 9th Edition, Stephen Barkoczy, 2017, chapter 7, Goods and services tax, page 148, Topic 15. (Adapted from the resource folder on Law505 of CSU interact) (Barkoczy, 2017)  Barkoczy, S. (2017). Foundation of taxation law, 9th Edition, Stephen Barkoczy, 2017, chapter 7, Goods and services tax, page 148, Topic 15. (Adapted from the resource folder on Law505 of CSU interact) (Barkoczy, 2017)  Barkoczy, S. (2017). Foundation of taxation law, 9th Edition, Stephen Barkoczy, 2017, chapter 7, Goods and services tax, page 148, Topic 1",
+        "metrics": {
+            "nli": 0.5331615209579468,
+            "verifier": 4.27336421,
+            "acr": 0.0,
+            "bleu": 0.1116814238347265
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 68e79659e3: available on request, see README]",
+        "reference": "[PeerWise text c829d55f4e: available on request, see README]",
+        "best_explanation": "A fringe benefit arises where, a) A benefit is provided during or in respect of the year of taxb) By an employer, an associate of the employer, or a third party under an arrangement with the employer or associate of the employerc) To an employee or an associate of the employed) In respect of the employment of the employee. Under the positive limbs, a fringe benefit arises where, a) A benefit is provided during or in respect of the year of taxb) By an employer, an associate of the employer, or a third party under an arrangement with the employer or associate of the employerc) To an employee or an associate of the employede) In respect of the employment of the employee. Under the positive limbs, a fringe benefit arises where, a) A benefit is provided during or in respect of the year of taxb) By an employer, an associate of the employer, or a third party under an arrangement with the employer or associate of the employerc) To an employee or an associate of the employede) In respect of the employment of the employee. Under the positive limbs, a fringe benefit arises where, a) A benefit is provided during or in respect of the year of taxb) By an employer, an associate of the employer, or a third party under an arrangement with the employer or associate of the employerc) To an employee or an associate of the employede) In respect of the employment of the employee. Under the positive limbs, a fringe benefit arises where, a) A benefit is provided during or in respect of the year of taxb) By an employer, an associate of the employer, or a third party under an arrangement with the employer or associate of the employerc) To an employee or an associate of the employede) In respect of the employment of the employee. Under the positive limbs, a fringe benefit arises where, a) A benefit is provided during or in respect of the year of taxb) By an employer, an associate of the employer, or a third party under an arrangement with the employer or associate of the employerc) To an employee or an associate of the employede) In respect of the employment of the employee. Under the positive limbs, a fringe benefit arises where, a) A benefit is provided during or in respect of the",
+        "metrics": {
+            "nli": 0.7186903357505798,
+            "verifier": 4.11712796,
+            "acr": 0.0,
+            "bleu": 0.44771605578764595
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2b6c3f7d66: available on request, see README]",
+        "reference": "[PeerWise text 092f874ab0: available on request, see README]",
+        "best_explanation": "IRC v Ramsay [1953] 1 All ER 847 illustrated the difficulty when distinguishing between annuities and installment payments for the fixed price of a capital asset. In this case, the taxpayer entered into an agreement to sell his house for 15000 pounds and to purchase a house for 15000 pounds. The contract provided that the taxpayer would make equal monthly payments over a period of 19 years. The payments represented the equivalent of the rent of the house which the taxpayer could have received if he had elected to lease the house rather than purchase it. The payments were held to be an annuity and the taxpayer was assessed as having sold the house for its then market value. The case illustrated the difficulty of distinguishing between annuities and installment payments for the fixed price of a capital asset. (Foundations of taxation law, 9th edition, 2017)  Chapter 11 - Statutory Income Page 317 Reference: Smith v FCT 87 ATC 4883, FCT v Holmes 95 ATC 4476, Payne v FCT 96 ATC 4407, Australia and New Zealand Savings Bank Ltd v FCT 93 ATC 4370, IRC v Ramsay [1953] 1 All ER 847.  Oxford University Press Australia and New Zealand. All rights reserved.  978-0-19-874559-4 (9th edition, 2017)   Page 317 Chapter 11 - Statutory Income                                                                                          Page 317                                                                                          Page 317                                                                                          Page 317   Statutory Income - Annuities and Capital Assets                                                                                                                         Difficulty in distinguishing between annuities and installment payments for the fixed price of a capital asset (p. 317) IRC v Ramsay [1953] 1 All ER 847 illustrated the difficulty when distinguishing between annuities and installment payments for the fixed price of a capital asset.",
+        "metrics": {
+            "nli": 0.19598707556724548,
+            "verifier": 4.21864338,
+            "acr": 1.0,
+            "bleu": 0.06944941248428452
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b1ad951eb6: available on request, see README]",
+        "reference": "[PeerWise text 93d916c4d1: available on request, see README]",
+        "best_explanation": "Taxation law is dynamic in nature and constantly changing to keep pace with the changing environment. It is therefore essential that the legislation is interpreted based on the doctrine of precedent to ensure that taxpayers can rely on the law. Tax law recognises the value of money and therefore provides that expenses are immediately deductible while capital outgoings are deductible over time. This is because capital outgoings are spread over a period of time to ensure that the taxpayer is not disadvantaged by having to pay tax on the cost of a capital item in the year in which it is acquired.Gains and losses are generally computed by comparing the amount with the taxpayer\u2019s \u201ccost\u201d of the CGT asset. This is called the \u201ccost base\u201d of the CGT asset. Some receipts not recognised for tax law purpose such as gifts, one off or unusual receipts are not included in assessable income. Reference is taken from the book Foundations of Taxation Law, 9th edition by Stephen Barkoczy, Oxford University Press Australia and New Zealand. Page number: 457-458, 464-465, 473-475, 479-480, 486-487, 501-502.  Topic 12, 13, 14, 15, 16.  Lecture slides, Slide no 17, 18, 19, 20.  Sources:Barkoczy, S. Foundations of Taxation Law, 9th edition, Oxford University Press Australia and New Zealand. 2017.   [https://global.oup.com/academic/product/foundations-of-taxation-law-9th-edition-9780190234894/?cc=au](https://global.oup.com/academic/product/foundations-of-taxation-law-9th-edition-9780190234894/?cc=au)Stephen Barkoczy, Lecture slides, 2017. [https://www.law505.com/](https://www.law505.",
+        "metrics": {
+            "nli": 0.002634225646033883,
+            "verifier": 4.18274214,
+            "acr": 0.8,
+            "bleu": 0.11160831312513299
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 48ce5084ea: available on request, see README]",
+        "reference": "[PeerWise text 79fc68a32f: available on request, see README]",
+        "best_explanation": "Deductions relate to taxable income, which decreases the amount of taxable income you have to pay tax on. Tax offsets directly reduce the amount of tax you owe. While deductions and tax offsets can be combined, they are not the same thing.  Refer to pp.319 of the textbook for more info >>>>> 3.1 Tax offsets and deductions | 3.1 Offsets and deductions  | 3.1 Combined offsets and deductions | 3.1 Tax offsets relate to taxable income and deductions relate to the gross tax. Tax offsets directly reduce the amount of tax you owe while deductions relate to taxable income, which decreases the amount of taxable income you have to pay tax on. Therefore, answer is A.  Refer to pp.319 of the textbook for more info https://www.barkoczy.com/textbook/chp3.htm#3.1%20Tax%20offsets%20and%20deductions%20|%20%20%203.1%20Offsets%20and%20deductions%20|%20%20%203.1%20Combined%20offsets%20and%20deductions%20|%20%20%203.1%20Tax%20offsets%20relate%20to%20taxable%20income%20and%20deductions%20relate%20to%20the%20gross%20tax.%20Deductions%20and%20tax%20offsets%20can%20be%20combined,%20but%20they%20are%20not%20the%20same%20thing.%20Refer%20to%20pp.319%20of%20the%20textbook%20for%20more%20info >>>>>  Barkoczy, S. (2017). Foundations of taxation law (9th ed., pp. 3",
+        "metrics": {
+            "nli": 0.9178301692008972,
+            "verifier": 4.21774211,
+            "acr": 1.0,
+            "bleu": 0.1384962912187336
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3a44019144: available on request, see README]",
+        "reference": "[PeerWise text 90478e6bc1: available on request, see README]",
+        "best_explanation": "an exempt benefit under the FBTAA is an example of second class of exempt income, while all others are example of first class of exempt income. chapter 12 page 12.2 and 12.3 Barcozy, S. (2017). Foundations of taxation law (9th edition). Oxford University Press Australia.  \u00a9 2017, \u2117 2017 Oxford University Press Australia and New Zealand. All rights reserved.\n\nThis question is from the topic 12 which helps to find out the different classes of exempt income and also it clears the concept that registered charities, religious institutions, public educational institutions and community service associations are under first class of exempt income, while exempt benefits under the FBTAA comes under second class of exempt income.  Refer to page 12.2 and 12.3 from chapter 12 of the book Foundations of taxation law, 9th edition, by Stephen Barkoczy.  \u00a9 2017, \u2117 2017 Oxford University Press Australia and New Zealand. All rights reserved. (Barkoczy, 2017)  9th edition, page 12.2 and 12.3, chapter 12, Foundations of taxation law, Stephen Barkoczy. (2017). Oxford University Press Australia and New Zealand. All rights reserved. (Barkoczy, 2017)  9th edition, page 12.2 and 12.3, chapter 12, Foundations of taxation law, Stephen Barkoczy. (2017). Oxford University Press Australia and New Zealand. All rights reserved. (Barkoczy, 2017)  9th edition, page 12.2 and 12.3, chapter 12, Foundations of taxation law, Stephen Barkoczy. (2017). Oxford University Press Australia and New Zealand. All rights reserved. (Barkoczy, 2017)  9th edition, page 12.2 and 12.3, chapter 12, Foundations of taxation law, Stephen Barkoczy. (2017). Oxford University Press Australia and New Zealand. All rights reserved",
+        "metrics": {
+            "nli": 0.9740920662879944,
+            "verifier": 4.15827442,
+            "acr": 1.0,
+            "bleu": 0.08304636401788315
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d79c5b8aad: available on request, see README]",
+        "reference": "[PeerWise text 2cc3504770: available on request, see README]",
+        "best_explanation": "\"First class\" exempts the income of certain entities, irrespective of the nature of their income. Examples of this kind of exempt income include the income of: charitable institutions (eg, the Salvation Army) religious institutions (eg, the Catholic Church) scientific institutions (eg, the Australian Museum) public educational institutions (eg, the University of Sydney) clubs (eg, the Royal Automobile Club of Victoria) other associations (eg, the Australian Medical Association) trade unions (eg, the Australian Workers' Union) certain employee and employer associations (eg, the Association of Superannuation Funds of Australia Limited) municipal corporations and local governing bodies (eg, the City of Sydney) public hospitals (eg, the Royal Melbourne Hospital) animal racing, sports, musical and art societies and clubs (eg, the Australian Jockey Club) Exempt benefits under the FBTAA is in \"second class\" exempt income. source: Barkoczy, S, (2017), Foundation of Taxation Law, (9th Edition), Victoria 3205, Australia, Exempt Income and Non-Assessable Non-Exempt Income. page 317. (Chapter 12)  Refer to the textbook for more information. (Barkoczy, S., 2017) (Chapter 12, page 317)  (9th Edition) Foundation of Taxation Law, Victoria 3205, Australia.  Source: Topic 9 - Chapter 12 - Exempt Income and Non-Assessable Non-Exempt Income.  Reference: Barkoczy, S., (2017), Foundation of Taxation Law, (9th Edition), Victoria 3205, Australia.  Oxford University Press.  Page 317.  (Chapter 12)  Non-cash business benefits that do not exceed $300 is in \"Second Class\" exempt income. (Barkoczy, S., 2017) (Chapter 12, page 317) (9th Edition) Foundation of Taxation Law, Victoria 3205, Australia.  Source: Topic 9 - Chapter 12 - Exempt Income and Non-Assessable Non-Exempt Income.",
+        "metrics": {
+            "nli": 0.9151698350906372,
+            "verifier": 4.15827441,
+            "acr": 1.0,
+            "bleu": 0.0026690162977681614
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 8e3c3fc99b: available on request, see README]",
+        "reference": "[PeerWise text d3b972c543: available on request, see README]",
+        "best_explanation": "As per the taxpayer's charter taxpayer can expect the ATO :Treat them fair and reasonablyRespect their privacyRespect their right to a reviewRespect their right to make a complain Source - Topic 1 - Taxation formula - General Direction 10 - Goods and Services TaxGST - Chapter 7 - Tax formulae and the taxpayer charter - Page 158 - 160 - 163 - 165 - 166.  Source - Australian Taxation Office - Taxpayer charter - <https://www.ato.gov.au/Individuals/Lodging-your-tax-return/Taxpayer-charter/>Relates to: Taxpayer charter and what taxpayers can expect from the ATO.Slide no.26 of topic 1.Sources:Australian Taxation Office - Taxpayer charter - <https://www.ato.gov.au/Individuals/Lodging-your-tax-return/Taxpayer-charter/>Relates to: Taxpayer charter and what taxpayers can expect from the ATO.Slide no.26 of topic 1.The taxpayer charter is a document published by the Australian Taxation Office which sets out the taxpayer's rights and obligations in relation to their dealings with the ATO. It sets out the standards of service that taxpayers can expect from the ATO and the obligations that the ATO has to taxpayers. The charter is based on the principles of fairness, respect and transparency. (Barkoczy, 2017, p. 163) Topic 1 - Taxation formula - General Direction 10 - Goods and Services TaxGST - Chapter 7 - Tax formulae and the taxpayer charter - Page 158 - 160 - 163 - 165 - 166.  Source - Australian Taxation Office - Taxpayer charter - <https://www.ato.gov.au/Individuals/Lodging-your-tax-return/Taxpayer-charter/>Relates to: Taxpayer charter and what taxpayers can expect from the",
+        "metrics": {
+            "nli": 0.0007209919858723879,
+            "verifier": 4.33674582,
+            "acr": 1.0,
+            "bleu": 0.050935316315534974
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1cff24f329: available on request, see README]",
+        "reference": "[PeerWise text 935cf78aed: available on request, see README]",
+        "best_explanation": "Net capital gain = A(CG1 - CG2) - Capital loss  = 80,000(1 - 0) - 7000  = 80,000 - 7000  = $79,000  Here we are not considering the 50% discount as the owner of the shares in a company is entitled to discount only if they hold the shares for more than 12 months.Capital gain on the sale of the restaurant and capital loss on sale of the house does not affect the net capital gain because the net capital gain is made of two different CG and one capital loss. For more information please refer to topic 6 capital gain tax. (Barkoczy, 2017) (Topic 6, Capital Gain Tax, pg. 16.4, Capital Gain, (3) and (4), and pg. 17.2, Discounts) (Barkoczy, S. Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia)  [Barkoczy, 2017] - Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.pg. 16.4, Capital Gain, (3) and (4)pg. 17.2, Discounts)  [Barkoczy, 2017] - Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.pg. 16.4, Capital Gain, (3) and (4)pg. 17.2, Discounts) [Barkoczy, 2017] - Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.pg. 16.4, Capital Gain, (3) and (4)pg. 17.2, Discounts)  [Barkoczy, 2017] - Foundations of Taxation Law 2017 (9th edition), Oxford University Press Australia.pg. 16.4, Capital Gain, (3) and (4)pg. 17.2, Discounts)  [Barkoczy, 201",
+        "metrics": {
+            "nli": 0.9865269064903259,
+            "verifier": 4.29144211,
+            "acr": 0.0,
+            "bleu": 0.07706530531268875
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 978bc19723: available on request, see README]",
+        "reference": "[PeerWise text 0aa63c1f7a: available on request, see README]",
+        "best_explanation": "A deduction for bad debts under s 25-35 is available when:\u2022 There is an existing debt.\u2022 The debt is bad.\u2022 The debt is actually written off.\u2022 Debt From Previous Year.Source: Lecture notesRelates to: Specific Deductions.Answer: ESource: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.Chapter 14 - Specific Deductions Page 383.Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.Chapter 14 - Specific Deductions Page 383.Image from: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.Chapter 14 - Specific Deductions Page 383.Topic 11 - Specific Deductions.Reference: Australian Taxation Office. (2017). Retrieved from https://www.ato.gov.au/General/Capital-gains-tax/Your-home-and-other-real-estate/Selling-your-home-or-land/How-to-calculate-a-capital-loss/Documents/90400-cp-tax-bad-debts.pdfRelates to: Specific Deductions.Source: Australian Taxation Office. (2017). Retrieved from https://www.ato.gov.au/General/Capital-gains-tax/Your-home-and-other-real-estate/Selling-your-home-or-land/How-to-calculate-a-capital-loss/Documents/90400-cp-tax-bad-debts.pdf.Page 1 of 3.Source: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.Chapter 14 - Specific Deductions Page 383.Page 1 of 3.Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.Chapter 14 -",
+        "metrics": {
+            "nli": 0.8314550518989563,
+            "verifier": 4.42754275,
+            "acr": 0.0,
+            "bleu": 0.2168603206864063
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7151f15a2d: available on request, see README]",
+        "reference": "[PeerWise text 8c90adc89f: available on request, see README]",
+        "best_explanation": "Expenditure incurred in contesting local government elections deductible under s25-65 ITAA97, are subject to $1,000 per election limit. Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 440. Chapter 12. Specific Deductions. Reference: Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 440. Chapter 12. Specific Deductions. ISBN: 9780190215078. (2017). (9th edition). Oxford University Press. Australia. Page 440. Chapter 12. Specific Deductions. Oxford University Press. Australia. 9th edition. 2017. Page no. 440. Chapter 12. Specific Deductions.  $1,000 per election limit for expenditure incurred in contesting local government elections. 12.30 Expenditure incurred in contesting local government elections deductible under s25-65 ITAA97, are subject to $1,000 per election limit. Barkoczy, S. (2017). Foundations of Taxation Law (9th ed.). Oxford University Press, Australia. Page no. 440. Chapter 12. Specific Deductions. ISBN: 9780190215078. (2017). (9th edition). Oxford University Press. Australia. Page 440. Chapter 12. Specific Deductions. Oxford University Press. Australia. 9th edition. 2017. Page no. 440. Chapter 12. Specific Deductions.  $1,000 per election limit for expenditure incurred in contesting local government elections. 12.30 Expenditure incurred in contesting local government elections deductible under s25-65 ITAA97, are subject to $1,000 per election limit. Barkoczy, S. (2017).",
+        "metrics": {
+            "nli": 0.9410347938537598,
+            "verifier": 4.21442142,
+            "acr": 0.0,
+            "bleu": 0.0938841067786323
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text adc61c5f4b: available on request, see README]",
+        "reference": "[PeerWise text e0723e08d8: available on request, see README]",
+        "best_explanation": "Assessable income for a tax payer is the sum of ordinary income and statuary income.Ordinary income: Income according to the ordinary concepts.Statuary income: Income specified in tax legislation.Income from Business: Income from business is not a defined term in tax law.Refer to Topic ( page 16 )  chapter 1.Ordinary income: Income according to the ordinary concepts.Statuary income: Income specified in tax legislation.Income from Business: Income from business is not a defined term in tax law.Refer to Topic ( page 16 )  chapter 1.Assessable income for a tax payer is the sum of ordinary income and statuary income.Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 16.1-16.2.  Chapter 1: Introduction and Taxation formulae. 1.1 Ordinary Income. 1.2 Statutory Income. 1.3 Income from business. 1.4 Other Sources of Income. Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 16.1-16.2.  Chapter 1: Introduction and Taxation formulae. 1.1 Ordinary Income. 1.2 Statutory Income. 1.3 Income from business. 1.4 Other Sources of Income.  Chapter 1. Introduction and Taxation formulae. 1.1 Ordinary Income. 1.2 Statutory Income. 1.3 Income from business. 1.4 Other Sources of Income.  Refer to Topic 1. ( page 16 -17 ) chapter 1.Reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 16.1-16.2.  Chapter 1: Introduction and Taxation formulae. 1.1 Ordinary Income. 1.2 Statutory Income. 1.3 Income from business. 1.4 Other Sources of In",
+        "metrics": {
+            "nli": 0.002637621946632862,
+            "verifier": 3.77745829,
+            "acr": 0.0,
+            "bleu": 0.2068718123157279
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a145e9cd5f: available on request, see README]",
+        "reference": "[PeerWise text 7d0736780a: available on request, see README]",
+        "best_explanation": "As Mr. Chugh is an Australian resident for tax purposes, his source of income would be France where he renders services. Therefore, all the income he earns from France would be taxable income for Australian Tax Authority.Source: Lecture slides of International Taxation, Topic 3.3.1,3.3.2.  Relates to: Source of income.  Taxation formula.  Taxed on: Residence plus source.  Foreign residents are taxed on income from Australian source only.  Residents are taxed on income from Australian and foreign sources.  Source of income is determined according to the place where the services are rendered.  Income is exempt if it is earned from foreign sources but is not taxable if it is earned from Australian sources.  Thus, Mr. Chugh is taxable on income he earns from France.  Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Relates to: Sources of income. Taxation of foreign residents. Taxation of residents. Taxation formula. Taxed on: Residence plus source.  Topic 3. 3.1 Services and royalties. 3.3 Source of income.  Lecture slides of International Taxation.  Relates to: Source of income. Taxation formula.  Taxed on: Residence plus source.  Foreign residents are taxed on income from Australian source only.  Residents are taxed on income from Australian and foreign sources.  Source of income is determined according to the place where the services are rendered.  Income is exempt if it is earned from foreign sources but is not taxable if it is earned from Australian sources.  Thus, Mr. Chugh is taxable on income he earns from France.  Reference: Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.  Relates to: Sources of income. Taxation of foreign residents. Taxation of residents. Taxation formula. Taxed on: Residence plus source.  Topic 3. 3.1 Services and royalties. 3.3 Source of income. Lecture slides of International Taxation.  Relates to: Source of income. Taxation formula.  Taxed",
+        "metrics": {
+            "nli": 0.21192331612110138,
+            "verifier": 4.27142714,
+            "acr": 1.0,
+            "bleu": 0.06952048372821196
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3d2607ecba: available on request, see README]",
+        "reference": "[PeerWise text e26bdaf842: available on request, see README]",
+        "best_explanation": "1) A company that is incorporated in Australia is a tax resident of Australia2) A temporary resident will pay tax based on their home country income tax rates3) According to the limb test, the member of a common wealth superannuation fund is a tax resident of Australia4) Time physically spent in Australia is considered as a fact of tax payee under resides test So the option C is the correct answer.  Reference: Stephen Barkoczy, 2017, Foundation of Taxation Law, 9th edition, P. 23.130.30.130.30.200.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200.30.200",
+        "metrics": {
+            "nli": 0.9805734753608704,
+            "verifier": 4.11412743,
+            "acr": 0.0,
+            "bleu": 0.6775707892204573
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e90fd003d0: available on request, see README]",
+        "reference": "[PeerWise text ab0a684117: available on request, see README]",
+        "best_explanation": "source of service income is where services are performed.  source of income is a question of fact.  where income is derived from more than one source it may need to be apportioned between those sources.  source of business income is where business is conducted.  source of rental income for fixed property is where property is located.  service charge is taken to be the source of service income.  goods are sold or business transaction takes place is the source of business income.  income is derived from one source only.  place where income is derived is the source of income.  income is derived from one source only.  where services are performed is the source of service income.  place where services are performed is the source of service income.  where business is conducted is the source of business income.  where business is conducted is the source of business income.  where property is located is the source of rental income.  where property is located is the source of rental income.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.  source of income is a question of fact.",
+        "metrics": {
+            "nli": 0.9658534526824951,
+            "verifier": 3.82744129,
+            "acr": 1.0,
+            "bleu": 0.08975262359788147
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bcf1f277e1: available on request, see README]",
+        "reference": "[PeerWise text b2fbfd7fc8: available on request, see README]",
+        "best_explanation": "Under Commonwealth Superannuation test, an individual is a resident of Australia if he or she is:Option A: a member of superannuation scheme established under the Superannuation Act 1990Option B: an eligible employee for the purpose of the Superaanuation Act 1976Option C: a spouse, or a child under 16, of a person covered by (A) or (B)  (s 6(1) (a) (iii))Option D: Any of the aboveOption E: None of the aboveThe correct answer is D. Any of the above. All are the criteria to be a resident of Australia under this test.  Refer to page 238 of the textbook for more info.   (Barkoczy, 2017) (8th edition)  Chapter 9: Residence and Source Reference:Barkoczy, S. Foundations of Taxation Law 2017 (8th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 3, Residence and Source.  Taxation Law. 9th Edition. Stephen Barkoczy.  Oxford University Press Australia. 2017.  Page 238.  Chapter 9.  Superannuation.Residence and Source. 9th Edition. Stephen Barkoczy.  Oxford University Press Australia. 2017.  Page 238.  Chapter 9.  Superannuation.  Reference:Barkoczy, S. Foundations of Taxation Law 2017 (8th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 3, Residence and Source.  Taxation Law. 9th Edition. Stephen Barkoczy.  Oxford University Press Australia. 2017.  Page 238.  Chapter 9.  Superannuation.CSU LAW505 MODULE, TOPIC 3, Residence and Source.  Taxation Law. 9th Edition. Stephen Barkoczy.  Oxford University Press Australia. 2017.  Page 238.  Chapter 9.  Superannuation.  Reference:Barkoczy",
+        "metrics": {
+            "nli": 0.9627819061279297,
+            "verifier": 4.67194421,
+            "acr": 1.0,
+            "bleu": 0.037694914077398584
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 153a853733: available on request, see README]",
+        "reference": "[PeerWise text 6342c4c062: available on request, see README]",
+        "best_explanation": "For any non profit organization, in order to register for GST, the limit is $150,000. If the turnover exceeds $150,000, then it is mandatory to register for GST. (Barkoczy, 2017, p.g. 146) Topic: 15 (Chapter 7)Goods and Services TaxReference:Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 15, Slide 12.\n\n Note: Turnover is the amount received from the sales of goods and services. (Barkoczy, 2017, p.g. 146)  For any non profit organization, in order to register for GST, the limit is $150,000. If the turnover exceeds $150,000, then it is mandatory to register for GST. (Barkoczy, 2017, p.g. 146)  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 15, Slide 12.  Note: Turnover is the amount received from the sales of goods and services. (Barkoczy, 2017, p.g. 146)  For any non profit organization, in order to register for GST, the limit is $150,000. If the turnover exceeds $150,000, then it is mandatory to register for GST. (Barkoczy, 2017, p.g. 146)  Barkoczy, S. Foundations of Taxation Law 2017, (9th edition), Oxford University Press Australia.CSU LAW505 MODULE, TOPIC 15, Slide 12.  Note: Turnover is the amount received from the sales of goods and services. (Barkoczy, 2017, p.",
+        "metrics": {
+            "nli": 0.16134367883205414,
+            "verifier": 4.64714294,
+            "acr": 0.0,
+            "bleu": 0.07625906336943007
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f30a290f30: available on request, see README]",
+        "reference": "[PeerWise text b83aeb6c63: available on request, see README]",
+        "best_explanation": "two important types of concessional tax offsets are:1) \"cap\" on tax imposed on certain types of income2) fixed credit against tax payable source: lecture slide topic 14 slide 14.2 Types of offsets reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 321. Chapter 14: Concessional offsets and Topic 14.2. https://www.csu.edu.au/file/326822/14pptx-Topic-14-Concessional-offsets.pdf.  availability: CSU interact. interaction: 22 July 2019.  collaboration:  Groups (10 or fewer students)  framework:  CSU interact. prerequisites: Topic 13 - Tax offsets and Topic 14 - Concessional offsets.  notes:  only c and d are the two important types of concessional tax offsets.  transferable offset and carried forward offset are types of non-concessional offsets. reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No: 321. Chapter 14: Concessional offsets and Topic 14.2. https://www.csu.edu.au/file/326822/14pptx-Topic-14-Concessional-offsets.pdf.  availability: CSU interact. interaction: 22 July 2019.  collaboration:  Groups (10 or fewer students)  framework:  CSU interact. prerequisites: Topic 13 - Tax offsets and Topic 14 - Concessional offsets.  notes:  only c and d are the two important types of concessional tax offsets.  transferable offset and carried forward offset are types of non-concessional offsets.  source: lecture slide topic 14 slide 14.2 Types of offsets reference: Barkoczy, S. Foundations of Taxation Law 2016, (8th edition), CCH Australia Page No:",
+        "metrics": {
+            "nli": 0.8418338894844055,
+            "verifier": 4.21429142,
+            "acr": 1.0,
+            "bleu": 0.20919562891185672
+        }
+    }
+]

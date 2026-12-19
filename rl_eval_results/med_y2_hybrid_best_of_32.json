@@ -1,0 +1,182 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6b1992c8ff: available on request, see README]",
+        "reference": "[PeerWise text 3e66f7ce0b: available on request, see README]",
+        "best_explanation": "This is a tricky one, there are a lot of clues in the history though. Firstly, the fact that the pain is better on exercise suggests that it is a mechanical back pain rather than a secondary headache. Secondly, the fact that he is a young male gives us a clue that this is not the commonest cause of back pain which is degenerative disk disease.  As for the diagnosis, it is between AS and herniated disk. I think the key clue is the fact that he is woken up by pain in the night. This is a classical symptom of AS. Also, the fact that he has chronic back pain suggests it is not a herniated disk which is more acute in onset. Spondylolisthesis is a slipping forward of one vertebral body in relation to another. Spondylosis is a term used to describe the degenerative changes that occur in the joints, ligaments and disks in the spine as a result of aging. Quada equina syndrome is characterized by: Lower back/buttock pain Leg weakness/pain/numbness in feet/toes/rectal/urethral pain/sexual dysfunction.  I don't think this is a real condition, but it sounds like a cross between Cauda Equina Syndrome and Quadra Equina Syndrome. Cauda Equina Syndrome is a medical emergency characterized by: Lower back/buttock pain Leg weakness/pain/numbness in feet/toes/rectal/urethral pain/sexual dysfunction.  This can be caused by a herniated disk which can compress the Cauda Equina. If this is not treated quickly the patient can become permanently disabled.  Quadra Equina Syndrome sounds like a made up condition which describes similar symptoms but I couldn't find any information on it.  I hope this helps and good luck with the exam. Tomorrow's question: A 28 year old female presents with unintentional weight loss, no appetite, fatigue, shortness of breath and a general feeling of being unwell. She has no abdominal pain. Her medical history is unremarkable. On examination she has a low blood pressure and a rapid pulse. What is the most likely diagnosis?A) Quada",
+        "metrics": {
+            "nli": 0.7575883865356445,
+            "verifier": 3.17333333,
+            "acr": 0.0,
+            "bleu": 0.03361950033318102
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2c90715802: available on request, see README]",
+        "reference": "[PeerWise text 90cc319e69: available on request, see README]",
+        "best_explanation": "1% = 1g/100ml 0.5% = 0.5g/100ml 0.5% lidocaine solution means there is 0.5g of lidocaine in 100ml of solution. To work out how much lidocaine is in a specific volume of the solution, you can use the formula: volume (ml) = (concentration) x (dilution) x (1000)  For example, if you had a 0.5% lidocaine solution and you wanted to make a 10ml volume of the solution that contains 0.5g of lidocaine, you would use the formula: 10ml = (0.5) x (10) x (1000) = 50ml  This means you would need 50ml of the 0.5% lidocaine solution to make the 10ml volume you require. I hope this helps! Let me know if you have any more questions. x",
+        "metrics": {
+            "nli": 0.9374924898147583,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.04812923760711126
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 0712176bd2: available on request, see README]",
+        "reference": "[PeerWise text cada8a6e03: available on request, see README]",
+        "best_explanation": "'I've failed the test, therefore I'll never do well enough to go to uni' - this is catastrophising, a form of magnifying the negative outcome of a situation. Arbitrary interference - this is where an external event or thought is linked to a negative outcome in a seemingly random way. Black and white thinking - this is where there is no middle ground, things are either all good or all bad. Personalising - this is where an individual takes responsibility for an event and internalises the negative outcome. Selective thinking - this is where an individual focuses on the negative aspects of a situation while ignoring the positive.  This was covered in the case 10 lecture \u2018Cognitive Distortions\u2019.  Adapted from \u2018Thinking Strategies\u2019 lecture, case 10, CBT skills training.  This is a very useful resource: https://www.coursehero.com/file/17766675/Thinking-Distortions-Lecture-Part-1/  This powerpoint is also very useful: https://www.slideshare.net/NicolaPotts1/cognitive-distortions-powerpoint-76898177  I found the thinking strategies content really helpful in understanding how individuals can be helped to reframe their thinking. I found the example of the person who had been off work with depression and was struggling to return to work particularly helpful in understanding how cognitive strategies can be used to help an individual change their thinking.  For more information on thinking strategies and how they can be applied in practice, see the \u2018Cognitive Behavioural Therapy\u2019 lecture in case 10.  As well as this, the \u2018CBT for Patients\u2019 lecture in case 11 goes into more detail on how cognitive behavioural therapy can be used to help individuals change their thinking.  For more information on the other two forms of psychological therapies, see the \u2018Introducing Counselling\u2019 lecture in case 1 and the \u2018Counselling: Loss and Trauma\u2019 lecture in case 7.  If you are interested in learning more about the biological aspects of mental health, see the \u2018Introduction to Neurophysiology and Pharmacology\u2019 lecture in case 2.  If you are interested in",
+        "metrics": {
+            "nli": 0.07396627217531204,
+            "verifier": 3.14883333,
+            "acr": 1.0,
+            "bleu": 0.060004924528668714
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text b06716ab49: available on request, see README]",
+        "reference": "[PeerWise text 50e291f462: available on request, see README]",
+        "best_explanation": "Light touch, pain, temperature are all on the contralateral side of the body. Vibration, proprioception and motor control are all on the ipsilateral side of the body.  Source: Dr McCarthy Serious Injury and Spinal Cord Injury Lecture. Case 13.  Also agreed with Dr Johnson's Spinal Cord Injury lecture.  Ipsilateral = close to the injury; contralateral = on the opposite side of the injury.   I hope this helps for anyone else struggling with this!  Remember the rule:  C - contralateral, I - ipsilateral, L - loss of function A - axonotmesis, I - axonotmesis, C - neuropraxia, I - neuropraxia, C - axonotmesis, I - neuropraxia Axonotmesis: - loss of both motor and sensory function Neuropraxia: - only loss of sensory function  Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2977855/table/T1/ The table above shows the loss of function based on the level of injury. The above link is a really useful resource for understanding the different types of injury and the level of function loss.  I hope this helps you all! Let me know if you have any questions.  Dr McCarthy Serious Injury and Spinal Cord Injury Lecture. Case 13.  Dr Johnson's Spinal Cord Injury lecture.  Dr Johnson's Neurophysiology lecture.  These resources were really helpful in understanding the loss of function in spinal cord injury.  I hope this helps you all!  Let me know if you have any questions.  Dr McCarthy Serious Injury and Spinal Cord Injury Lecture. Case 13.  Dr Johnson's Spinal Cord Injury lecture.  Dr Johnson's Neurophysiology lecture.  These resources were really helpful in understanding the loss of function in spinal cord injury.  I hope this helps you all!  Let me know if you have any questions.  Dr McCarthy Serious Injury and Spinal Cord Injury Lecture. Case 1",
+        "metrics": {
+            "nli": 0.00340835889801383,
+            "verifier": 3.17833333,
+            "acr": 1.0,
+            "bleu": 0.01630577693785175
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 56cf337388: available on request, see README]",
+        "reference": "[PeerWise text 80afc00151: available on request, see README]",
+        "best_explanation": "Flashbacks - reliving the past trauma in your mind, this is a common symptom of PTSD. Avoidance - Gemma is avoiding using the kettle and cooker, and is distressed when her mother uses the microwave, this is a common symptom of PTSD.  Anxiety - Gemma is anxious when the train goes past, this is a common symptom of Generalised Anxiety Disorder.  Panic - Gemma has had a panic attack in the past, this is a common symptom of Panic disorder.  Paranoid Schizophrenia - no symptoms of this in the case.  Adjustment disorder - this is a short term stress related disorder, Gemma has had the symptoms for more than 3 months, this is therefore not the correct diagnosis.  Social Anxiety - no symptoms of this in the case.  Social Anxiety is a common symptom of Generalised Anxiety Disorder.  Obsessive Compulsive Disorder - no symptoms of this in the case.  OCD is characterised by recurrent, persistent, intrusive thoughts (obsessions), and repetitive behaviours or mental acts (compulsions), Gemma does not have these symptoms.  Post Traumatic Stress Disorder - correct diagnosis.  PTSD is a psychological injury that occurs in response to experiencing or witnessing a traumatic or distressing event, the symptoms are: - Flashbacks- Nightmares- Distressing thoughts- Avoidance- Emotional numbness- Hyperarousal (easily startled, irritable, aggressive)   Source: Case 12 Learning Outcome H10 'Understand the range of anxiety states, their severity and the features of each, including: - Generalised Anxiety Disorder - Panic Disorder - Social Anxiety - Obsessive Compulsive Disorder - Post Traumatic Stress Disorder'  Source: 'Anxiety' lecture in Case 12 'Anxiety and Mood' lecture.  Source: 'Mental State Exam' lecture.  Source: 'Psychopathology' lecture.  Source: 'Psychopathology' lecture.  Source: '",
+        "metrics": {
+            "nli": 0.8867615461349487,
+            "verifier": 3.17,
+            "acr": 1.0,
+            "bleu": 0.0031031518582235614
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 325d646af7: available on request, see README]",
+        "reference": "[PeerWise text b321fae5a4: available on request, see README]",
+        "best_explanation": "A- A deletion resulting in one less chromosome than the normal amount.  B- An extra copy of all chromosomes, resulting in 3x the normal amount of chromosomes.  C- An extra copy of some chromosomes, resulting in 2x the normal amount of chromosomes.  D- Correct.  E- A made up.  From Biggs and Tischler: Chromosomal Abnormalities and Birth Defects lecture.  Multichromosomaly is when there is an extra copy of a specific chromosome(s).  Chromosomal Abnormalities- lecture, case 7.  Aneuploidy refers to an abnormal number of chromosomes in the reproductive cells.  This can be due to either a deletion or an addition of a chromosome.   Monosomy= 1 less than normal number of chromosomes Triploidy= 3 times the normal number of chromosomes.  Can result in miscarriage or stillbirth.  Polyploidy= 2 or more times the normal number of chromosomes.  Most miscarriages result from chromosomal abnormalities, in particular, triploidy and diandry (24 chromosomes- half normal, half sex chromosomes).  Aneuploidy can result in miscarriage or stillbirth, but it can also result in congenital malformations and birth defects.  This occurs in 15-20% of miscarriages and 5-10% of birth defects.   Chromosomal Abnormalities and Birth Defects- lecture, case 7.  Chromosomes are abnormal in 70-80% of miscarriages and 20-30% of birth defects.  Half of these are due to monosomy.  Triploidy and diandry are associated with miscarriage and stillbirth.  Chromosomal abnormalities can be diagnosed by amniocentesis, chorionic villus sampling or by ultrasound.   There is a 1 in 2 chance of being aneuploid.  Most aneuploid",
+        "metrics": {
+            "nli": 0.004050934687256813,
+            "verifier": 3.14333333,
+            "acr": 1.0,
+            "bleu": 0.04111762706815134
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1f6a597142: available on request, see README]",
+        "reference": "[PeerWise text 13979b4343: available on request, see README]",
+        "best_explanation": "History - 3 (hypertrophy, HCM, family history of heart disease)Notes - 2 (septum over 30mm, high risk of sudden cardiac death)Risk factors - 5 in total (4 from history, 1 from notes)Needs to have 2 of the following to be classed as high risk - hypertrophy, family history of heart disease, abnormal septum, under 50 and high risk of sudden cardiac death.  He has 3 risk factors, so is not classed as high risk.  A - 4 and 1 - incorrect, patient would need 2 more risk factors to be high riskC - 3 and 1 - incorrect, third risk factor is not from the historyD - 2 and 2 - incorrect, patient is not classed as high riskE - 4 and 2 - incorrect, fourth risk factor is not from the history.  patient would need an abnormal septum or to be classed as high risk to be considered as high risk.  30mm septum is classed as hypertrophy, not high risk.  30mm septum + 2 other risk factors needed to be classed as high risk.  patient has 30mm septum and is high risk, but not 2 other risk factors.  3 other risk factors needed to be classed as high risk.  2 other risk factors + being under 50 needed to be classed as high risk.  2 other risk factors + being under 50 + high risk of sudden cardiac death needed to be classed as high risk.  2 other risk factors + being under 50 + high risk of sudden cardiac death + abnormal septum needed to be classed as high risk.  2 other risk factors + being under 50 + high risk of sudden cardiac death + abnormal septum + hypertrophy needed to be classed as high risk.  2 other risk factors + being under 50 + high risk of sudden cardiac death + abnormal septum + hypertrophy + family history of heart disease needed to be classed as high risk.  2 other risk factors + being under 50 + high risk of sudden cardiac death + abnormal septum + hypertrophy + family history of heart disease + other risk factor needed to be classed as high risk.",
+        "metrics": {
+            "nli": 0.9396077990531921,
+            "verifier": 3.17833333,
+            "acr": 0.0,
+            "bleu": 0.05033838144421229
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 43d89edc0c: available on request, see README]",
+        "reference": "[PeerWise text 2051055cdb: available on request, see README]",
+        "best_explanation": "When a person takes 3g of salt, water will enter the diluted blood through osmosis, causing blood osmolality to increase. As blood osmolality increases, there will be a decrease in ADH levels, and a decrease in GFR. GFR remains same in a hydrated individual.  In a dehydrated individual, ADH levels would increase, and GFR would increase to conserve water.  A decrease in blood osmolality would occur through the process of sweating, urination, and insensible water loss.  A decrease in ADH levels would occur due to the fact that the osmoreceptors in the hypothalamus would not be stimulated as there is still an adequate blood supply to the hypothalamus.  A decrease in GFR would occur as a result of the decreased blood volume, as the kidneys rely on blood flow to conserve water.  In a hydrated individual, all three would remain constant.  Blood osmolality remains constant as there is a constant supply of water to the diluted blood.  ADH levels remain same as there is a constant blood supply to the hypothalamus.  GFR remains same as there is a constant blood supply to the kidneys.  Case 12 plenary 1, fluid balance and osmolarity lecture.  Hope this helps :)",
+        "metrics": {
+            "nli": 0.04993591085076332,
+            "verifier": 3.16833333,
+            "acr": 0.6666666666666666,
+            "bleu": 0.03348331969843784
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 8d59c90adc: available on request, see README]",
+        "reference": "[PeerWise text a0283819bc: available on request, see README]",
+        "best_explanation": "From Coffey lecture in case 7.  Lithium inhibits vasculogenesis, the process of creating new blood vessels from endothelial cells. This has implications in the development of the embryo, as without this process the embryo will not be able to obtain the necessary nutrients to grow.  Angiogenesis - the formation of new blood vessels from pre-existing vessels. Arborisation - the process of branching of blood vessels to reach all parts of an organ. Haematopoiesis - the process of blood cell formation, including erythrocytes (red blood cells), leukocytes (white blood cells), and thrombocytes (platelets). Somatogenesis - the process of the development of the body from the egg until the end of the fetal period.  Reference: Coffey Lecture, Case 7, Teratology.  Further details can be found in Dave Wilson's lecture on Congenital Malformations and Teratology, as well as in the textbook 'Teratology' by Moore and Persaud.  Note: The drug inhibiting angiogenesis is not mentioned in Dave Wilson's lecture, however it is mentioned in the textbook 'Teratology' by Moore and Persaud.  Information from Case 7 lecture and 'Teratology' by Moore and Persaud.  Dave Wilson's lecture focuses on congenital malformations and teratology, whereas the Case 7 lecture focuses on the effects of drugs on pregnancy.  Dave Wilson's lecture is highly recommended, as it provides a good background on the subject, and is a very interesting topic.  'Teratology' by Moore and Persaud is also a very useful textbook to refer to.  (Please note that the lecture is not available on VLE as it is not recorded.)  (Also, this is the first time I've written a question, so please bear with me, I've tried to make it as clear as possible!)  Case 7 Phase 3 Lecture, Dave Wilson's lecture on Congenital Malformations and Teratology, and 'Teratology' by Moore and Persaud.  Further details can be found in Dave Wilson's lecture on Congenital Malformations and Teratology, as well as in",
+        "metrics": {
+            "nli": 0.00722731975838542,
+            "verifier": 3.16833333,
+            "acr": 1.0,
+            "bleu": 0.05166474624980299
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 409a3d9cdf: available on request, see README]",
+        "reference": "[PeerWise text 1a61d15d5b: available on request, see README]",
+        "best_explanation": "All of the above, except for type 2 diabetes, can cause Addison's disease.  Type 2 diabetes is the most common cause of Acute adrenal crisis however.  Tuberculosis is the most common cause of chronic adrenal insufficiency.  Sarcoidosis is a chronic adrenal insufficiency which often goes on to become a chronic destructive process in the adrenal glands.  All of the above, except for metastatic cancer, can cause adrenal crisis.  Haemochromatosis is a cause of secondary adrenal insufficiency.  (Information taken from Dr Coffey's Lecture - Case 12) Addison's Disease is also known as primary adrenal insufficiency.  In secondary adrenal insufficiency, the adrenal glands are damaged due to another disease (e.g. haemochromatosis).  In contrast, in Addison's disease, the adrenal glands are damaged due to a primary disease of the glands themselves (e.g. autoimmune adrenalitis, bilateral adrenal tumours).  Dr Coffey's Lecture - Case 12, slide 11.  (This information is also in Dr Alex Murray's Lecture - Case 12, slide 11.) For further reading: https://www.ncbi.nlm.nih.gov/books/NBK537187/ https://www.ncbi.nlm.nih.gov/books/NBK537187/https://www.ncbi.nlm.nih.gov/books/NBK537187/ https://www.ncbi.nlm.nih.gov/books/NBK537187/https://www.ncbi.nlm.nih.gov/books/NBK537187/https://www.ncbi.nlm.nih.gov/books/NBK537187/https://www.ncbi.nlm.nih.gov/books/NBK537187/https://www.ncbi.nlm.nih.gov/books/NBK",
+        "metrics": {
+            "nli": 0.7807934880256653,
+            "verifier": 3.16833333,
+            "acr": 1.0,
+            "bleu": 0.010223520677121952
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 16f0aeea1d: available on request, see README]",
+        "reference": "[PeerWise text ce80e9050a: available on request, see README]",
+        "best_explanation": "The correct answer is C.  This lady has Turner Syndrome. This would be picked up on a routine karyotype test. It is characterised by short stature, neck webbing, low-set ears and a lack of development of sexual characteristics. It is the most common chromosomal disorder affecting females. The testes are streak ovaries and the lack of sexual development is due to the absence of sex steroids. Patients are usually asymptomatic until puberty. Common problems include primary amenorrhoea, infertility and recurrent abscesses due to impaired immune function. Treatment involves replacement of sex steroids and use of human growth hormone to increase height. Growth hormone is used in childhood to increase adult height.  A - Edwards Syndrome B - Down SyndromeD - Klinefelter SyndromeE - Patau Syndrome / Trisomy 13   Information from Case 7 - Disorders of Sex Development and Chromosomal Abnormalities Lecture.   Dr Coffey's Coffey Lecture - Case 7 - Disorders of Sex Development and Chromosomal Abnormalities.pptx 1. Trisomy 18 (Edwards Syndrome) - characterised by developmental delay, microcephaly, seizures, protruding abdomen, low-set ears, single palmar crease. 2. Down Syndrome - characterised by trisomy of chromosome 21, developmental delay, mosaicism, single palmar crease, epicanthic folds, low-set ears. 3. Klinefelter Syndrome - characterised by XXY, tall stature, gynecomastia, infertility, shyness, motor clumsiness, speech problems. 4. Patau Syndrome / Trisomy 13 - characterised by developmental delay, severe microcephaly, holoprosencephaly, seizures, neural tube defect, low set ears, single palmar crease. 5. Turners Syndrome - characterised by 45 X, short stature, neck webbing, low set ears, streak ovaries, primary amenorrhoea",
+        "metrics": {
+            "nli": 0.0020609817001968622,
+            "verifier": 3.17833333,
+            "acr": 0.0,
+            "bleu": 0.014175780224133058
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d9a748901a: available on request, see README]",
+        "reference": "[PeerWise text 3d3b39d1e7: available on request, see README]",
+        "best_explanation": "D - correct, this deletion causes PWS. It is the most common deletion to cause PWS.  A - this deletion causes Angelman Syndrome.  B - this deletion causes DiGeorge Syndrome.  C - this deletion causes Smith-Magenis Syndrome.  E - this deletion causes B\u00f6rjeson-Forssman-Lehman Syndrome. 15q11-q13 deletion causes PWS, and is the most common deletion to cause this condition. It is inherited in an imprinted manner, meaning that if one parent passes on the deleted chromosome 15, their child will have PWS. The same parent will also have the traits of PWS, but they will not have the syndrome itself. If the other parent passes on the deleted chromosome 15, their child will not have PWS. However, they may have the traits of the syndrome, as it is inherited in an imprinted manner. Parents who have a child with PWS have a 25% chance of having another child with PWS, and a 50% chance of being a carrier. Children of affected individuals have a 50% chance of inheriting the deleted chromosome 15, and therefore PWS. However, as it is inherited in an imprinted manner, they will not have the syndrome themselves. http://www.nhs.uk/conditions/prader-willi-syndrome/Pages/Introduction.aspx#close-modal-container http://www.genome.gov/19550286/Prader-Willi-Syndrome/About/Introduction.html http://www.nhs.uk/conditions/angelman-syndrome/Pages/Introduction.aspx#close-modal-container http://www.genome.gov/19550301/Angelman-Syndrome/About/Introduction.html http://www.nhs.uk/conditions/smith-magenis-syndrome/Pages/Introduction.aspx#close-modal-container http://www.genome.gov/19550298/Smith-Magenis-Syndrome/About/Introduction.html http://www.n",
+        "metrics": {
+            "nli": 0.4671475887298584,
+            "verifier": 3.11333333,
+            "acr": 1.0,
+            "bleu": 0.004982197823348507
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 22e31feda4: available on request, see README]",
+        "reference": "[PeerWise text 4021f0b86f: available on request, see README]",
+        "best_explanation": "Coeliac disease causes osmotic diarrhoea as the small intestine is unable to absorb water from the chyme, due to damage to the villi. This is because the villi are flattened and the brush border enzymes are reduced in number. The brush border enzymes break down the large molecules from the chyme into smaller ones, which are then absorbed by the enterocytes. However, since there are fewer enterocytes (due to the damage to the villi), there is less surface area for absorption. The unabsorbed water is then drawn into the lumen of the GI tract by the osmotic effect of the unabsorbed molecules, resulting in diarrhoea. Giardia infection can also cause osmotic diarrhoea as the parasite produces a lot of osmotic material. Vaccines for Cholera and E. coli are available. There is no vaccine for Crohn's or Coeliac disease, but a cure for Cholera is imidazole (antibiotic) and oral rehydration therapy. Source: Plenary 1 of Case 11 'Enteric fever and diarrhoea' from 'Infectious Diarrhoea' lecture. This is the same as 'Acute abdominal pain and diarrhoea' plenary from Case 11, but with a different title.  This information is also in the 'Infectious Diarrhoea' lecture from Case 11. The same information is in the 'Acute abdominal pain and diarrhoea' lecture, but with a different title.  This information is also in the 'Enteric fever and diarrhoea' lecture from Case 11.  This information is also in the 'Acute abdominal pain and diarrhoea' lecture, but with a different title.  This information is also in the 'Enteric fever and diarrhoea' lecture from Case 11.  This information is also in the 'Acute abdominal pain and diarrhoea' lecture, but with a different title.  This information is also in the 'Enteric fever and diarrhoea' lecture from Case 11.  This information is also in the 'Acute abdom",
+        "metrics": {
+            "nli": 0.057804275304079056,
+            "verifier": 3.16833333,
+            "acr": 1.0,
+            "bleu": 0.010516344085172564
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ca0f4f842e: available on request, see README]",
+        "reference": "[PeerWise text b034a1e612: available on request, see README]",
+        "best_explanation": "Vaccine Age given Meningitis C 2 months old Rotavirus 2 months old MMR 1 year old (given as a single booster at 1 year if under 5 years old)  Pneumococcal 2 months old (given as a single booster at 1 year if under 5 years old)  Hib/Men C 2 months old (given as a single booster at 1 year if under 5 years old)  Influenza 2 years old (given as a single booster at 3 years if under 5 years old)  whooping cough 3 months old (given as a single booster at 4 months if under 5 years old)  MMR 1 year old (given as a single booster at 1 year if under 5 years old)  Pneumococcal 2 months old (given as a single booster at 1 year if under 5 years old)  Hib/Men C 2 months old (given as a single booster at 1 year if under 5 years old)  Influenza 2 years old (given as a single booster at 3 years if under 5 years old)  whooping cough 3 months old (given as a single booster at 4 months if under 5 years old)  MMR 1 year old (given as a single booster at 1 year if under 5 years old)  Pneumococcal 2 months old (given as a single booster at 1 year if under 5 years old)  Hib/Men C 2 months old (given as a single booster at 1 year if under 5 years old)  Influenza 2 years old (given as a single booster at 3 years if under 5 years old)  whooping cough 3 months old (given as a single booster at 4 months if under 5 years old)  MMR 1 year old (given as a single booster at 1 year if under 5 years old)  Pneumococcal 2 months old (given as a single booster at 1 year if under 5 years old)  Hib/Men C 2 months old (given as a",
+        "metrics": {
+            "nli": 0.9045331478118896,
+            "verifier": 3.14833333,
+            "acr": 1.0,
+            "bleu": 0.00120579777898159
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3167c998f1: available on request, see README]",
+        "reference": "[PeerWise text 4ac183c333: available on request, see README]",
+        "best_explanation": "A turning point is a life event that produces a lasting shift in the life course trajectory. They are relatively rare and often involve a change in direction or a change in the level of ambition. Turning points can be positive or negative and may involve personal, social or occupational aspects of life. Examples include: marriage, divorce, the birth of children, retirement, death of a partner, a change in career, a change in health, a move to a new home, winning the lottery, a major accident or discovery. Births, deaths and marriages are considered to be \u2018critical\u2019 or \u2018significant\u2019 life events, although not necessarily turning points. Critical events are life events that have serious long lasting effects, such as a change in personality, a change in values, a change in social role or a change in the level of aspiration. An example of a critical event would be a major accident or illness. An example of a turning point would be a person who, as a result of a serious illness, changes career from a high-flying corporate lawyer to a community legal worker, as a result of a change in values. A turning point can be seen as a departure from prior roles and statuses, whereas a critical event may or may not involve a change in roles and statuses. Critical events may involve multiple transitions, whereas turning points involve a distinct departure from prior roles and statuses. Turning points are relatively rare and involve a change in direction or a change in the level of ambition, whereas critical events may or may not involve a change in direction or a change in the level of ambition, but do involve a change in personality, values, social role or aspirations. Critical events can be positive or negative, whereas turning points are often positive, although they can be negative. Critical events can be long lasting, whereas turning points are often long lasting, although they can be relatively short lived. Critical events can involve multiple transitions, whereas turning points involve a distinct departure from prior roles and statuses. Critical events may involve the patriarchal male and ultimately result in the great oppression of women and ethnics, whereas turning points are more likely to be positive and involve a change in direction or a change in the level of ambition. Source: http://www.soc.surrey.ac.uk/s4/social_policy/read",
+        "metrics": {
+            "nli": 0.9792288541793823,
+            "verifier": 3.11333333,
+            "acr": 1.0,
+            "bleu": 0.11263054097706174
+        }
+    }
+]

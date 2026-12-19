@@ -1,0 +1,1302 @@
+[
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a3bf00f744: available on request, see README]",
+        "reference": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "best_explanation": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text dcd2e479cc: available on request, see README]",
+        "metrics": {
+            "nli": 0.9939444661140442,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 09ab943971: available on request, see README]",
+        "reference": "[PeerWise text 7211d6eee5: available on request, see README]",
+        "best_explanation": "True, identifying the problem can be quite difficult, thus reviewing the sample and the methods used to obtain the sample are necessary when trying to identify the reason for results. Poor quality DNA in particular is very common when sequencing plasmid DNA templates, thus, reviewing the sample and the methods used to obtain it are necessary when trying to identify the reason for the results.",
+        "Generated_Explanation": "True, identifying the problem can be quite difficult, thus reviewing the sample and the methods used to obtain the sample are necessary when trying to identify the reason for results. Poor quality DNA in particular is very common when sequencing plasmid DNA templates, thus, reviewing the sample and the methods used to obtain it are necessary when trying to identify the reason for the results.",
+        "metrics": {
+            "nli": 0.0006726047722622752,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.4781800825605131
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1c41634b51: available on request, see README]",
+        "reference": "[PeerWise text b78cebcfc5: available on request, see README]",
+        "best_explanation": "DNA polymerases NEED a primer to begin replication  AZT is able to terminate growing viral DNA chains because DNA polymerases have an inherent reverse transcriptase function.  DNA polymerases themselves are not responsible for the termination of replication, rather they depend on the presence of a primer to begin replication.  Thus, the answer is FALSE.",
+        "Generated_Explanation": "DNA polymerases NEED a primer to begin replication  AZT is able to terminate growing viral DNA chains because DNA polymerases have an inherent reverse transcriptase function.  DNA polymerases themselves are not responsible for the termination of replication, rather they depend on the presence of a primer to begin replication.  Thus, the answer is FALSE.",
+        "metrics": {
+            "nli": 0.0007213612552732229,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.12955631922436714
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a1004e29e6: available on request, see README]",
+        "reference": "[PeerWise text 03d2cbacd1: available on request, see README]",
+        "best_explanation": "True. The process of selecting the origin site occurs in the G1 phase. At this stage pre-replicative complexes (pre-RCs) gather and wait until the cell transitions to the S phase. The S phase is where replication of DNA starts.",
+        "Generated_Explanation": "True. The process of selecting the origin site occurs in the G1 phase. At this stage pre-replicative complexes (pre-RCs) gather and wait until the cell transitions to the S phase. The S phase is where replication of DNA starts.",
+        "metrics": {
+            "nli": 0.9877690672874451,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.8567579936425901
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4a637b5695: available on request, see README]",
+        "reference": "[PeerWise text 7f05286a46: available on request, see README]",
+        "best_explanation": "[PeerWise text 7f05286a46: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 7f05286a46: available on request, see README]",
+        "metrics": {
+            "nli": 0.8938790559768677,
+            "verifier": 2.81232222,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 157b73fb5d: available on request, see README]",
+        "reference": "[PeerWise text 70602b7842: available on request, see README]",
+        "best_explanation": "[PeerWise text 70602b7842: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 70602b7842: available on request, see README]",
+        "metrics": {
+            "nli": 0.987065851688385,
+            "verifier": 2.55,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 489e1bc071: available on request, see README]",
+        "reference": "[PeerWise text de4ba0df50: available on request, see README]",
+        "best_explanation": "DNA helicase breaks the hydrogen bonds between the complementary bases in DNA.",
+        "Generated_Explanation": "DNA helicase breaks the hydrogen bonds between the complementary bases in DNA.",
+        "metrics": {
+            "nli": 0.9928667545318604,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c283c0ae4b: available on request, see README]",
+        "reference": "[PeerWise text 6389a1a036: available on request, see README]",
+        "best_explanation": "The sigma subunit is specialised to detect where the consensus sequence is. The sigma subunit is attached to the core enzyme and it is responsible for the detection of the promoter sequence and the initiation of the unwinding process. The core enzyme is accompanied by other enzymes which help to catalyse the transcription process. These enzymes include DNA polymerase I which is responsible for the addition of deoxynucleoside triphosphates to the region downstream of the promoter sequence and DNA Polymerase III which is responsible for the extension of the nucleotide sequence.",
+        "Generated_Explanation": "The sigma subunit is specialised to detect where the consensus sequence is. The sigma subunit is attached to the core enzyme and it is responsible for the detection of the promoter sequence and the initiation of the unwinding process. The core enzyme is accompanied by other enzymes which help to catalyse the transcription process. These enzymes include DNA polymerase I which is responsible for the addition of deoxynucleoside triphosphates to the region downstream of the promoter sequence and DNA Polymerase III which is responsible for the extension of the nucleotide sequence.",
+        "metrics": {
+            "nli": 0.002122261328622699,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.029319646613814098
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text eefdeacfca: available on request, see README]",
+        "reference": "[PeerWise text dd88e79128: available on request, see README]",
+        "best_explanation": "Hydroelectricity is similar to our metabolism. It stores water in a reservoir. Water is released from a reservoir to flow through a turbine spinning it, which in turn activates a generator which produces electricity.  Which components of this system best represents those of our metabolism.  Hydroelectricity = our metabolism Fuels are broken down, such as fatty acids and carbohydrates.White adipose tissue is where fuels are stored.Electron transport chain = ETCF0 channel = ATP synthaseReservoir = CytoplasmTurbine = ETCGeneator = ATP",
+        "Generated_Explanation": "Hydroelectricity is similar to our metabolism. It stores water in a reservoir. Water is released from a reservoir to flow through a turbine spinning it, which in turn activates a generator which produces electricity.  Which components of this system best represents those of our metabolism.  Hydroelectricity = our metabolism Fuels are broken down, such as fatty acids and carbohydrates.White adipose tissue is where fuels are stored.Electron transport chain = ETCF0 channel = ATP synthaseReservoir = CytoplasmTurbine = ETCGeneator = ATP",
+        "metrics": {
+            "nli": 0.0006424724124372005,
+            "verifier": 2.5555555,
+            "acr": 0.9230769230769231,
+            "bleu": 0.046922252715091525
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 64594aec10: available on request, see README]",
+        "reference": "[PeerWise text 148979f698: available on request, see README]",
+        "best_explanation": "100 ul of a solution has a lower absorbance than 200 ul of the same solution.",
+        "Generated_Explanation": "100 ul of a solution has a lower absorbance than 200 ul of the same solution.",
+        "metrics": {
+            "nli": 0.0017363481456413865,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.00041494648011530225
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3e79697164: available on request, see README]",
+        "reference": "[PeerWise text eae8157cf0: available on request, see README]",
+        "best_explanation": "Strong promoters are similar to the consensus sequence which is several copies of a specific sequence of nucleotides or amino acids found in the different locations.Weak promoters do not have a very good fit to the sigma sub-unit on the holoenzyme and therefore do not get transcribed as often as strong promotersThe sigma sub-unit is found on the holoenzyme of RNA polymerase",
+        "Generated_Explanation": "Strong promoters are similar to the consensus sequence which is several copies of a specific sequence of nucleotides or amino acids found in the different locations.Weak promoters do not have a very good fit to the sigma sub-unit on the holoenzyme and therefore do not get transcribed as often as strong promotersThe sigma sub-unit is found on the holoenzyme of RNA polymerase",
+        "metrics": {
+            "nli": 0.9931360483169556,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.8767600985439431
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ff2f774293: available on request, see README]",
+        "reference": "[PeerWise text 64c25e16d2: available on request, see README]",
+        "best_explanation": "true",
+        "Generated_Explanation": "true",
+        "metrics": {
+            "nli": 0.0007312982925213873,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 12b20d676a: available on request, see README]",
+        "reference": "[PeerWise text ecbb932121: available on request, see README]",
+        "best_explanation": "This statement may be false may be true depending on how it is interpreted.  The statement may be interpreted as stating that the use of methylated cytosine as opposed to uracil will prevent or minimise the occurrence of mutations in DNA.  The statement may be false as the presence of methylated cytosine does not prevent or minimise the occurrence of mutations in DNA, but rather just increases the amount of deamination that needs to occur for the Uracil to be detected.  The reason why I chose to release this statement is because it is quite commonly believed (at least, in my case) that the presence of methylated cytosine adds some sort of protection from deamination that may occur from external or internal factors.  This question aims to confront that belief and to make us question whether the presence of methylated cytosine actually helps in detecting and repairing mutations that may arise from deamination.",
+        "Generated_Explanation": "This statement may be false may be true depending on how it is interpreted.  The statement may be interpreted as stating that the use of methylated cytosine as opposed to uracil will prevent or minimise the occurrence of mutations in DNA.  The statement may be false as the presence of methylated cytosine does not prevent or minimise the occurrence of mutations in DNA, but rather just increases the amount of deamination that needs to occur for the Uracil to be detected.  The reason why I chose to release this statement is because it is quite commonly believed (at least, in my case) that the presence of methylated cytosine adds some sort of protection from deamination that may occur from external or internal factors.  This question aims to confront that belief and to make us question whether the presence of methylated cytosine actually helps in detecting and repairing mutations that may arise from deamination.",
+        "metrics": {
+            "nli": 0.0014016564236953855,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.03875281935400291
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e08e1d9c1a: available on request, see README]",
+        "reference": "[PeerWise text 10c82a67b1: available on request, see README]",
+        "best_explanation": "Dideoxynucleotides have one less hydroxyl group on the 3\u2019 carbon of the sugar ring They are not different, otherwise you would have to buy two types of nucleotides",
+        "Generated_Explanation": "Dideoxynucleotides have one less hydroxyl group on the 3\u2019 carbon of the sugar ring They are not different, otherwise you would have to buy two types of nucleotides",
+        "metrics": {
+            "nli": 0.0006041898159310222,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.034166931200147924
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 51bdd7e6b3: available on request, see README]",
+        "reference": "[PeerWise text 2573e984c5: available on request, see README]",
+        "best_explanation": "[PeerWise text 2573e984c5: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 2573e984c5: available on request, see README]",
+        "metrics": {
+            "nli": 0.9947730898857117,
+            "verifier": 2.55555555,
+            "acr": 0.8333333333333334,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bb5d0a4d0d: available on request, see README]",
+        "reference": "[PeerWise text 1e2a82b1e2: available on request, see README]",
+        "best_explanation": "D is the correct answer.  This is because big data, however unlikely it may seem, contains within it information that is useful to computers. This is particularly true of artificial intelligence that, in combination with big data, is a powerful tool that can have wide-reaching applications and effects. Take for example the example of using big data to detect cancerous cells where, according to the article \u201cArtificial intelligence could help diagnose cancer and predict survival\u201d;\u201cUsing artificial intelligence to diagnose cancer and predict survival is promising, but it\u2019s early days,\u201d cautions Dr. Flanagan. \u201cIt\u2019s difficult to gather the data required to train an AI model, and there are still lots of problems with accuracy and applicability that need to be worked through.\u201dThere is no doubt that the collection of data on such a large scale, in ways that computers find useful, has the potential to revolutionise many things, from healthcare to employment. However, as the article emphasises, there is a lot of work that still needs to be done. Nonetheless, big data and artificial intelligence is a combination that is sure to lead to some extremely helpful discoveries in the future.",
+        "Generated_Explanation": "D is the correct answer.  This is because big data, however unlikely it may seem, contains within it information that is useful to computers. This is particularly true of artificial intelligence that, in combination with big data, is a powerful tool that can have wide-reaching applications and effects. Take for example the example of using big data to detect cancerous cells where, according to the article \u201cArtificial intelligence could help diagnose cancer and predict survival\u201d;\u201cUsing artificial intelligence to diagnose cancer and predict survival is promising, but it\u2019s early days,\u201d cautions Dr. Flanagan. \u201cIt\u2019s difficult to gather the data required to train an AI model, and there are still lots of problems with accuracy and applicability that need to be worked through.\u201dThere is no doubt that the collection of data on such a large scale, in ways that computers find useful, has the potential to revolutionise many things, from healthcare to employment. However, as the article emphasises, there is a lot of work that still needs to be done. Nonetheless, big data and artificial intelligence is a combination that is sure to lead to some extremely helpful discoveries in the future.",
+        "metrics": {
+            "nli": 0.024959130212664604,
+            "verifier": 3.1892559,
+            "acr": 0.8461538461538461,
+            "bleu": 0.02072840237132949
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1b313c8120: available on request, see README]",
+        "reference": "[PeerWise text 0b30ecde19: available on request, see README]",
+        "best_explanation": "The author's explanation is in the responses of one of the group's comments.",
+        "Generated_Explanation": "The author's explanation is in the responses of one of the group's comments.",
+        "metrics": {
+            "nli": 0.9741384387016296,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text caa3df04fd: available on request, see README]",
+        "reference": "[PeerWise text 224ed73861: available on request, see README]",
+        "best_explanation": "Enhancer DNA sequences recruit RNA polymerase 2 to facilitate transcription while promoter sequences recruit factors to promote the process of transcription. This is false as enhancer sequences do not recruit RNA polymerase 2, instead recruit transcription factors that help the binding of RNA polymerase 2 to the DNA template strand.  Promoter sequences are cis-acting elements that are required for the recruitment of RNA polymerase 2 in transcription. The term cis-acting element refers to DNA sequences that are required for the binding of RNA polymerase 2 to the DNA template strand.",
+        "Generated_Explanation": "Enhancer DNA sequences recruit RNA polymerase 2 to facilitate transcription while promoter sequences recruit factors to promote the process of transcription. This is false as enhancer sequences do not recruit RNA polymerase 2, instead recruit transcription factors that help the binding of RNA polymerase 2 to the DNA template strand.  Promoter sequences are cis-acting elements that are required for the recruitment of RNA polymerase 2 in transcription. The term cis-acting element refers to DNA sequences that are required for the binding of RNA polymerase 2 to the DNA template strand.",
+        "metrics": {
+            "nli": 0.07300186902284622,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.09793764577592315
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1feb78c75f: available on request, see README]",
+        "reference": "[PeerWise text c5afbd14a6: available on request, see README]",
+        "best_explanation": "1. reverse cholesterol transport - high LDL would mean that there is more cholesterol being transported to peripheral tissue. HDL would carry excess cholesterol in peripheral tissue back to the liver.2. HMG-CoA reductase - rate limiting enzyme in cholesterol synthesis. If you want to reduce the production of cholesterol, you should inhibit HMG-CoA reductase.3. intake \"statins\" which inhibit HMG-CoA reductase - \"statins\" is a type of drugs that inhibit HMG-CoA reductase. If you take \"statins\", it means the inhibition of HMG-CoA reductase. Therefore reduce the cholesterol production.",
+        "Generated_Explanation": "1. reverse cholesterol transport - high LDL would mean that there is more cholesterol being transported to peripheral tissue. HDL would carry excess cholesterol in peripheral tissue back to the liver.2. HMG-CoA reductase - rate limiting enzyme in cholesterol synthesis. If you want to reduce the production of cholesterol, you should inhibit HMG-CoA reductase.3. intake \"statins\" which inhibit HMG-CoA reductase - \"statins\" is a type of drugs that inhibit HMG-CoA reductase. If you take \"statins\", it means the inhibition of HMG-CoA reductase. Therefore reduce the cholesterol production.",
+        "metrics": {
+            "nli": 0.0038366850931197405,
+            "verifier": 5.0,
+            "acr": 0.7777777777777778,
+            "bleu": 0.02593506831319377
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7a511b8fef: available on request, see README]",
+        "reference": "[PeerWise text 25560e0502: available on request, see README]",
+        "best_explanation": "hypoinsulinemia is low insulin, glycogenosis occurs as a response to insulin.",
+        "Generated_Explanation": "hypoinsulinemia is low insulin, glycogenosis occurs as a response to insulin.",
+        "metrics": {
+            "nli": 0.001884130877442658,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.6799584717294223
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 062444a9d0: available on request, see README]",
+        "reference": "[PeerWise text c239929fb4: available on request, see README]",
+        "best_explanation": "[PeerWise text c239929fb4: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text c239929fb4: available on request, see README]",
+        "metrics": {
+            "nli": 0.9898860454559326,
+            "verifier": 2.55222222,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3fa9016ddc: available on request, see README]",
+        "reference": "[PeerWise text 42f3828323: available on request, see README]",
+        "best_explanation": "[PeerWise text 42f3828323: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 42f3828323: available on request, see README]",
+        "metrics": {
+            "nli": 0.9781185984611511,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2d74b82003: available on request, see README]",
+        "reference": "[PeerWise text 8562f57300: available on request, see README]",
+        "best_explanation": "73. What DO you WANT to happen next?  A: ii only -  Correct: The absorbance graph plateaus as all the acetyl-CoA gets used up. This indicates that all the acetyl-CoA is consumed in the reaction.  i only -  Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant.  ii and v - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. iii and iv - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant.  A - Correct: The absorbance graph plateaus as all the acetyl-CoA gets used up. This indicates that all the acetyl-CoA is consumed in the reaction.  B - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant.  C - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. D - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. E - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. 72. What DO you",
+        "Generated_Explanation": "73. What DO you WANT to happen next?  A: ii only -  Correct: The absorbance graph plateaus as all the acetyl-CoA gets used up. This indicates that all the acetyl-CoA is consumed in the reaction.  i only -  Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant.  ii and v - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. iii and iv - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant.  A - Correct: The absorbance graph plateaus as all the acetyl-CoA gets used up. This indicates that all the acetyl-CoA is consumed in the reaction.  B - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant.  C - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. D - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. E - Incorrect: The absorbance graph shows a rising absorbance from 0 to 1 minute, and then a constant absorbance after 1 minute. This indicates that the reaction is progressing as expected, and the rate of the reaction is constant. 72. What DO you",
+        "metrics": {
+            "nli": 0.001879630726762116,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.04443198070586506
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text fa2ba16195: available on request, see README]",
+        "reference": "[PeerWise text 88e6902237: available on request, see README]",
+        "best_explanation": "[PeerWise text 88e6902237: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 88e6902237: available on request, see README]",
+        "metrics": {
+            "nli": 0.9857419729232788,
+            "verifier": 2.5,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c9005751af: available on request, see README]",
+        "reference": "[PeerWise text 307dab8672: available on request, see README]",
+        "best_explanation": "There are 2 parts to this question: The first part is correct and describes the situation when a student successfully cut an oriC site out of an E.coli bacterium. The second part is wrong and describes a situation when someone successfully cut the oriC site out of an E.coli bacterium, but it was re-inserted 300 bases downstream of where it originally was. Since it is not in the original position, it will have issues regarding regulation because it isn't surrounded by the necessary DNA sequences. Further explanation: When E.coli bacteria replicates, the process initiates at the original oriC site. The oriC site is firstly surrounded by the necessary DNA sequences and proteins which allow it to regulate the replication process. Further explanation: The answer is D because when oriC is first inserted into the chromosome, it is surrounded by the necessary DNA sequences which allow it to regulate replication. These sequences are known as the oriC \"wins\" which mean that replication will occur at that location. However, when it is re-inserted 300 bases downstream of where it originally was, it is not in the same position and thus not surrounded by the necessary sequences. This will cause issues regarding regulation and the whole process of replication will happen differently. E is incorrect because the oriC site is not in good condition since it is not surrounded by the necessary sequences. The entire replication process will not happen completely normally since the oriC site is not in the right condition to start regulation. The entire process of regulation is described in detail in the previous version of this question and only the origin site description was changed. Origin site description: The oriC site is a site of origin of replication in E.coli bacteria which is initially 20 bases long and is present on the chromosome. It is firstly surrounded by the necessary DNA sequences which allow it to regulate replication. Lecture 9 Slide 14 Origin site selection in E.coliSource: Lecture 9 Slide 14Origin site selection in E.coli is described as random with some exceptions. Exceptions are that origin sites are not found upstream or downstream of a replication initiation site or within the region of a transcription termination site.Random origin site selection occurs through a trial and error process where multiple",
+        "Generated_Explanation": "There are 2 parts to this question: The first part is correct and describes the situation when a student successfully cut an oriC site out of an E.coli bacterium. The second part is wrong and describes a situation when someone successfully cut the oriC site out of an E.coli bacterium, but it was re-inserted 300 bases downstream of where it originally was. Since it is not in the original position, it will have issues regarding regulation because it isn't surrounded by the necessary DNA sequences. Further explanation: When E.coli bacteria replicates, the process initiates at the original oriC site. The oriC site is firstly surrounded by the necessary DNA sequences and proteins which allow it to regulate the replication process. Further explanation: The answer is D because when oriC is first inserted into the chromosome, it is surrounded by the necessary DNA sequences which allow it to regulate replication. These sequences are known as the oriC \"wins\" which mean that replication will occur at that location. However, when it is re-inserted 300 bases downstream of where it originally was, it is not in the same position and thus not surrounded by the necessary sequences. This will cause issues regarding regulation and the whole process of replication will happen differently. E is incorrect because the oriC site is not in good condition since it is not surrounded by the necessary sequences. The entire replication process will not happen completely normally since the oriC site is not in the right condition to start regulation. The entire process of regulation is described in detail in the previous version of this question and only the origin site description was changed. Origin site description: The oriC site is a site of origin of replication in E.coli bacteria which is initially 20 bases long and is present on the chromosome. It is firstly surrounded by the necessary DNA sequences which allow it to regulate replication. Lecture 9 Slide 14 Origin site selection in E.coliSource: Lecture 9 Slide 14Origin site selection in E.coli is described as random with some exceptions. Exceptions are that origin sites are not found upstream or downstream of a replication initiation site or within the region of a transcription termination site.Random origin site selection occurs through a trial and error process where multiple",
+        "metrics": {
+            "nli": 0.01997648924589157,
+            "verifier": 3.34222522,
+            "acr": 1.0,
+            "bleu": 0.04403701075749256
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e25074fbe5: available on request, see README]",
+        "reference": "[PeerWise text 2f54303925: available on request, see README]",
+        "best_explanation": "3 is the correct answer. This is because the somatic cells (e.g. liver, skin tissue) that were used to clone Dolly were adult cells that had undergone many divisions and thus had very little genetic information left. They could not have been used to produce Dolly as they do not contain enough genetic information for healthy embryonic cells capable of further differentiation. Hence, 2 and 4 are correct. 1 and 3 are incorrect as sperm or egg donor cells could not have been used to produce Dolly, hence 1. Dolly essentially had the same genome as the original cell donor, hence 3. Therefore, 3 is the correct answer.",
+        "Generated_Explanation": "3 is the correct answer. This is because the somatic cells (e.g. liver, skin tissue) that were used to clone Dolly were adult cells that had undergone many divisions and thus had very little genetic information left. They could not have been used to produce Dolly as they do not contain enough genetic information for healthy embryonic cells capable of further differentiation. Hence, 2 and 4 are correct. 1 and 3 are incorrect as sperm or egg donor cells could not have been used to produce Dolly, hence 1. Dolly essentially had the same genome as the original cell donor, hence 3. Therefore, 3 is the correct answer.",
+        "metrics": {
+            "nli": 0.35753047466278076,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0.05755572112390372
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 37fc9a4b65: available on request, see README]",
+        "reference": "[PeerWise text 397fefb4b3: available on request, see README]",
+        "best_explanation": "[PeerWise text 397fefb4b3: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 397fefb4b3: available on request, see README]",
+        "metrics": {
+            "nli": 0.9856835007667542,
+            "verifier": 2.55,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 09f07080b6: available on request, see README]",
+        "reference": "[PeerWise text b7726d0d20: available on request, see README]",
+        "best_explanation": "ADP is in short supply so H/e- cannot move down the electrical transport chain because proton pumps would keep working no matter ATP is being made or not.When ADP is in short supply, H/e- move down the electric transport chain because proton pumps would stop working if the proton gradient is very high.Proton pumps cannot work continuously if the proton gradient is very high, and this in turn prevents H/e- from moving down the electric transport chain.",
+        "Generated_Explanation": "ADP is in short supply so H/e- cannot move down the electrical transport chain because proton pumps would keep working no matter ATP is being made or not.When ADP is in short supply, H/e- move down the electric transport chain because proton pumps would stop working if the proton gradient is very high.Proton pumps cannot work continuously if the proton gradient is very high, and this in turn prevents H/e- from moving down the electric transport chain.",
+        "metrics": {
+            "nli": 0.024947090074419975,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.12552733383509468
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9e5884765b: available on request, see README]",
+        "reference": "[PeerWise text e0154f863e: available on request, see README]",
+        "best_explanation": "True, as the hyperchromic effect of DNA describes that \"the denaturing of DNA destabilizes the base interactions, and thereby increases the UV absorbance\"",
+        "Generated_Explanation": "True, as the hyperchromic effect of DNA describes that \"the denaturing of DNA destabilizes the base interactions, and thereby increases the UV absorbance\"",
+        "metrics": {
+            "nli": 0.0005838746437802911,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.15907880503058078
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f9e354b7ad: available on request, see README]",
+        "reference": "[PeerWise text 6ea21a185b: available on request, see README]",
+        "best_explanation": "[PeerWise text 6ea21a185b: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 6ea21a185b: available on request, see README]",
+        "metrics": {
+            "nli": 0.9916512370109558,
+            "verifier": 2.55,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ebb174dacc: available on request, see README]",
+        "reference": "[PeerWise text 1ac99360d4: available on request, see README]",
+        "best_explanation": "[PeerWise text 1ac99360d4: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 1ac99360d4: available on request, see README]",
+        "metrics": {
+            "nli": 0.9862124919891357,
+            "verifier": 3.33333333,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9cfda1d7a8: available on request, see README]",
+        "reference": "[PeerWise text b7b1be0ae0: available on request, see README]",
+        "best_explanation": "Introns are intervening sequences that are removed to produce mature transcript. Protein truncation or non-functional protein can be one of the effects of mutations within introns. true",
+        "Generated_Explanation": "Introns are intervening sequences that are removed to produce mature transcript. Protein truncation or non-functional protein can be one of the effects of mutations within introns. true",
+        "metrics": {
+            "nli": 0.01803789660334587,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.000904669356627347
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7b547a7d40: available on request, see README]",
+        "reference": "[PeerWise text d7e8f20c8f: available on request, see README]",
+        "best_explanation": "[PeerWise text d7e8f20c8f: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text d7e8f20c8f: available on request, see README]",
+        "metrics": {
+            "nli": 0.9879249334335327,
+            "verifier": 3.1892929,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6177d21eb7: available on request, see README]",
+        "reference": "[PeerWise text bfb66814a3: available on request, see README]",
+        "best_explanation": "[PeerWise text bfb66814a3: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text bfb66814a3: available on request, see README]",
+        "metrics": {
+            "nli": 0.9780963063240051,
+            "verifier": 2.55555555,
+            "acr": 0.7333333333333333,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9a31ee0e0c: available on request, see README]",
+        "reference": "[PeerWise text b54cfcdd87: available on request, see README]",
+        "best_explanation": "[PeerWise text b54cfcdd87: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text b54cfcdd87: available on request, see README]",
+        "metrics": {
+            "nli": 0.9866669774055481,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 0c6fd74bad: available on request, see README]",
+        "reference": "[PeerWise text ff136fd5ed: available on request, see README]",
+        "best_explanation": "22.5% of the fatty acids are oxidised when unsaturated fat is used as the substrate. 22.5% of the fatty acids go into Thiolase. 22.5% of the fatty acids come out of Thiolase as 22.5% of the fatty acids are oxidised. A- Is part of beta oxidation but is not an enzyme that is only associated with unsaturated fat oxidation. \u2206^3,\u2206^2 -enoyl-CoA isomerase is an enzyme that is only associated with unsaturated fat oxidation. When fatty acids are used as the substrate, 10% are oxidised using this enzyme.  Hexokinase is an enzyme that converts glucose into glucose-6-phosphate and is not associated with fatty acid oxidation. C-Hydroxyacyl-CoA isomerase is an enzyme that converts 2-Enoyl-CoA into 3-Enoyl-CoA and is not associated with fatty acid oxidation.",
+        "Generated_Explanation": "22.5% of the fatty acids are oxidised when unsaturated fat is used as the substrate. 22.5% of the fatty acids go into Thiolase. 22.5% of the fatty acids come out of Thiolase as 22.5% of the fatty acids are oxidised. A- Is part of beta oxidation but is not an enzyme that is only associated with unsaturated fat oxidation. \u2206^3,\u2206^2 -enoyl-CoA isomerase is an enzyme that is only associated with unsaturated fat oxidation. When fatty acids are used as the substrate, 10% are oxidised using this enzyme.  Hexokinase is an enzyme that converts glucose into glucose-6-phosphate and is not associated with fatty acid oxidation. C-Hydroxyacyl-CoA isomerase is an enzyme that converts 2-Enoyl-CoA into 3-Enoyl-CoA and is not associated with fatty acid oxidation.",
+        "metrics": {
+            "nli": 0.014010485261678696,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.09392690449485665
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 893fe02ff4: available on request, see README]",
+        "reference": "[PeerWise text 743b198673: available on request, see README]",
+        "best_explanation": "Pluripotent stem cells only have access to the entire genome since they haven't been programmed to be any particular cell. Terminally differentiated cells have access only to the part of the genome that is specialized to them.",
+        "Generated_Explanation": "Pluripotent stem cells only have access to the entire genome since they haven't been programmed to be any particular cell. Terminally differentiated cells have access only to the part of the genome that is specialized to them.",
+        "metrics": {
+            "nli": 0.8115982413291931,
+            "verifier": 2.8571,
+            "acr": 0.0,
+            "bleu": 0.05374007066307616
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 84bf3e851c: available on request, see README]",
+        "reference": "[PeerWise text e455b72854: available on request, see README]",
+        "best_explanation": "Both prokaryotic and eukaryotic translation require initiator codon as a start signal, but only prokaryotic translation requires additional start signal called Shine-Dalgarno sequence. Shine-Dalgarno sequence ensures that multiple protein products can be synthesised from polygenic mRNA in prokaryotes. TRUE. This question tests recall of the key difference in translation start signals between prokaryotes and eukaryotes as well as comprehension of the reason behind the difference.  Translation start signals:Initiator codon (usually AUG, binds to anticodon of first tRNA and forms part of translated region) - required for prokaryotic and eukaryotic translationShine-Dalgarno sequence (purine rich sequence, located upstream of the initiator codon, part of UNtranslated region) - required for prokaryotic translation only because prokaryotic mRNA is polygenic (i.e. one transcript codes for multiple types of proteins, so it has multiple AUG sites to be recognised for translation), without Shine-Dalgarno sequence only the first initiator codon would be recognised and only one type of protein product would be translated from that transcript; each eukaryotic mRNA usually codes for only one type of protein product, therefore Shine-Dalgarno sequence is not present in eukaryotic transcripts.",
+        "Generated_Explanation": "Both prokaryotic and eukaryotic translation require initiator codon as a start signal, but only prokaryotic translation requires additional start signal called Shine-Dalgarno sequence. Shine-Dalgarno sequence ensures that multiple protein products can be synthesised from polygenic mRNA in prokaryotes. TRUE. This question tests recall of the key difference in translation start signals between prokaryotes and eukaryotes as well as comprehension of the reason behind the difference.  Translation start signals:Initiator codon (usually AUG, binds to anticodon of first tRNA and forms part of translated region) - required for prokaryotic and eukaryotic translationShine-Dalgarno sequence (purine rich sequence, located upstream of the initiator codon, part of UNtranslated region) - required for prokaryotic translation only because prokaryotic mRNA is polygenic (i.e. one transcript codes for multiple types of proteins, so it has multiple AUG sites to be recognised for translation), without Shine-Dalgarno sequence only the first initiator codon would be recognised and only one type of protein product would be translated from that transcript; each eukaryotic mRNA usually codes for only one type of protein product, therefore Shine-Dalgarno sequence is not present in eukaryotic transcripts.",
+        "metrics": {
+            "nli": 0.9750706553459167,
+            "verifier": 2.55222222,
+            "acr": 1.0,
+            "bleu": 0.7815028345370788
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e9b035b094: available on request, see README]",
+        "reference": "[PeerWise text d859d5290c: available on request, see README]",
+        "best_explanation": "When fatty acids are oxidised, the process produces a significant amount of acetyl-CoA. Acetyl-CoA stimulates PDH kinase, which then phosphorylates PDH. The phosphorylation of PDH deactivates it, preventing the oxidation of pyruvate into acetyl-CoA. Instead, the pyruvate is made into lactate, which can then be converted back into glucose via the Cori cycle. Hence, fatty acid oxidation inhibits the complete oxidation of glucose. Fatty acid oxidation does not lead to the complete oxidation of glucose for the reasons given above. Note that the Cori cycle is only relevant to the conversion of lactate to glucose. Its role in the cycle is to provide the glucose necessary for energy in the Krebs cycle. The cycle does not arise from fatty acid oxidation, but rather is an essential part of glycolysis, which is not affected by the fatty acid oxidation.",
+        "Generated_Explanation": "When fatty acids are oxidised, the process produces a significant amount of acetyl-CoA. Acetyl-CoA stimulates PDH kinase, which then phosphorylates PDH. The phosphorylation of PDH deactivates it, preventing the oxidation of pyruvate into acetyl-CoA. Instead, the pyruvate is made into lactate, which can then be converted back into glucose via the Cori cycle. Hence, fatty acid oxidation inhibits the complete oxidation of glucose. Fatty acid oxidation does not lead to the complete oxidation of glucose for the reasons given above. Note that the Cori cycle is only relevant to the conversion of lactate to glucose. Its role in the cycle is to provide the glucose necessary for energy in the Krebs cycle. The cycle does not arise from fatty acid oxidation, but rather is an essential part of glycolysis, which is not affected by the fatty acid oxidation.",
+        "metrics": {
+            "nli": 0.009121600538492203,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.06382451719679161
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2811333f3a: available on request, see README]",
+        "reference": "[PeerWise text 8bbb9a7262: available on request, see README]",
+        "best_explanation": "[PeerWise text 8bbb9a7262: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 8bbb9a7262: available on request, see README]",
+        "metrics": {
+            "nli": 0.9938746094703674,
+            "verifier": 2.5,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text caea4f7951: available on request, see README]",
+        "reference": "[PeerWise text 5eaf36b905: available on request, see README]",
+        "best_explanation": "[PeerWise text 5eaf36b905: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 5eaf36b905: available on request, see README]",
+        "metrics": {
+            "nli": 0.9909749627113342,
+            "verifier": 2.0,
+            "acr": 0.8947368421052632,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 07d8684903: available on request, see README]",
+        "reference": "[PeerWise text 6e13c0faa1: available on request, see README]",
+        "best_explanation": "2 pyruvate, 2ATP, 2NADH and 2LDH. Not 2ADP! In the investment phase, glycolysis produces 2 pyruvate, 2ATP, 2NADH and 2LDH. In the payoff phase, it produces 2ADP, 2 pyruvate, 2ATP and 2NADH. In comparison to the electron transport chain, glycolysis is very inefficient and produces only 2ATP for every glucose molecule. Usually, 1 ATP is produced. In comparison to glycolysis, the electron transport chain can produce up to 34 ATP for every glucose molecule. Usually, 2 ATP is produced.",
+        "Generated_Explanation": "2 pyruvate, 2ATP, 2NADH and 2LDH. Not 2ADP! In the investment phase, glycolysis produces 2 pyruvate, 2ATP, 2NADH and 2LDH. In the payoff phase, it produces 2ADP, 2 pyruvate, 2ATP and 2NADH. In comparison to the electron transport chain, glycolysis is very inefficient and produces only 2ATP for every glucose molecule. Usually, 1 ATP is produced. In comparison to glycolysis, the electron transport chain can produce up to 34 ATP for every glucose molecule. Usually, 2 ATP is produced.",
+        "metrics": {
+            "nli": 0.11924557387828827,
+            "verifier": 2.5,
+            "acr": 1.0,
+            "bleu": 0.10440606365440361
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bbf2955869: available on request, see README]",
+        "reference": "[PeerWise text eeb3a29add: available on request, see README]",
+        "best_explanation": "[PeerWise text eeb3a29add: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text eeb3a29add: available on request, see README]",
+        "metrics": {
+            "nli": 0.9756834506988525,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text c9eb25bed3: available on request, see README]",
+        "reference": "[PeerWise text 4489c44b30: available on request, see README]",
+        "best_explanation": "True! The centromere is a region of highly condensed DNA on a chromosome that links pairs of sister chromatids. Since highly condensed DNA stains darker than non-condensed DNA, the centromere is visualised as a dark band when stained with Giemsa-stain. GC-rich and AT-rich banding patterns are observed outside of the centromere.",
+        "Generated_Explanation": "True! The centromere is a region of highly condensed DNA on a chromosome that links pairs of sister chromatids. Since highly condensed DNA stains darker than non-condensed DNA, the centromere is visualised as a dark band when stained with Giemsa-stain. GC-rich and AT-rich banding patterns are observed outside of the centromere.",
+        "metrics": {
+            "nli": 0.5253596901893616,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0019217651124095827
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ba7a937345: available on request, see README]",
+        "reference": "[PeerWise text fc40c4f715: available on request, see README]",
+        "best_explanation": "[PeerWise text fc40c4f715: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text fc40c4f715: available on request, see README]",
+        "metrics": {
+            "nli": 0.987330436706543,
+            "verifier": 3.0,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 05d9fbac10: available on request, see README]",
+        "reference": "[PeerWise text f7e061fbc7: available on request, see README]",
+        "best_explanation": "As FA and glycerol are hydrolysed by lipase into FA and glycerol to cross over the small intestine where they become chylomicrons. Option A is correct.  The emulsions can be broken down by pancreatic lipase which breaks the emulsion into FA and glycerol which can then cross over the membrane. Option B is incorrect. The emulsions enter the small intestine to be fermented and are broken down into FA and glycerol to form chylomicrons not cross over the membrane. Option C is incorrect as the emulsions cross over the small intestine membrane through facilitated transport, form chylomicrons and circulate through the circulatory system. Due to the formation of chylomicrons the FA and glycerol are able to be transported through the lymphatic system. Option D is incorrect as the emulsions are broken down by lipase into FA and glycerol so they can cross over the small intestine.",
+        "Generated_Explanation": "As FA and glycerol are hydrolysed by lipase into FA and glycerol to cross over the small intestine where they become chylomicrons. Option A is correct.  The emulsions can be broken down by pancreatic lipase which breaks the emulsion into FA and glycerol which can then cross over the membrane. Option B is incorrect. The emulsions enter the small intestine to be fermented and are broken down into FA and glycerol to form chylomicrons not cross over the membrane. Option C is incorrect as the emulsions cross over the small intestine membrane through facilitated transport, form chylomicrons and circulate through the circulatory system. Due to the formation of chylomicrons the FA and glycerol are able to be transported through the lymphatic system. Option D is incorrect as the emulsions are broken down by lipase into FA and glycerol so they can cross over the small intestine.",
+        "metrics": {
+            "nli": 0.015194104984402657,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.23797482391039065
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 8424797c17: available on request, see README]",
+        "reference": "[PeerWise text ac133bed40: available on request, see README]",
+        "best_explanation": "Many lysine residues are produced by the ribosome as a result of continuous translation activity. Here the ribosome stalls after translating the poly-A tail, producing many lysine residues as the stop codon is missing due to mutation.",
+        "Generated_Explanation": "Many lysine residues are produced by the ribosome as a result of continuous translation activity. Here the ribosome stalls after translating the poly-A tail, producing many lysine residues as the stop codon is missing due to mutation.",
+        "metrics": {
+            "nli": 0.010213389992713928,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.13047646142581504
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4ba5efe39d: available on request, see README]",
+        "reference": "[PeerWise text 3558097690: available on request, see README]",
+        "best_explanation": "C is correct. A plasmid is a non-chromosomal form of DNA that is independent of the chromosomal DNA. Plasmid replication occurs simultaneously with chromosomal replication, and both are mediated by their own Ori sequence. Plasmid DNA may contain genetic information that can confer a survival advantage in some environments, but may otherwise be non-essential under normal growth conditions. C is correct because it states that plasmid DNA may contain genetic information that can confer a survival advantage in some environments, but may otherwise be non-essential under normal growth conditions, which is an explanation of why a cell may carry non-chromosomal DNA.  A is incorrect because plasmid replication is mediated by its own Ori sequence, not the chromosomal Ori sequence. While it is true that plasmids may contain genetic information that can confer a survival advantage in some environments, this information is non-essential under normal growth conditions and is therefore incorrect. B is incorrect because plasmids are transferable from one bacteria to another without first having its genetic content inserted into chromosomal DNA. D is incorrect because plasmid DNA may be cut from chromosomal DNA with a single endonuclease, not two. E is incorrect because A and D are incorrect, making E incorrect.",
+        "Generated_Explanation": "C is correct. A plasmid is a non-chromosomal form of DNA that is independent of the chromosomal DNA. Plasmid replication occurs simultaneously with chromosomal replication, and both are mediated by their own Ori sequence. Plasmid DNA may contain genetic information that can confer a survival advantage in some environments, but may otherwise be non-essential under normal growth conditions. C is correct because it states that plasmid DNA may contain genetic information that can confer a survival advantage in some environments, but may otherwise be non-essential under normal growth conditions, which is an explanation of why a cell may carry non-chromosomal DNA.  A is incorrect because plasmid replication is mediated by its own Ori sequence, not the chromosomal Ori sequence. While it is true that plasmids may contain genetic information that can confer a survival advantage in some environments, this information is non-essential under normal growth conditions and is therefore incorrect. B is incorrect because plasmids are transferable from one bacteria to another without first having its genetic content inserted into chromosomal DNA. D is incorrect because plasmid DNA may be cut from chromosomal DNA with a single endonuclease, not two. E is incorrect because A and D are incorrect, making E incorrect.",
+        "metrics": {
+            "nli": 0.9525717496871948,
+            "verifier": 3.185,
+            "acr": 1.0,
+            "bleu": 0.03006324513319036
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9f478f8bea: available on request, see README]",
+        "reference": "[PeerWise text 355f36ad46: available on request, see README]",
+        "best_explanation": "Arrangement of proteins such that proton consuming reactions are on the matrix side and proton expelling reactions are on the cytoplasmic side, this means that H+ is pumped out of the cell, which generates the proton gradient force.",
+        "Generated_Explanation": "Arrangement of proteins such that proton consuming reactions are on the matrix side and proton expelling reactions are on the cytoplasmic side, this means that H+ is pumped out of the cell, which generates the proton gradient force.",
+        "metrics": {
+            "nli": 0.8662585020065308,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.7711235574485455
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ad8dfe448c: available on request, see README]",
+        "reference": "[PeerWise text db88f7333c: available on request, see README]",
+        "best_explanation": "[PeerWise text db88f7333c: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text db88f7333c: available on request, see README]",
+        "metrics": {
+            "nli": 0.97139972448349,
+            "verifier": 2.55211111,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text abc29bf66d: available on request, see README]",
+        "reference": "[PeerWise text 3fcb252366: available on request, see README]",
+        "best_explanation": "CCK is secreted following stimulation by free fatty acids and other lipids to promote the digestion of fats and lipids in the diet.  NOTE: CCK is secreted following stimulation by free monosaccharides and other carbohydrates to promote the digestion of starches in the diet. This is because starches are made up of glucose, which is a sugar acid and therefore a ligand for CCK receptors.",
+        "Generated_Explanation": "CCK is secreted following stimulation by free fatty acids and other lipids to promote the digestion of fats and lipids in the diet.  NOTE: CCK is secreted following stimulation by free monosaccharides and other carbohydrates to promote the digestion of starches in the diet. This is because starches are made up of glucose, which is a sugar acid and therefore a ligand for CCK receptors.",
+        "metrics": {
+            "nli": 0.0001580099342390895,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.06408170133135327
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d7355bbc89: available on request, see README]",
+        "reference": "[PeerWise text 69481899aa: available on request, see README]",
+        "best_explanation": "2,3,4  (C is the correct answer) 1) An excess of low density lipoproteins in these tissues can be taken up by macrophages. These macrophages then produce foam cells and form plaques blocking pathways within the tissues.This isn't relevant to fat, fatty acids or the liver or muscle tissue. Rather it is relevant to the cholesterol in the Low density lipoproteins as they travel through the blood stream. The production of foam by macrophages is due to an excess of cholesterol, the macrophages become inflammatory and block blood vessels through the formation of plaques (eg. atherosclerotic plaques) 2) Therefore an excess of stored fat in the muscle is associated with type two diabetes. This is true!! Related to point 4 in regards to the increased amount of insulin required to trigger signalling responses.  3) If the liver is blocked by an excess of undigested, stored fat, it is incapable of secreting bile salts. Therefore less digestion of fat will occur, lowering the calorie intake from dietary fats, and increasing the gas and cramping caused by gut bacteria feeding on the undigested fat. This is not true! The liver produces bile salts, but they are stored and secreted in the gall bladder!! So this is all relevant to the gall bladder being blocked by undigested fats. 4) There is a correlation between the amount of fat stored and insulin resistance. This means higher levels of insulin are required to trigger important signalling processes.This is true, a correlation exists between fat stored and insulin resistance. Meaning a high level of insulin is required to trigger the storage of excess glucose as glycogen and through lipogenesis, and the stimulation of the glycerol-3-phosphatase which enables re-esterification of fat in the WAT into fatty acids. 5) The liver packages more fat into LDL's, these are then intercepted by CETP's which transfer the fat over to HDL'S, which then go back into the liver which takes up the fat again. This is not true! As the first",
+        "Generated_Explanation": "2,3,4  (C is the correct answer) 1) An excess of low density lipoproteins in these tissues can be taken up by macrophages. These macrophages then produce foam cells and form plaques blocking pathways within the tissues.This isn't relevant to fat, fatty acids or the liver or muscle tissue. Rather it is relevant to the cholesterol in the Low density lipoproteins as they travel through the blood stream. The production of foam by macrophages is due to an excess of cholesterol, the macrophages become inflammatory and block blood vessels through the formation of plaques (eg. atherosclerotic plaques) 2) Therefore an excess of stored fat in the muscle is associated with type two diabetes. This is true!! Related to point 4 in regards to the increased amount of insulin required to trigger signalling responses.  3) If the liver is blocked by an excess of undigested, stored fat, it is incapable of secreting bile salts. Therefore less digestion of fat will occur, lowering the calorie intake from dietary fats, and increasing the gas and cramping caused by gut bacteria feeding on the undigested fat. This is not true! The liver produces bile salts, but they are stored and secreted in the gall bladder!! So this is all relevant to the gall bladder being blocked by undigested fats. 4) There is a correlation between the amount of fat stored and insulin resistance. This means higher levels of insulin are required to trigger important signalling processes.This is true, a correlation exists between fat stored and insulin resistance. Meaning a high level of insulin is required to trigger the storage of excess glucose as glycogen and through lipogenesis, and the stimulation of the glycerol-3-phosphatase which enables re-esterification of fat in the WAT into fatty acids. 5) The liver packages more fat into LDL's, these are then intercepted by CETP's which transfer the fat over to HDL'S, which then go back into the liver which takes up the fat again. This is not true! As the first",
+        "metrics": {
+            "nli": 0.6796340942382812,
+            "verifier": 3.39333333,
+            "acr": 0.0,
+            "bleu": 0.865742135230277
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e0dcc02915: available on request, see README]",
+        "reference": "[PeerWise text 64f8202095: available on request, see README]",
+        "best_explanation": "Lipids are not synthesised, they are transported in the bloodstream and end up in liver, where they are stored as fat.",
+        "Generated_Explanation": "Lipids are not synthesised, they are transported in the bloodstream and end up in liver, where they are stored as fat.",
+        "metrics": {
+            "nli": 0.0001458283222746104,
+            "verifier": 3.0,
+            "acr": 0.8,
+            "bleu": 0.024289783953423513
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 567aa1a565: available on request, see README]",
+        "reference": "[PeerWise text fc1f08c2ae: available on request, see README]",
+        "best_explanation": "[PeerWise text fc1f08c2ae: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text fc1f08c2ae: available on request, see README]",
+        "metrics": {
+            "nli": 0.9807522892951965,
+            "verifier": 2.55,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bcf14d8239: available on request, see README]",
+        "reference": "[PeerWise text a7be5c1a96: available on request, see README]",
+        "best_explanation": "Glycogen synthase is active when it is dephosphorylated, which is catalysed by phosphatases .",
+        "Generated_Explanation": "Glycogen synthase is active when it is dephosphorylated, which is catalysed by phosphatases .",
+        "metrics": {
+            "nli": 0.058091260492801666,
+            "verifier": 2.55,
+            "acr": 1.0,
+            "bleu": 0.04816165512640467
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ad9a50cbca: available on request, see README]",
+        "reference": "[PeerWise text 7c6fc35870: available on request, see README]",
+        "best_explanation": "[PeerWise text 7c6fc35870: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 7c6fc35870: available on request, see README]",
+        "metrics": {
+            "nli": 0.987304151058197,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 3398471be0: available on request, see README]",
+        "reference": "[PeerWise text 5751af5540: available on request, see README]",
+        "best_explanation": "[PeerWise text 5751af5540: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 5751af5540: available on request, see README]",
+        "metrics": {
+            "nli": 0.9694074988365173,
+            "verifier": 2.55555555,
+            "acr": 0.8333333333333334,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 87f6c77eb9: available on request, see README]",
+        "reference": "[PeerWise text 70f46bbfd9: available on request, see README]",
+        "best_explanation": "During prokaryotic termination, when the stop codon is reached, release factors bind on the P site of the large ribosomal subunit and promotes the breaking ester bonds between the tRNA and the polypeptide chain. This is true as the release factors promotes the breaking of the ester bond between the tRNA and the polypeptide chain so the polypeptide chain can be released from the ribosome.",
+        "Generated_Explanation": "During prokaryotic termination, when the stop codon is reached, release factors bind on the P site of the large ribosomal subunit and promotes the breaking ester bonds between the tRNA and the polypeptide chain. This is true as the release factors promotes the breaking of the ester bond between the tRNA and the polypeptide chain so the polypeptide chain can be released from the ribosome.",
+        "metrics": {
+            "nli": 0.9553114771842957,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.3664308104982354
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1c34f3723e: available on request, see README]",
+        "reference": "[PeerWise text cc28ee1502: available on request, see README]",
+        "best_explanation": "While alternative splicing does create multiple mRNA transcripts out of the same DNA sequence, subsequently, the multiple proteins generated are functionally different, and alternative splicing serves to increase protein diversity.",
+        "Generated_Explanation": "While alternative splicing does create multiple mRNA transcripts out of the same DNA sequence, subsequently, the multiple proteins generated are functionally different, and alternative splicing serves to increase protein diversity.",
+        "metrics": {
+            "nli": 0.9982022047042847,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 0.9648571584702385
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2f53971680: available on request, see README]",
+        "reference": "[PeerWise text bff32b45db: available on request, see README]",
+        "best_explanation": "All of the above.  The flaws of the Paleo diet are:  what our ancestors ate do not exist in the modern world. Agriculture and food processing is not a new emergence for example the consumption of bread which historically predates the agriculture by 4000 years. Our ancestors were also known to have smaller brains and were also lacking essential nutrients. Therefore Bob should be eating a balanced and nutritionally diverse foods to maintain health.",
+        "Generated_Explanation": "All of the above.  The flaws of the Paleo diet are:  what our ancestors ate do not exist in the modern world. Agriculture and food processing is not a new emergence for example the consumption of bread which historically predates the agriculture by 4000 years. Our ancestors were also known to have smaller brains and were also lacking essential nutrients. Therefore Bob should be eating a balanced and nutritionally diverse foods to maintain health.",
+        "metrics": {
+            "nli": 0.9920641779899597,
+            "verifier": 2.55,
+            "acr": 0.0,
+            "bleu": 0.9757661063776366
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a7bd77ff64: available on request, see README]",
+        "reference": "[PeerWise text eb47214573: available on request, see README]",
+        "best_explanation": "Purine degradation producing uric acidAMP levels increaseBlood glucose levels between 70-100mg/dLUrate crystals can form around joints",
+        "Generated_Explanation": "Purine degradation producing uric acidAMP levels increaseBlood glucose levels between 70-100mg/dLUrate crystals can form around joints",
+        "metrics": {
+            "nli": 0.03093014843761921,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.01800819977985191
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1519894ab2: available on request, see README]",
+        "reference": "[PeerWise text f285777415: available on request, see README]",
+        "best_explanation": "B is the correct answer. DnaA binds to the oriC then recruits helicase to begin unwinding. DnaB is also recruited by DnaA to assist in the propagation of the replication fork along the DNA strand. Once the replication fork has reached the beginning of the DNA's unzipping, DnaB detaches from DnaA and assists in guiding the replication fork along the now exposed DNA base pairs.",
+        "Generated_Explanation": "B is the correct answer. DnaA binds to the oriC then recruits helicase to begin unwinding. DnaB is also recruited by DnaA to assist in the propagation of the replication fork along the DNA strand. Once the replication fork has reached the beginning of the DNA's unzipping, DnaB detaches from DnaA and assists in guiding the replication fork along the now exposed DNA base pairs.",
+        "metrics": {
+            "nli": 0.3019028306007385,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.028599800316870115
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 75b6fc1cbd: available on request, see README]",
+        "reference": "[PeerWise text 5fc8e92f6e: available on request, see README]",
+        "best_explanation": "[PeerWise text 5fc8e92f6e: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 5fc8e92f6e: available on request, see README]",
+        "metrics": {
+            "nli": 0.9703863859176636,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 245828eb88: available on request, see README]",
+        "reference": "[PeerWise text d0c83e5e65: available on request, see README]",
+        "best_explanation": "Shine-Dalgarno sequence has a role of letting ribosomes know where to start translation. - CORRECT Shine-Dalgarno sequence is the region of mRNA which allows purine-rich 16S rRNA to bind. - INCORRECT The purine-rich Shine-Dalgarno sequence is located upstream of initiator codon and it is therefore not translated. - INCORRECT Shine-Dalgarno sequence is usually found in prokaryotic mRNA, and rarely found in eukaryotic mRNA. - INCORRECT",
+        "Generated_Explanation": "Shine-Dalgarno sequence has a role of letting ribosomes know where to start translation. - CORRECT Shine-Dalgarno sequence is the region of mRNA which allows purine-rich 16S rRNA to bind. - INCORRECT The purine-rich Shine-Dalgarno sequence is located upstream of initiator codon and it is therefore not translated. - INCORRECT Shine-Dalgarno sequence is usually found in prokaryotic mRNA, and rarely found in eukaryotic mRNA. - INCORRECT",
+        "metrics": {
+            "nli": 0.017044268548488617,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.2956840626433515
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 5c85cb7fbb: available on request, see README]",
+        "reference": "[PeerWise text d8801376b9: available on request, see README]",
+        "best_explanation": "When you transitioned from gentle to moderate exercise, the source of energy increased from fatty acid oxidation and so the proportion of fatty acid oxidation in the total energy source also increased. During prolonged moderate exercise, the source of energy changed from fatty acid oxidation to glucose oxidation and the proportion of glucose oxidation in the total energy source increased. A: False: First, due to the start of moderate exercise, the proportion of fatty acid oxidation in the total energy source increased. However, fatty acid oxidation is not sufficient in providing the energy required for prolonged moderate exercise. Thus, glucose oxidation, which was not used as a source of energy during gentle exercise, is recruited to meet the demand in energy. Therefore, the source of energy changed from fatty acid oxidation to glucose oxidation. B: False: First, due to the start of moderate exercise, the proportion of fatty acid oxidation in the total energy source increased. However, fatty acid oxidation is not sufficient in providing the energy required for prolonged moderate exercise. Thus, glucose oxidation, which was not used as a source of energy during gentle exercise, is recruited to meet the demand in energy. Furthermore, during gentle exercise, the source of energy remained at fatty acid oxidation and glucose oxidation. C: True: The answer is correct.  D: False: When you transitioned from gentle to moderate exercise, the source of energy increased from fatty acid oxidation. However, fatty acid oxidation is not sufficient in providing the energy required for prolonged moderate exercise. Thus, glucose oxidation, which was not used as a source of energy during gentle exercise, is recruited to meet the demand in energy. Furthermore, during gentle exercise, the source of energy remained at fatty acid oxidation and glucose oxidation.",
+        "Generated_Explanation": "When you transitioned from gentle to moderate exercise, the source of energy increased from fatty acid oxidation and so the proportion of fatty acid oxidation in the total energy source also increased. During prolonged moderate exercise, the source of energy changed from fatty acid oxidation to glucose oxidation and the proportion of glucose oxidation in the total energy source increased. A: False: First, due to the start of moderate exercise, the proportion of fatty acid oxidation in the total energy source increased. However, fatty acid oxidation is not sufficient in providing the energy required for prolonged moderate exercise. Thus, glucose oxidation, which was not used as a source of energy during gentle exercise, is recruited to meet the demand in energy. Therefore, the source of energy changed from fatty acid oxidation to glucose oxidation. B: False: First, due to the start of moderate exercise, the proportion of fatty acid oxidation in the total energy source increased. However, fatty acid oxidation is not sufficient in providing the energy required for prolonged moderate exercise. Thus, glucose oxidation, which was not used as a source of energy during gentle exercise, is recruited to meet the demand in energy. Furthermore, during gentle exercise, the source of energy remained at fatty acid oxidation and glucose oxidation. C: True: The answer is correct.  D: False: When you transitioned from gentle to moderate exercise, the source of energy increased from fatty acid oxidation. However, fatty acid oxidation is not sufficient in providing the energy required for prolonged moderate exercise. Thus, glucose oxidation, which was not used as a source of energy during gentle exercise, is recruited to meet the demand in energy. Furthermore, during gentle exercise, the source of energy remained at fatty acid oxidation and glucose oxidation.",
+        "metrics": {
+            "nli": 0.008508789353072643,
+            "verifier": 2.85555555,
+            "acr": 1.0,
+            "bleu": 0.046313251752873257
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6bc8b13dca: available on request, see README]",
+        "reference": "[PeerWise text deb3f4ea9a: available on request, see README]",
+        "best_explanation": "Cancer cells over metabolise therefore there is increased FdG uptake in those areas due to  a higher energy requirenment. This is because they are rapidly growing and therefore require more energy than healthy cells to maintain this growth.",
+        "Generated_Explanation": "Cancer cells over metabolise therefore there is increased FdG uptake in those areas due to  a higher energy requirenment. This is because they are rapidly growing and therefore require more energy than healthy cells to maintain this growth.",
+        "metrics": {
+            "nli": 0.0032849786803126335,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.00416472563945794
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text d5b28d3e3f: available on request, see README]",
+        "reference": "[PeerWise text 87dd1d0f6f: available on request, see README]",
+        "best_explanation": "[PeerWise text 87dd1d0f6f: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 87dd1d0f6f: available on request, see README]",
+        "metrics": {
+            "nli": 0.995790421962738,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 7f6be82483: available on request, see README]",
+        "reference": "[PeerWise text 545ff24ca4: available on request, see README]",
+        "best_explanation": "The answer is C, having a replication origin on plasmids for cell division. Replication origins allow for multiple copies of the plasmid to be made inside the cell, allowing for a larger amount of the recombinant protein product to be produced.  A is incorrect because using a larger fragment of the gene of interest would not be effective in expression. A larger fragment would decrease the expression of the recombinant protein product. B is incorrect because using a promoter that is not tightly regulated would decrease the expression of the recombinant protein product. D is incorrect because having a low specificity between the promoter and the gene of interest would decrease the expression of the recombinant protein product. E is incorrect because being effective in post-translational modification does not increase expression.",
+        "Generated_Explanation": "The answer is C, having a replication origin on plasmids for cell division. Replication origins allow for multiple copies of the plasmid to be made inside the cell, allowing for a larger amount of the recombinant protein product to be produced.  A is incorrect because using a larger fragment of the gene of interest would not be effective in expression. A larger fragment would decrease the expression of the recombinant protein product. B is incorrect because using a promoter that is not tightly regulated would decrease the expression of the recombinant protein product. D is incorrect because having a low specificity between the promoter and the gene of interest would decrease the expression of the recombinant protein product. E is incorrect because being effective in post-translational modification does not increase expression.",
+        "metrics": {
+            "nli": 0.010539745911955833,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.18392754024997185
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ef945ec87a: available on request, see README]",
+        "reference": "[PeerWise text 7cf026c5b3: available on request, see README]",
+        "best_explanation": "I)  In human's the SCFA concentration in faeces may not be dependent on the ratio firmicutes:bacteriodetes - TRUE   II) Humans are less dependent on SCFA for energy production and storage compared to mice, so less is absorbed from the gut - FALSE   III) SCFA's may be overproduced in the guts of obese human patients - FALSE   IV) Firmicutes can more efficiently convert food in the gut to SCFA than bacteriodetes - TRUE   V) An increased SCFA concentration in the gut will lead to weight gain - FALSE   I think the main misconception here is that human's may have lower ratios of firmicutes:bacteriodetes in their guts, but that doesn't necessarily mean that the SCFA concentrations in their faeces will increase. Equally, an increased SCFA concentration in the fecal sample of an obese patient doesn't mean that the ratio of firmicutes:bacteriodetes is increased. The increased SCFA is possibly due to a more inefficient conversion of food to SCFA by bacteriodetes in the gut, or a less efficient absorption of SCFA by the body. Either way, the increased SCFA is not necessarily reflected in the ratio of firmicutes:bacteriodetes in the gut.",
+        "Generated_Explanation": "I)  In human's the SCFA concentration in faeces may not be dependent on the ratio firmicutes:bacteriodetes - TRUE   II) Humans are less dependent on SCFA for energy production and storage compared to mice, so less is absorbed from the gut - FALSE   III) SCFA's may be overproduced in the guts of obese human patients - FALSE   IV) Firmicutes can more efficiently convert food in the gut to SCFA than bacteriodetes - TRUE   V) An increased SCFA concentration in the gut will lead to weight gain - FALSE   I think the main misconception here is that human's may have lower ratios of firmicutes:bacteriodetes in their guts, but that doesn't necessarily mean that the SCFA concentrations in their faeces will increase. Equally, an increased SCFA concentration in the fecal sample of an obese patient doesn't mean that the ratio of firmicutes:bacteriodetes is increased. The increased SCFA is possibly due to a more inefficient conversion of food to SCFA by bacteriodetes in the gut, or a less efficient absorption of SCFA by the body. Either way, the increased SCFA is not necessarily reflected in the ratio of firmicutes:bacteriodetes in the gut.",
+        "metrics": {
+            "nli": 0.9774582386016846,
+            "verifier": 3.18929232,
+            "acr": 0.0,
+            "bleu": 0.13764325153729823
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 72d6669e05: available on request, see README]",
+        "reference": "[PeerWise text ef7c5cd2d6: available on request, see README]",
+        "best_explanation": "The polyadenylation of mRNA is performed by poly(A) polymerase, during transcription. The 3' poly(A) tail is present on most eukaryotic mRNAs to increase mRNA stability and to promote the transportation of mRNA out of the nucleus. - false - The polyadenylation of mRNA is performed by poly(A) polymerase, after transcription. The 3' poly(A) tail is present on most eukaryotic mRNAs to increase mRNA stability and to promote the transportation of mRNA out of the nucleus. Since the poly(A) tail is added after transcription, it promotes the transportation of mRNA out of the nucleus. The poly(A) tail is present on most eukaryotic mRNAs, except histone mRNAs. Histone mRNAs instead have a stem-loop structure and a purine - rich sequence (A/G). While the 3' poly(A) tail is present on most eukaryotic mRNAs, the poly(A) tail is not present on most prokaryotic mRNAs. Since the poly(A) tail is added after transcription, it increases mRNA stability. The poly(A) tail does not promote transportation out of the nucleus, but stabilises the mRNA.",
+        "Generated_Explanation": "The polyadenylation of mRNA is performed by poly(A) polymerase, during transcription. The 3' poly(A) tail is present on most eukaryotic mRNAs to increase mRNA stability and to promote the transportation of mRNA out of the nucleus. - false - The polyadenylation of mRNA is performed by poly(A) polymerase, after transcription. The 3' poly(A) tail is present on most eukaryotic mRNAs to increase mRNA stability and to promote the transportation of mRNA out of the nucleus. Since the poly(A) tail is added after transcription, it promotes the transportation of mRNA out of the nucleus. The poly(A) tail is present on most eukaryotic mRNAs, except histone mRNAs. Histone mRNAs instead have a stem-loop structure and a purine - rich sequence (A/G). While the 3' poly(A) tail is present on most eukaryotic mRNAs, the poly(A) tail is not present on most prokaryotic mRNAs. Since the poly(A) tail is added after transcription, it increases mRNA stability. The poly(A) tail does not promote transportation out of the nucleus, but stabilises the mRNA.",
+        "metrics": {
+            "nli": 0.12195548415184021,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.21817993976800645
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 45abdc81c2: available on request, see README]",
+        "reference": "[PeerWise text b4ab801523: available on request, see README]",
+        "best_explanation": "True. Activators bind to DNA or have protein-protein interactions with the basal apparatus of transcription to enhance transcription of genes.  False. Activators do not bind to DNA, rather they can bind to other proteins or have protein-protein interactions with the basal apparatus of transcription.",
+        "Generated_Explanation": "True. Activators bind to DNA or have protein-protein interactions with the basal apparatus of transcription to enhance transcription of genes.  False. Activators do not bind to DNA, rather they can bind to other proteins or have protein-protein interactions with the basal apparatus of transcription.",
+        "metrics": {
+            "nli": 0.0035141778644174337,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.04407382767259998
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1fb47fe712: available on request, see README]",
+        "reference": "[PeerWise text a20cd959c6: available on request, see README]",
+        "best_explanation": "Rep_4: A (Wrong) - The leading strand synthesizes DNA continuously from 5' to 3' and the lagging strand operates in the direction of 3' to 5'.B (Wrong) - One nucleotide is added to the 3' OH in the DNA.C (Wrong) - DNA polymerase needs a primer, but RNA polymerase does not need.D (Wrong) - Initiation needs several enzymes including helicase, single strain bonding protein and primase.E (Correct) - It is correct because E.coli is a prokaryote and the DNA polymerase III is the main DNA synthesis enzyme in E.coli.",
+        "Generated_Explanation": "Rep_4: A (Wrong) - The leading strand synthesizes DNA continuously from 5' to 3' and the lagging strand operates in the direction of 3' to 5'.B (Wrong) - One nucleotide is added to the 3' OH in the DNA.C (Wrong) - DNA polymerase needs a primer, but RNA polymerase does not need.D (Wrong) - Initiation needs several enzymes including helicase, single strain bonding protein and primase.E (Correct) - It is correct because E.coli is a prokaryote and the DNA polymerase III is the main DNA synthesis enzyme in E.coli.",
+        "metrics": {
+            "nli": 0.9390860795974731,
+            "verifier": 3.0,
+            "acr": 1.0,
+            "bleu": 0.38901354592163706
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1eeb4bda40: available on request, see README]",
+        "reference": "[PeerWise text 59e5f915a1: available on request, see README]",
+        "best_explanation": "1. The movement of the ribosome is catalysed by EF-G using GTP.                                                     2. The ribosome moves down the mRNA from 5\u2019 to 3\u2019 direction, bringing in one tRNA, forming peptide bonds as it moves.3. Genetic code is almost universal, with slight variations in mitochondria.4. Ribosomal proteins are highly conserved throughout evolution.5. Flexible base pairing of mRNA, such as purine can bind with pyrimidine.",
+        "Generated_Explanation": "1. The movement of the ribosome is catalysed by EF-G using GTP.                                                     2. The ribosome moves down the mRNA from 5\u2019 to 3\u2019 direction, bringing in one tRNA, forming peptide bonds as it moves.3. Genetic code is almost universal, with slight variations in mitochondria.4. Ribosomal proteins are highly conserved throughout evolution.5. Flexible base pairing of mRNA, such as purine can bind with pyrimidine.",
+        "metrics": {
+            "nli": 0.44678157567977905,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 0.558402359247532
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text a73fad4304: available on request, see README]",
+        "reference": "[PeerWise text 349b177067: available on request, see README]",
+        "best_explanation": "True, F26BP stimulates PFK-1 as well as inhibiting FBPase-1. This increases the concentration of F16BP and so stimulates glycolysis.",
+        "Generated_Explanation": "True, F26BP stimulates PFK-1 as well as inhibiting FBPase-1. This increases the concentration of F16BP and so stimulates glycolysis.",
+        "metrics": {
+            "nli": 0.1489647775888443,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.3120644305489004
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text acc4057321: available on request, see README]",
+        "reference": "[PeerWise text 7127a969d5: available on request, see README]",
+        "best_explanation": "[PeerWise text 7127a969d5: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 7127a969d5: available on request, see README]",
+        "metrics": {
+            "nli": 0.9804234504699707,
+            "verifier": 2.55555555,
+            "acr": 0.25,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 2429940629: available on request, see README]",
+        "reference": "[PeerWise text d14a55c5f6: available on request, see README]",
+        "best_explanation": "[PeerWise text d14a55c5f6: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text d14a55c5f6: available on request, see README]",
+        "metrics": {
+            "nli": 0.9862011075019836,
+            "verifier": 2.5,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 44938c917d: available on request, see README]",
+        "reference": "[PeerWise text c762cf8666: available on request, see README]",
+        "best_explanation": "While oestrogen binding to oestrogen receptors does help promote cell growth in the breast tissue (by having the oestrogen receptor complex up regulate a gene that promote cell proliferation); having an agonist bind to the receptor would not prevent a response but rather generate a response (since agonists help activate the receptor and generate a response). If you want to prevent a response you would need an antagonist. Thus, if an antagonist bound it would help prevent the response and this may be used as a drug target for specific types of breast cancers. (Lecture 8 Slide 15)",
+        "Generated_Explanation": "While oestrogen binding to oestrogen receptors does help promote cell growth in the breast tissue (by having the oestrogen receptor complex up regulate a gene that promote cell proliferation); having an agonist bind to the receptor would not prevent a response but rather generate a response (since agonists help activate the receptor and generate a response). If you want to prevent a response you would need an antagonist. Thus, if an antagonist bound it would help prevent the response and this may be used as a drug target for specific types of breast cancers. (Lecture 8 Slide 15)",
+        "metrics": {
+            "nli": 0.9973005652427673,
+            "verifier": 3.0,
+            "acr": 0.0,
+            "bleu": 0.9896359071035775
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 4cabe0a894: available on request, see README]",
+        "reference": "[PeerWise text 98a1457c45: available on request, see README]",
+        "best_explanation": "Promoters are cis-regulatory elements. The promoter with a TATA box can be transcribed by TFIID and TBP. However, it is not the case for a promoter with DPE and an initiator element. Together with the initiator, the DPE is recognised by TFIID and TAF (but not TBP). Therefore, the statement is false. This question aims to identify the differences in transcription between the core promoters: TATA and TATA-less. For TATA core promoters, when the TATA-binding protein (TBP) binds to the TATA box, it bends to DNA because of its negative phosphate charges in the backbone; For TATA-less core promoters like downstream promoter element (DPE), TBP is not depicted as bound to DNA. As a result, the binding of TFIID and DPE involves TBP-associated factors (TAF) subunits.",
+        "Generated_Explanation": "Promoters are cis-regulatory elements. The promoter with a TATA box can be transcribed by TFIID and TBP. However, it is not the case for a promoter with DPE and an initiator element. Together with the initiator, the DPE is recognised by TFIID and TAF (but not TBP). Therefore, the statement is false. This question aims to identify the differences in transcription between the core promoters: TATA and TATA-less. For TATA core promoters, when the TATA-binding protein (TBP) binds to the TATA box, it bends to DNA because of its negative phosphate charges in the backbone; For TATA-less core promoters like downstream promoter element (DPE), TBP is not depicted as bound to DNA. As a result, the binding of TFIID and DPE involves TBP-associated factors (TAF) subunits.",
+        "metrics": {
+            "nli": 0.9906772375106812,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.971760749886894
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 30e25e0515: available on request, see README]",
+        "reference": "[PeerWise text 8e23e6462a: available on request, see README]",
+        "best_explanation": "[PeerWise text 8e23e6462a: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 8e23e6462a: available on request, see README]",
+        "metrics": {
+            "nli": 0.9902428984642029,
+            "verifier": 2.55555555,
+            "acr": 0.4,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text cf9cfbb1a3: available on request, see README]",
+        "reference": "[PeerWise text 9616565e73: available on request, see README]",
+        "best_explanation": "While it is true that, in eukaryotic gene transcription, the promoter element (the TATA box in this case) is not always required to be on the same DNA molecule as the gene that is to be transcribed, it is essential that some sort of promoter element is present to recruit the RNA polymerase II to the gene to be transcribed. An initiator element at +1 can compensate for the degenerate TATA box, recruiting a protein complex that recruits RNA polymerase II and facilitating gene transcription. is the correct answer, as the initiator element is the promoter element that is discussed in lectures and is associated with the TATA box in genes that lack the TATA box. An upstream core promoter is associated with DNA promoters in genes that lack the initiator element. A downstream core promoter is associated with DNA promoters in genes that lack the upstream core promoter.  While it is true that, in eukaryotic gene transcription, the promoter element (the TATA box in this case) is not always required to be on the same DNA molecule as the gene that is to be transcribed, it is essential that some sort of promoter element is present to recruit the RNA polymerase II to the gene to be transcribed. An initiator element at +1 can compensate for the degenerate TATA box, recruiting a protein complex that recruits RNA polymerase II and facilitating gene transcription. is the correct answer, as the initiator element is the promoter element that is discussed in lectures and is associated with the TATA box in genes that lack the TATA box. An upstream core promoter is associated with DNA promoters in genes that lack the initiator element. A downstream core promoter is associated with DNA promoters in genes that lack the upstream core promoter.  While it is true that, in eukaryotic gene transcription, the promoter element (the TATA box in this case) is not always required to be on the same DNA molecule as the gene that is to be transcribed, it is essential that some sort of promoter element is present to recruit the RNA polymerase II to the gene to be transcribed. An initiator element at +1 can compens",
+        "Generated_Explanation": "While it is true that, in eukaryotic gene transcription, the promoter element (the TATA box in this case) is not always required to be on the same DNA molecule as the gene that is to be transcribed, it is essential that some sort of promoter element is present to recruit the RNA polymerase II to the gene to be transcribed. An initiator element at +1 can compensate for the degenerate TATA box, recruiting a protein complex that recruits RNA polymerase II and facilitating gene transcription. is the correct answer, as the initiator element is the promoter element that is discussed in lectures and is associated with the TATA box in genes that lack the TATA box. An upstream core promoter is associated with DNA promoters in genes that lack the initiator element. A downstream core promoter is associated with DNA promoters in genes that lack the upstream core promoter.  While it is true that, in eukaryotic gene transcription, the promoter element (the TATA box in this case) is not always required to be on the same DNA molecule as the gene that is to be transcribed, it is essential that some sort of promoter element is present to recruit the RNA polymerase II to the gene to be transcribed. An initiator element at +1 can compensate for the degenerate TATA box, recruiting a protein complex that recruits RNA polymerase II and facilitating gene transcription. is the correct answer, as the initiator element is the promoter element that is discussed in lectures and is associated with the TATA box in genes that lack the TATA box. An upstream core promoter is associated with DNA promoters in genes that lack the initiator element. A downstream core promoter is associated with DNA promoters in genes that lack the upstream core promoter.  While it is true that, in eukaryotic gene transcription, the promoter element (the TATA box in this case) is not always required to be on the same DNA molecule as the gene that is to be transcribed, it is essential that some sort of promoter element is present to recruit the RNA polymerase II to the gene to be transcribed. An initiator element at +1 can compens",
+        "metrics": {
+            "nli": 0.08593889325857162,
+            "verifier": 3.18181818,
+            "acr": 1.0,
+            "bleu": 0.01080542562396369
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 59b9a28c47: available on request, see README]",
+        "reference": "[PeerWise text 7c8d801320: available on request, see README]",
+        "best_explanation": "Brown adipose tissue is unique in that it has both beta-3 adrenergic receptor on the cell membrane, and thermogenin in the mitochondria. This allows it to be a natural uncoupler, whereby noradrenaline activates beta-3 adrenergic receptor on the cell surface which in turn activates downstream cascades to activate thermogenin in the mitochondria, allowing a dissipation of proton gradient and thus, generating heat. This function is unique to brown adipose tissue, and plays a major role in non-shivering thermogenesis in the human body.",
+        "Generated_Explanation": "Brown adipose tissue is unique in that it has both beta-3 adrenergic receptor on the cell membrane, and thermogenin in the mitochondria. This allows it to be a natural uncoupler, whereby noradrenaline activates beta-3 adrenergic receptor on the cell surface which in turn activates downstream cascades to activate thermogenin in the mitochondria, allowing a dissipation of proton gradient and thus, generating heat. This function is unique to brown adipose tissue, and plays a major role in non-shivering thermogenesis in the human body.",
+        "metrics": {
+            "nli": 0.0173246581107378,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.34780218328254237
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 5e4ba70055: available on request, see README]",
+        "reference": "[PeerWise text f264e8c5fe: available on request, see README]",
+        "best_explanation": "If FAD was absent, the first stripping step of beta-oxidation would not occur, and as a result, FA-CoA would accumulate. This is because FAD is involved in the oxidation of FA-CoA to form FADH2, which strips the molecule of its fatty acids and transports the fatty acids into the mitochondria. Without FAD, this process would not occur, and as a result, the fatty acids would not be transported into the mitochondria, and would accumulate in the cytoplasm.",
+        "Generated_Explanation": "If FAD was absent, the first stripping step of beta-oxidation would not occur, and as a result, FA-CoA would accumulate. This is because FAD is involved in the oxidation of FA-CoA to form FADH2, which strips the molecule of its fatty acids and transports the fatty acids into the mitochondria. Without FAD, this process would not occur, and as a result, the fatty acids would not be transported into the mitochondria, and would accumulate in the cytoplasm.",
+        "metrics": {
+            "nli": 0.00564890680834651,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0.05886712200446053
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e86dc0e828: available on request, see README]",
+        "reference": "[PeerWise text 1b0789622c: available on request, see README]",
+        "best_explanation": "During the first few minutes of exercise, our muscle cells will utilise the most readily available fuel source, (1). As a result, this will decrease the level of that fuel available in the blood stream due to the action of (2). As a result of the previous events, the body will begin to utilise an alternative source of fuel, (3), released from white adipose tissues. This is so that (4). Fuel selection for muscle cells occurs through glucose transporters moving from the Golgi to the cell membrane in order to encourage more glucose to come in. Glucose is the most readily available fuel source. Lipoysis is the process of converting fatty acids into glucose. Our body does not wastefully oxidise glucose. Glucose transporters move from the cell membrane to the Golgi in order to encourage more glucose to come in.",
+        "Generated_Explanation": "During the first few minutes of exercise, our muscle cells will utilise the most readily available fuel source, (1). As a result, this will decrease the level of that fuel available in the blood stream due to the action of (2). As a result of the previous events, the body will begin to utilise an alternative source of fuel, (3), released from white adipose tissues. This is so that (4). Fuel selection for muscle cells occurs through glucose transporters moving from the Golgi to the cell membrane in order to encourage more glucose to come in. Glucose is the most readily available fuel source. Lipoysis is the process of converting fatty acids into glucose. Our body does not wastefully oxidise glucose. Glucose transporters move from the cell membrane to the Golgi in order to encourage more glucose to come in.",
+        "metrics": {
+            "nli": 0.9733249545097351,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.17871126141249305
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 716b577f9b: available on request, see README]",
+        "reference": "[PeerWise text 0eba33e601: available on request, see README]",
+        "best_explanation": "The new nucleotide has a triphosphate chain attached to it, and is also known as dNTP. A new bond is able to be formed between the nucleotide and the growing DNA strand with the energy released when the phosphodiester bonds of the triphosphate are broken. Answer B is correct. Answer A is incorrect because initiation factors are not used for the polymerisation of nucleotides (0 mark).Answer C is very incorrect because helicase facilitates the separation of the double stranded DNA and does not help to provide the energy required to form a new bond between the nucleotide and the growing DNA strand (deducts 1 mark).Answer D is incorrect because the template DNA is not the source of these molecules although dNTP itself is used for polymerisation (0.5 mark).Answer E is incorrect (0 mark).",
+        "Generated_Explanation": "The new nucleotide has a triphosphate chain attached to it, and is also known as dNTP. A new bond is able to be formed between the nucleotide and the growing DNA strand with the energy released when the phosphodiester bonds of the triphosphate are broken. Answer B is correct. Answer A is incorrect because initiation factors are not used for the polymerisation of nucleotides (0 mark).Answer C is very incorrect because helicase facilitates the separation of the double stranded DNA and does not help to provide the energy required to form a new bond between the nucleotide and the growing DNA strand (deducts 1 mark).Answer D is incorrect because the template DNA is not the source of these molecules although dNTP itself is used for polymerisation (0.5 mark).Answer E is incorrect (0 mark).",
+        "metrics": {
+            "nli": 0.8428298830986023,
+            "verifier": 2.55555555,
+            "acr": 0.5,
+            "bleu": 0.9563289112197616
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 62944a8820: available on request, see README]",
+        "reference": "[PeerWise text 0f3280286f: available on request, see README]",
+        "best_explanation": "Supernatant: containing ions, chelex, cell debris, DNA, RNA, proteins, etc. Pellet: cell bodies, cell debris, DNA, RNA, proteins, etc.  First centrifugation, throw away the supernatant. The purpose of the first centrifugation is to extract small molecular particles from the solution. We need to throw away the supernatant in order to engage in the subsequent incubation. During the second centrifugation, throw away the pellet, because the pellet contains unnecessary Chelex, ions, and cell debris. The purpose of the second centrifugation is to separate the cell bodies and the supernatant solution. Throwing away the pellet will allow more cheek cells to hatch, resulting in more purified DNA. The nanodrop spectrum of DNA is not related to the concentration of DNA in the supernatant. It is related to the amount of DNA in the pellet. The amount of DNA in the pellet is related to the concentration of DNA in the supernatant. Therefore, throwing away the pellet will decrease the concentration of DNA in the supernatant and throw away the possibility of getting good results.",
+        "Generated_Explanation": "Supernatant: containing ions, chelex, cell debris, DNA, RNA, proteins, etc. Pellet: cell bodies, cell debris, DNA, RNA, proteins, etc.  First centrifugation, throw away the supernatant. The purpose of the first centrifugation is to extract small molecular particles from the solution. We need to throw away the supernatant in order to engage in the subsequent incubation. During the second centrifugation, throw away the pellet, because the pellet contains unnecessary Chelex, ions, and cell debris. The purpose of the second centrifugation is to separate the cell bodies and the supernatant solution. Throwing away the pellet will allow more cheek cells to hatch, resulting in more purified DNA. The nanodrop spectrum of DNA is not related to the concentration of DNA in the supernatant. It is related to the amount of DNA in the pellet. The amount of DNA in the pellet is related to the concentration of DNA in the supernatant. Therefore, throwing away the pellet will decrease the concentration of DNA in the supernatant and throw away the possibility of getting good results.",
+        "metrics": {
+            "nli": 0.028900520876049995,
+            "verifier": 2.55555555,
+            "acr": 0.8275862068965517,
+            "bleu": 0.015199492578277293
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6b3259e5bc: available on request, see README]",
+        "reference": "[PeerWise text 403abb03f9: available on request, see README]",
+        "best_explanation": "True. Nuclear hormone receptors have DNA binding sites/domains that bind to sequence-specific hormones characterised by having \u2018zinc fingers\u2019 to locate the specific target sequence, so this statement is true. Ligand binding domains bind to complementary protein.",
+        "Generated_Explanation": "True. Nuclear hormone receptors have DNA binding sites/domains that bind to sequence-specific hormones characterised by having \u2018zinc fingers\u2019 to locate the specific target sequence, so this statement is true. Ligand binding domains bind to complementary protein.",
+        "metrics": {
+            "nli": 0.9882829785346985,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.9709835434146469
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 80a9866657: available on request, see README]",
+        "reference": "[PeerWise text 20dcb9ebda: available on request, see README]",
+        "best_explanation": "[PeerWise text 20dcb9ebda: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 20dcb9ebda: available on request, see README]",
+        "metrics": {
+            "nli": 0.923416256904602,
+            "verifier": 3.0,
+            "acr": 0.3333333333333333,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6acfe4c79e: available on request, see README]",
+        "reference": "[PeerWise text 6223d8afe0: available on request, see README]",
+        "best_explanation": "[PeerWise text 6223d8afe0: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 6223d8afe0: available on request, see README]",
+        "metrics": {
+            "nli": 0.9710589051246643,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text ce9ab2b93d: available on request, see README]",
+        "reference": "[PeerWise text 881fdd415e: available on request, see README]",
+        "best_explanation": "Increased activity in the electron transport chain increases the rate of O2 consumption.The loss of the proton gradient causes there to be less driving force for ATP synthesis, which in turn causes the rate of ATP synthesis to decrease. Therefore the combination of these two factors results in a decrease in the rate of fuel consumption. Since oxidative phosphorylation is closely linked to fuel consumption, this would result in a decrease in oxidative phosphorylation overall.",
+        "Generated_Explanation": "Increased activity in the electron transport chain increases the rate of O2 consumption.The loss of the proton gradient causes there to be less driving force for ATP synthesis, which in turn causes the rate of ATP synthesis to decrease. Therefore the combination of these two factors results in a decrease in the rate of fuel consumption. Since oxidative phosphorylation is closely linked to fuel consumption, this would result in a decrease in oxidative phosphorylation overall.",
+        "metrics": {
+            "nli": 0.0003707038704305887,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.06701989754941685
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6847b77cd7: available on request, see README]",
+        "reference": "[PeerWise text 11cb0dc85e: available on request, see README]",
+        "best_explanation": "i) FALSE. Glycogen is released from the liver and broken down by phosphorylase to glucose-1-phosphate which is then converted to glucose-6-phosphate. Glucose-6-phosphate then enters the blood stream through GLUT-2 transporters, not GLUT-1.  ii) TRUE. Muscle cells do not have receptors for glucagon and therefore no glycogen can be converted to glucose and be released into the blood stream. However, some glycogen residues are broken down by debranching enzyme and are not trapped by phosphate which can be released as neat glucose. iii) FALSE. PDH is switched off by phosphorylation to prevent the irreversible loss of glucose. This results in high level of pyruvate. Pyruvate is converted to lactate which is transported to the liver to be recycled into glucose. iv) TRUE. Glycerol released from lipolysis is the only source of \u2018new\u2019 glucose generated. Therefore, option E is incorrect.",
+        "Generated_Explanation": "i) FALSE. Glycogen is released from the liver and broken down by phosphorylase to glucose-1-phosphate which is then converted to glucose-6-phosphate. Glucose-6-phosphate then enters the blood stream through GLUT-2 transporters, not GLUT-1.  ii) TRUE. Muscle cells do not have receptors for glucagon and therefore no glycogen can be converted to glucose and be released into the blood stream. However, some glycogen residues are broken down by debranching enzyme and are not trapped by phosphate which can be released as neat glucose. iii) FALSE. PDH is switched off by phosphorylation to prevent the irreversible loss of glucose. This results in high level of pyruvate. Pyruvate is converted to lactate which is transported to the liver to be recycled into glucose. iv) TRUE. Glycerol released from lipolysis is the only source of \u2018new\u2019 glucose generated. Therefore, option E is incorrect.",
+        "metrics": {
+            "nli": 0.09117887169122696,
+            "verifier": 5.0,
+            "acr": 1.0,
+            "bleu": 0.0784294170566957
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text e986847fa6: available on request, see README]",
+        "reference": "[PeerWise text 1ea849eb5b: available on request, see README]",
+        "best_explanation": "Helpful visualisation:  A topoisomerise enzyme is visualised as a helicase that has two sides to it. One side cuts the double stranded DNA, uncoils it and reseals the other side. This process is repeated throughout the course of DNA replication.  Answer: The topoisomerise enzyme cut, uncoil and reseal the double stranded DNA. Helicase is a enzyme that is tasked with unwinding the double stranded DNA from the origin of replication site to the replication fork.  Origin of replication site: The origin of replication site is where DNA replication begins. It is a specific sequence of nucleotides that attracts the DNA polymerase IV/II complex to it.  Okazaki fragment: Following the cutting of the double stranded DNA, the next process is for the enzymes to join the Okazaki fragments together. A fragment is produced following the extension of the replication fork. Phosphodiester bonds are then used to join the fragments together.",
+        "Generated_Explanation": "Helpful visualisation:  A topoisomerise enzyme is visualised as a helicase that has two sides to it. One side cuts the double stranded DNA, uncoils it and reseals the other side. This process is repeated throughout the course of DNA replication.  Answer: The topoisomerise enzyme cut, uncoil and reseal the double stranded DNA. Helicase is a enzyme that is tasked with unwinding the double stranded DNA from the origin of replication site to the replication fork.  Origin of replication site: The origin of replication site is where DNA replication begins. It is a specific sequence of nucleotides that attracts the DNA polymerase IV/II complex to it.  Okazaki fragment: Following the cutting of the double stranded DNA, the next process is for the enzymes to join the Okazaki fragments together. A fragment is produced following the extension of the replication fork. Phosphodiester bonds are then used to join the fragments together.",
+        "metrics": {
+            "nli": 0.027768444269895554,
+            "verifier": 2.55555555,
+            "acr": 1.0,
+            "bleu": 0.02807419350507772
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 6871b6a257: available on request, see README]",
+        "reference": "[PeerWise text 22a9b9694c: available on request, see README]",
+        "best_explanation": "2'-OH on RNA makes it less stable than DNA because the cyclic compound formed by the removal of the proton in alkali solutions.",
+        "Generated_Explanation": "2'-OH on RNA makes it less stable than DNA because the cyclic compound formed by the removal of the proton in alkali solutions.",
+        "metrics": {
+            "nli": 0.05387292429804802,
+            "verifier": 5.0,
+            "acr": 0.0,
+            "bleu": 0.009112301125767644
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bea46c26e3: available on request, see README]",
+        "reference": "[PeerWise text 39fbeb4151: available on request, see README]",
+        "best_explanation": "[PeerWise text 39fbeb4151: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 39fbeb4151: available on request, see README]",
+        "metrics": {
+            "nli": 0.9916266202926636,
+            "verifier": 3.0,
+            "acr": 0.45454545454545453,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 12add558b4: available on request, see README]",
+        "reference": "[PeerWise text 389d75e849: available on request, see README]",
+        "best_explanation": "[PeerWise text 389d75e849: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 389d75e849: available on request, see README]",
+        "metrics": {
+            "nli": 0.9834970235824585,
+            "verifier": 2.55,
+            "acr": 0.88,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 13db50de13: available on request, see README]",
+        "reference": "[PeerWise text 3c08da14b2: available on request, see README]",
+        "best_explanation": "[PeerWise text 3c08da14b2: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 3c08da14b2: available on request, see README]",
+        "metrics": {
+            "nli": 0.9974358677864075,
+            "verifier": 3.18,
+            "acr": 1.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text bcbc16992e: available on request, see README]",
+        "reference": "[PeerWise text ca1755d358: available on request, see README]",
+        "best_explanation": "[PeerWise text ca1755d358: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text ca1755d358: available on request, see README]",
+        "metrics": {
+            "nli": 0.9672054648399353,
+            "verifier": 2.79292177,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 9bac8dd865: available on request, see README]",
+        "reference": "[PeerWise text 15b63a2605: available on request, see README]",
+        "best_explanation": "[PeerWise text 15b63a2605: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text 15b63a2605: available on request, see README]",
+        "metrics": {
+            "nli": 0.958124041557312,
+            "verifier": 2.55555555,
+            "acr": 0.0,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 92b63462a5: available on request, see README]",
+        "reference": "[PeerWise text bd7ad9d064: available on request, see README]",
+        "best_explanation": "[PeerWise text bd7ad9d064: available on request, see README]",
+        "Generated_Explanation": "[PeerWise text bd7ad9d064: available on request, see README]",
+        "metrics": {
+            "nli": 0.9681569933891296,
+            "verifier": 2.55,
+            "acr": 0.8888888888888888,
+            "bleu": 1.0
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text f8d2149e66: available on request, see README]",
+        "reference": "[PeerWise text f47ff9ebc9: available on request, see README]",
+        "best_explanation": "Helicase is the only enzyme from the following options that requires energy to break ONLY the hydrogen bonds, not the phosphodiester bonds. This unravels the DNA and allows access to the middle of the helix where the information is stored.",
+        "Generated_Explanation": "Helicase is the only enzyme from the following options that requires energy to break ONLY the hydrogen bonds, not the phosphodiester bonds. This unravels the DNA and allows access to the middle of the helix where the information is stored.",
+        "metrics": {
+            "nli": 0.9953979849815369,
+            "verifier": 2.5,
+            "acr": 0.5555555555555556,
+            "bleu": 0.8614111497229189
+        }
+    },
+    {
+        "instruction": "As an explanation generation expert, can you generate the explanation for the given input?",
+        "input": "[PeerWise text 1b70409002: available on request, see README]",
+        "reference": "[PeerWise text 49f6908edd: available on request, see README]",
+        "best_explanation": "2 x acetyl-CoA (from cleavage of acetate from fatty acids), 2 x CoA (from the Krebs cycle) and 2 x Acy-CoA (from the Krebs cycle). Acetyl-CoA and Acy-CoA are reformed by reacting with oxaloacetate and citrate respectively.  Required because acetyl-CoA (from the Krebs cycle) needs to be regenerated so that it can be reused in beta oxidation. This is a memory aid for students: CoA cleaves acetate, leaves acetyl-CoA which is then reformed by reacting with oxaloacetate. Students should remember that acetate is cleaved by CoA, passes through the Krebs cycle and is then regenerated by reacting with oxaloacetate. This cycle occurs again and again as it is part of a cycle.",
+        "Generated_Explanation": "2 x acetyl-CoA (from cleavage of acetate from fatty acids), 2 x CoA (from the Krebs cycle) and 2 x Acy-CoA (from the Krebs cycle). Acetyl-CoA and Acy-CoA are reformed by reacting with oxaloacetate and citrate respectively.  Required because acetyl-CoA (from the Krebs cycle) needs to be regenerated so that it can be reused in beta oxidation. This is a memory aid for students: CoA cleaves acetate, leaves acetyl-CoA which is then reformed by reacting with oxaloacetate. Students should remember that acetate is cleaved by CoA, passes through the Krebs cycle and is then regenerated by reacting with oxaloacetate. This cycle occurs again and again as it is part of a cycle.",
+        "metrics": {
+            "nli": 0.9211978316307068,
+            "verifier": 2.5,
+            "acr": 1.0,
+            "bleu": 0.05037647347385245
+        }
+    }
+]
