@@ -1,0 +1,20 @@
+Required Notice: Copyright 2023-2026 Qiming Bao and the RLearner-LLM authors (https://github.com/14H034160212/Explanation-Generation)
+
+RLearner-LLM is licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE).
+For commercial use, contact Qiming Bao (bqmbill714@gmail.com) for a separate licence.
+
+The LICENSE file does not apply to the third-party material below, which keeps its own licence.
+
+Path                                             Source                                  Licence
+llama/                                           Meta Platforms, LLaMA                   GPL-3.0 (LICENSES/GPL-3.0.txt)
+convert_llama_weights_to_hf.py                   EleutherAI and Hugging Face             Apache-2.0 (LICENSES/Apache-2.0.txt)
+scripts/python_training/train.py (modified)      Stanford Alpaca                         Apache-2.0
+scripts/python_training/utils.py                 Stanford Alpaca                         Apache-2.0
+scripts/chat/chat*.py (modified)                 parts from ChatDoctor                   Apache-2.0 for those parts
+scripts/evaluation/batch_evaluation_*.py         parts from ChatDoctor                   Apache-2.0 for those parts
+  (modified)
+alpaca_data.json                                 Stanford Alpaca                         CC BY-NC 4.0
+archive/Styles/, archive/Formatting_*/           NeurIPS style files and template        terms of the NeurIPS organisers
+
+Model outputs in rl_eval_results/ and preference_pools/ are also subject to the terms of the models that produced them.
+PeerWise questions and student explanations are not included and not covered; see DATA.md for how to request them.

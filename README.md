@@ -58,7 +58,7 @@ What to expect:
   score moves between runs; the paper compares policies only within one run and reports several seeds.
 - **Not reproducible exactly:** the preference pools of Table 2, because the original Alpaca-7B verifier is lost. A
   reproduction is provided (Pearson 0.73 with the original's scores) and the original pools are in `preference_pools/`.
-- **Not released:** the LoRA adapters and the human raters' individual answer sheets. GPT and Claude judges are
+- **Not released at this time:** the LoRA adapters and the human raters' individual answer sheets. GPT and Claude judges are
   commercial services and may change.
 
 ## PeerWise data
@@ -74,6 +74,13 @@ placeholders; see [DATA.md](DATA.md).
 RLearner-LLM numbers come from an evaluation that applied the DPO adapter without the SFT adapter; please use the paper's
 numbers instead. The code for ILearner-LLM (AAAI 2025) is at
 [Strong-AI-Lab/Explanation-Generation](https://github.com/Strong-AI-Lab/Explanation-Generation).
+
+## License
+
+The code and released results are free for academic and other non-commercial use under the
+[PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use is not permitted without a separate licence; please
+contact [Qiming Bao](mailto:bqmbill714@gmail.com). Third-party files keep their own licences, listed in
+[NOTICE](NOTICE). The PeerWise data is not covered by this license and has its own terms above.
 
 ## Citation
 
